@@ -1,0 +1,878 @@
+[
+    {
+        "id": "many-issues/set-milestone",
+        "task": "A developer sets the milestone of two issues",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "issue results",
+                "field": "Rows per page",
+                "option": "25"
+            },
+            {
+                "do": "tick row",
+                "on": "issue results",
+                "list": "Issues",
+                "row": {
+                    "Title": "Product photos load slowly"
+                },
+                "to": true
+            },
+            {
+                "do": "tick row",
+                "on": "issue results",
+                "list": "Issues",
+                "row": {
+                    "Title": "Address form rejects long street names"
+                },
+                "to": true
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "button": "Edit properties"
+            },
+            {
+                "do": "choose",
+                "on": "issue results",
+                "field": "Set milestone",
+                "option": "1.2"
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "button": "Save properties"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            },
+            {
+                "do": "open",
+                "on": "issue history",
+                "issue": "Product photos load slowly"
+            },
+            {
+                "do": "read",
+                "on": "issue history",
+                "list": "Changes"
+            }
+        ]
+    },
+    {
+        "id": "many-issues/set-type",
+        "task": "A developer sets the type of two issues",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "issue results",
+                "field": "Rows per page",
+                "option": "25"
+            },
+            {
+                "do": "tick row",
+                "on": "issue results",
+                "list": "Issues",
+                "row": {
+                    "Title": "Product photos load slowly"
+                },
+                "to": true
+            },
+            {
+                "do": "tick row",
+                "on": "issue results",
+                "list": "Issues",
+                "row": {
+                    "Title": "Address form rejects long street names"
+                },
+                "to": true
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "button": "Edit properties"
+            },
+            {
+                "do": "choose",
+                "on": "issue results",
+                "field": "Set type",
+                "option": "Task"
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "button": "Save properties"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            },
+            {
+                "do": "open",
+                "on": "issue history",
+                "issue": "Product photos load slowly"
+            },
+            {
+                "do": "read",
+                "on": "issue history",
+                "list": "Changes"
+            }
+        ]
+    },
+    {
+        "id": "many-issues/set-assigned",
+        "task": "A developer sets the assigned of two issues",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "issue results",
+                "field": "Rows per page",
+                "option": "25"
+            },
+            {
+                "do": "tick row",
+                "on": "issue results",
+                "list": "Issues",
+                "row": {
+                    "Title": "Product photos load slowly"
+                },
+                "to": true
+            },
+            {
+                "do": "tick row",
+                "on": "issue results",
+                "list": "Issues",
+                "row": {
+                    "Title": "Address form rejects long street names"
+                },
+                "to": true
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "button": "Edit properties"
+            },
+            {
+                "do": "choose",
+                "on": "issue results",
+                "field": "Set assigned",
+                "option": "Eva Stone"
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "button": "Save properties"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            },
+            {
+                "do": "open",
+                "on": "issue history",
+                "issue": "Product photos load slowly"
+            },
+            {
+                "do": "read",
+                "on": "issue history",
+                "list": "Changes"
+            }
+        ]
+    },
+    {
+        "id": "many-issues/set-resolution",
+        "task": "A developer sets the resolution of two issues",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "issue results",
+                "field": "Rows per page",
+                "option": "25"
+            },
+            {
+                "do": "tick row",
+                "on": "issue results",
+                "list": "Issues",
+                "row": {
+                    "Title": "Product photos load slowly"
+                },
+                "to": true
+            },
+            {
+                "do": "tick row",
+                "on": "issue results",
+                "list": "Issues",
+                "row": {
+                    "Title": "Address form rejects long street names"
+                },
+                "to": true
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "button": "Edit properties"
+            },
+            {
+                "do": "choose",
+                "on": "issue results",
+                "field": "Set resolution",
+                "option": "Duplicate"
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "button": "Save properties"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            },
+            {
+                "do": "open",
+                "on": "issue history",
+                "issue": "Product photos load slowly"
+            },
+            {
+                "do": "read",
+                "on": "issue history",
+                "list": "Changes"
+            }
+        ]
+    },
+    {
+        "id": "many-issues/set-affected-milestone",
+        "task": "A developer sets the affected milestone of two issues",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "issue results",
+                "field": "Rows per page",
+                "option": "25"
+            },
+            {
+                "do": "tick row",
+                "on": "issue results",
+                "list": "Issues",
+                "row": {
+                    "Title": "Product photos load slowly"
+                },
+                "to": true
+            },
+            {
+                "do": "tick row",
+                "on": "issue results",
+                "list": "Issues",
+                "row": {
+                    "Title": "Address form rejects long street names"
+                },
+                "to": true
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "button": "Edit properties"
+            },
+            {
+                "do": "choose",
+                "on": "issue results",
+                "field": "Set affected milestone",
+                "option": "1.0"
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "button": "Save properties"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            },
+            {
+                "do": "open",
+                "on": "issue history",
+                "issue": "Product photos load slowly"
+            },
+            {
+                "do": "read",
+                "on": "issue history",
+                "list": "Changes"
+            }
+        ]
+    },
+    {
+        "id": "many-issues/set-status",
+        "task": "A developer sets the status of two issues",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "issue results",
+                "field": "Rows per page",
+                "option": "25"
+            },
+            {
+                "do": "tick row",
+                "on": "issue results",
+                "list": "Issues",
+                "row": {
+                    "Title": "Product photos load slowly"
+                },
+                "to": true
+            },
+            {
+                "do": "tick row",
+                "on": "issue results",
+                "list": "Issues",
+                "row": {
+                    "Title": "Address form rejects long street names"
+                },
+                "to": true
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "button": "Edit properties"
+            },
+            {
+                "do": "choose",
+                "on": "issue results",
+                "field": "Set status",
+                "option": "In progress"
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "button": "Save properties"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            },
+            {
+                "do": "open",
+                "on": "issue history",
+                "issue": "Product photos load slowly"
+            },
+            {
+                "do": "read",
+                "on": "issue history",
+                "list": "Changes"
+            }
+        ]
+    },
+    {
+        "id": "many-issues/set-due-date",
+        "task": "A project administrator sets the due date of two issues",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "issue results",
+                "field": "Rows per page",
+                "option": "25"
+            },
+            {
+                "do": "tick row",
+                "on": "issue results",
+                "list": "Issues",
+                "row": {
+                    "Title": "Product photos load slowly"
+                },
+                "to": true
+            },
+            {
+                "do": "tick row",
+                "on": "issue results",
+                "list": "Issues",
+                "row": {
+                    "Title": "Address form rejects long street names"
+                },
+                "to": true
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "button": "Edit properties"
+            },
+            {
+                "do": "fill",
+                "on": "issue results",
+                "field": "Set due date",
+                "with": {
+                    "days": 40
+                }
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "button": "Save properties"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            }
+        ]
+    },
+    {
+        "id": "many-issues/clear-due-date",
+        "task": "A project administrator clears a due date",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "issue results",
+                "field": "Rows per page",
+                "option": "25"
+            },
+            {
+                "do": "tick row",
+                "on": "issue results",
+                "list": "Issues",
+                "row": {
+                    "Title": "Payment page times out"
+                },
+                "to": true
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "button": "Edit properties"
+            },
+            {
+                "do": "tick",
+                "on": "issue results",
+                "field": "Clear due date",
+                "to": true
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "button": "Save properties"
+            },
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Payment page times out"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "Due date"
+            }
+        ]
+    },
+    {
+        "id": "many-issues/word-due-date",
+        "task": "A word as the due date of two issues",
+        "role": "project administrator",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "issue results",
+                "field": "Rows per page",
+                "option": "25"
+            },
+            {
+                "do": "tick row",
+                "on": "issue results",
+                "list": "Issues",
+                "row": {
+                    "Title": "Product photos load slowly"
+                },
+                "to": true
+            },
+            {
+                "do": "tick row",
+                "on": "issue results",
+                "list": "Issues",
+                "row": {
+                    "Title": "Address form rejects long street names"
+                },
+                "to": true
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "button": "Edit properties"
+            },
+            {
+                "do": "fill",
+                "on": "issue results",
+                "field": "Set due date",
+                "with": "next week"
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "button": "Save properties"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            }
+        ]
+    },
+    {
+        "id": "many-issues/close",
+        "task": "A tester closes two issues",
+        "role": "quality assurance",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "issue results",
+                "field": "Rows per page",
+                "option": "25"
+            },
+            {
+                "do": "tick row",
+                "on": "issue results",
+                "list": "Issues",
+                "row": {
+                    "Title": "Card number field loses focus"
+                },
+                "to": true
+            },
+            {
+                "do": "tick row",
+                "on": "issue results",
+                "list": "Issues",
+                "row": {
+                    "Title": "Search box is too small on a phone"
+                },
+                "to": true
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "button": "Edit properties"
+            },
+            {
+                "do": "choose",
+                "on": "issue results",
+                "field": "Set status",
+                "option": "Closed"
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "button": "Save properties"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            }
+        ]
+    },
+    {
+        "id": "many-issues/none-ticked",
+        "task": "A change with no issue ticked",
+        "role": "developer",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "button": "Edit properties"
+            },
+            {
+                "do": "choose",
+                "on": "issue results",
+                "field": "Set priority",
+                "option": "Critical"
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "button": "Save properties"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            }
+        ]
+    },
+    {
+        "id": "many-issues/nothing-chosen",
+        "task": "Two issues ticked and nothing chosen",
+        "role": "developer",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "issue results",
+                "field": "Rows per page",
+                "option": "25"
+            },
+            {
+                "do": "tick row",
+                "on": "issue results",
+                "list": "Issues",
+                "row": {
+                    "Title": "Product photos load slowly"
+                },
+                "to": true
+            },
+            {
+                "do": "tick row",
+                "on": "issue results",
+                "list": "Issues",
+                "row": {
+                    "Title": "Address form rejects long street names"
+                },
+                "to": true
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "button": "Edit properties"
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "button": "Save properties"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            }
+        ]
+    },
+    {
+        "id": "many-issues/all",
+        "task": "A project administrator ticks every issue on the page",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "button": "Tick all"
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "button": "Edit properties"
+            },
+            {
+                "do": "choose",
+                "on": "issue results",
+                "field": "Set milestone",
+                "option": "Later"
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "button": "Save properties"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            }
+        ]
+    },
+    {
+        "id": "many-issues/refused-read-only",
+        "task": "A read only cannot change many issues",
+        "role": "read only",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Online Store"
+            },
+            {
+                "do": "read button",
+                "on": "issue results",
+                "button": "Edit properties"
+            }
+        ]
+    },
+    {
+        "id": "many-issues/refused-reporter",
+        "task": "A reporter cannot change many issues",
+        "role": "reporter",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Online Store"
+            },
+            {
+                "do": "read button",
+                "on": "issue results",
+                "button": "Edit properties"
+            }
+        ]
+    },
+    {
+        "id": "many-issues/deleted-meanwhile",
+        "task": "One of the ticked issues is deleted before the change",
+        "role": "developer",
+        "secondRole": "quality assurance",
+        "kind": "stale",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "issue results",
+                "field": "Rows per page",
+                "option": "25"
+            },
+            {
+                "do": "tick row",
+                "on": "issue results",
+                "list": "Issues",
+                "row": {
+                    "Title": "Product photos load slowly"
+                },
+                "to": true
+            },
+            {
+                "do": "tick row",
+                "on": "issue results",
+                "list": "Issues",
+                "row": {
+                    "Title": "Address form rejects long street names"
+                },
+                "to": true
+            },
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Product photos load slowly",
+                "window": "second"
+            },
+            {
+                "do": "press",
+                "on": "issue",
+                "button": "Delete",
+                "answer": "accept",
+                "window": "second"
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "button": "Edit properties"
+            },
+            {
+                "do": "choose",
+                "on": "issue results",
+                "field": "Set priority",
+                "option": "Critical"
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "button": "Save properties"
+            },
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            }
+        ]
+    }
+]

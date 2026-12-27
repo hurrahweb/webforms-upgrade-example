@@ -1,0 +1,2 @@
+# the sizes and hashes of these files are facts, so git must not change a byte
+seed/files/* -text

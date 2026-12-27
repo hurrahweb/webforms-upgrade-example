@@ -1,0 +1,995 @@
+[
+    {
+        "id": "project-lists/status-add",
+        "task": "A project administrator adds a status",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project statuses",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "project statuses",
+                "field": "Name",
+                "with": "Paused"
+            },
+            {
+                "do": "press",
+                "on": "project statuses",
+                "button": "Add status"
+            },
+            {
+                "do": "read",
+                "on": "project statuses",
+                "list": "Statuses"
+            }
+        ]
+    },
+    {
+        "id": "project-lists/status-rename",
+        "task": "A project administrator renames a status that issues use",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project statuses",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "project statuses",
+                "list": "Statuses",
+                "row": {
+                    "Status": "In progress"
+                },
+                "button": "Edit"
+            },
+            {
+                "do": "fill",
+                "on": "project statuses",
+                "field": "Edited name",
+                "with": "Paused"
+            },
+            {
+                "do": "press",
+                "on": "project statuses",
+                "list": "Statuses",
+                "row": {
+                    "Status": "In progress"
+                },
+                "button": "Save row"
+            },
+            {
+                "do": "read",
+                "on": "project statuses",
+                "list": "Statuses"
+            },
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            }
+        ]
+    },
+    {
+        "id": "project-lists/status-delete-unused",
+        "task": "A project administrator deletes a new status",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project statuses",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "project statuses",
+                "field": "Name",
+                "with": "Paused"
+            },
+            {
+                "do": "press",
+                "on": "project statuses",
+                "button": "Add status"
+            },
+            {
+                "do": "press",
+                "on": "project statuses",
+                "list": "Statuses",
+                "row": {
+                    "Status": "Paused"
+                },
+                "button": "Delete",
+                "answer": "accept"
+            },
+            {
+                "do": "read",
+                "on": "project statuses",
+                "list": "Statuses"
+            }
+        ]
+    },
+    {
+        "id": "project-lists/status-delete-used",
+        "task": "A project administrator deletes a status that issues use",
+        "role": "project administrator",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project statuses",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "project statuses",
+                "list": "Statuses",
+                "row": {
+                    "Status": "In progress"
+                },
+                "button": "Delete",
+                "answer": "accept"
+            },
+            {
+                "do": "open",
+                "on": "project statuses",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "project statuses",
+                "list": "Statuses"
+            }
+        ]
+    },
+    {
+        "id": "project-lists/status-empty",
+        "task": "A status without a name",
+        "role": "project administrator",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project statuses",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "project statuses",
+                "field": "Name",
+                "with": ""
+            },
+            {
+                "do": "press",
+                "on": "project statuses",
+                "button": "Add status"
+            },
+            {
+                "do": "read",
+                "on": "project statuses",
+                "list": "Statuses"
+            }
+        ]
+    },
+    {
+        "id": "project-lists/status-same-name",
+        "task": "A status with a name that is in use",
+        "role": "project administrator",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project statuses",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "project statuses",
+                "field": "Name",
+                "with": "New"
+            },
+            {
+                "do": "press",
+                "on": "project statuses",
+                "button": "Add status"
+            },
+            {
+                "do": "read",
+                "on": "project statuses",
+                "list": "Statuses"
+            }
+        ]
+    },
+    {
+        "id": "project-lists/status-script",
+        "task": "A script as the name of a status",
+        "role": "project administrator",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project statuses",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "project statuses",
+                "field": "Name",
+                "with": "<script>1</script>"
+            },
+            {
+                "do": "press",
+                "on": "project statuses",
+                "button": "Add status"
+            },
+            {
+                "do": "read",
+                "on": "project statuses",
+                "list": "Statuses"
+            },
+            {
+                "do": "open",
+                "on": "new issue",
+                "project": "Online Store"
+            },
+            {
+                "do": "read options",
+                "on": "new issue",
+                "field": "Status"
+            }
+        ]
+    },
+    {
+        "id": "project-lists/status-long",
+        "task": "A name of 80 characters for a status",
+        "role": "project administrator",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project statuses",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "project statuses",
+                "field": "Name",
+                "with": {
+                    "repeat": "x",
+                    "times": 80
+                }
+            },
+            {
+                "do": "press",
+                "on": "project statuses",
+                "button": "Add status"
+            },
+            {
+                "do": "read",
+                "on": "project statuses",
+                "list": "Statuses"
+            }
+        ]
+    },
+    {
+        "id": "project-lists/priority-rename",
+        "task": "A project administrator renames a priority that issues use",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project priorities",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "project priorities",
+                "list": "Priorities",
+                "row": {
+                    "Priority": "High"
+                },
+                "button": "Edit"
+            },
+            {
+                "do": "fill",
+                "on": "project priorities",
+                "field": "Edited name",
+                "with": "Someday"
+            },
+            {
+                "do": "press",
+                "on": "project priorities",
+                "list": "Priorities",
+                "row": {
+                    "Priority": "High"
+                },
+                "button": "Save row"
+            },
+            {
+                "do": "read",
+                "on": "project priorities",
+                "list": "Priorities"
+            },
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            }
+        ]
+    },
+    {
+        "id": "project-lists/priority-move",
+        "task": "A super user moves a priority up and down",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project priorities",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "project priorities",
+                "list": "Priorities",
+                "row": {
+                    "Priority": "High"
+                },
+                "button": "Move up"
+            },
+            {
+                "do": "read",
+                "on": "project priorities",
+                "list": "Priorities"
+            },
+            {
+                "do": "press",
+                "on": "project priorities",
+                "list": "Priorities",
+                "row": {
+                    "Priority": "High"
+                },
+                "button": "Move down"
+            },
+            {
+                "do": "read",
+                "on": "project priorities",
+                "list": "Priorities"
+            }
+        ]
+    },
+    {
+        "id": "project-lists/priority-delete-unused",
+        "task": "A project administrator deletes a new priority",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project priorities",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "project priorities",
+                "field": "Name",
+                "with": "Someday"
+            },
+            {
+                "do": "press",
+                "on": "project priorities",
+                "button": "Add priority"
+            },
+            {
+                "do": "press",
+                "on": "project priorities",
+                "list": "Priorities",
+                "row": {
+                    "Priority": "Someday"
+                },
+                "button": "Delete",
+                "answer": "accept"
+            },
+            {
+                "do": "read",
+                "on": "project priorities",
+                "list": "Priorities"
+            }
+        ]
+    },
+    {
+        "id": "project-lists/milestone-delete-used",
+        "task": "A project administrator deletes a milestone that issues use",
+        "role": "project administrator",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project milestones",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "project milestones",
+                "list": "Milestones",
+                "row": {
+                    "Milestone": "1.2"
+                },
+                "button": "Delete",
+                "answer": "accept"
+            },
+            {
+                "do": "open",
+                "on": "project milestones",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "project milestones",
+                "list": "Milestones"
+            }
+        ]
+    },
+    {
+        "id": "project-lists/milestone-script",
+        "task": "A script as the name of a milestone",
+        "role": "project administrator",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project milestones",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "project milestones",
+                "field": "Name",
+                "with": "<script>1</script>"
+            },
+            {
+                "do": "press",
+                "on": "project milestones",
+                "button": "Add milestone"
+            },
+            {
+                "do": "read",
+                "on": "project milestones",
+                "list": "Milestones"
+            },
+            {
+                "do": "open",
+                "on": "new issue",
+                "project": "Online Store"
+            },
+            {
+                "do": "read options",
+                "on": "new issue",
+                "field": "Milestone"
+            }
+        ]
+    },
+    {
+        "id": "project-lists/issue-type-add",
+        "task": "A project administrator adds a issue type",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project issue types",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "project issue types",
+                "field": "Name",
+                "with": "Question"
+            },
+            {
+                "do": "press",
+                "on": "project issue types",
+                "button": "Add issue type"
+            },
+            {
+                "do": "read",
+                "on": "project issue types",
+                "list": "Issue types"
+            }
+        ]
+    },
+    {
+        "id": "project-lists/issue-type-rename",
+        "task": "A project administrator renames a issue type that issues use",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project issue types",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "project issue types",
+                "list": "Issue types",
+                "row": {
+                    "Issue type": "Task"
+                },
+                "button": "Edit"
+            },
+            {
+                "do": "fill",
+                "on": "project issue types",
+                "field": "Edited name",
+                "with": "Question"
+            },
+            {
+                "do": "press",
+                "on": "project issue types",
+                "list": "Issue types",
+                "row": {
+                    "Issue type": "Task"
+                },
+                "button": "Save row"
+            },
+            {
+                "do": "read",
+                "on": "project issue types",
+                "list": "Issue types"
+            },
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            }
+        ]
+    },
+    {
+        "id": "project-lists/issue-type-move",
+        "task": "A super user moves a issue type up and down",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project issue types",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "project issue types",
+                "list": "Issue types",
+                "row": {
+                    "Issue type": "Task"
+                },
+                "button": "Move up"
+            },
+            {
+                "do": "read",
+                "on": "project issue types",
+                "list": "Issue types"
+            },
+            {
+                "do": "press",
+                "on": "project issue types",
+                "list": "Issue types",
+                "row": {
+                    "Issue type": "Task"
+                },
+                "button": "Move down"
+            },
+            {
+                "do": "read",
+                "on": "project issue types",
+                "list": "Issue types"
+            }
+        ]
+    },
+    {
+        "id": "project-lists/issue-type-delete-unused",
+        "task": "A project administrator deletes a new issue type",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project issue types",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "project issue types",
+                "field": "Name",
+                "with": "Question"
+            },
+            {
+                "do": "press",
+                "on": "project issue types",
+                "button": "Add issue type"
+            },
+            {
+                "do": "press",
+                "on": "project issue types",
+                "list": "Issue types",
+                "row": {
+                    "Issue type": "Question"
+                },
+                "button": "Delete",
+                "answer": "accept"
+            },
+            {
+                "do": "read",
+                "on": "project issue types",
+                "list": "Issue types"
+            }
+        ]
+    },
+    {
+        "id": "project-lists/issue-type-delete-used",
+        "task": "A project administrator deletes a issue type that issues use",
+        "role": "project administrator",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project issue types",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "project issue types",
+                "list": "Issue types",
+                "row": {
+                    "Issue type": "Task"
+                },
+                "button": "Delete",
+                "answer": "accept"
+            },
+            {
+                "do": "open",
+                "on": "project issue types",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "project issue types",
+                "list": "Issue types"
+            }
+        ]
+    },
+    {
+        "id": "project-lists/issue-type-empty",
+        "task": "A issue type without a name",
+        "role": "project administrator",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project issue types",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "project issue types",
+                "field": "Name",
+                "with": ""
+            },
+            {
+                "do": "press",
+                "on": "project issue types",
+                "button": "Add issue type"
+            },
+            {
+                "do": "read",
+                "on": "project issue types",
+                "list": "Issue types"
+            }
+        ]
+    },
+    {
+        "id": "project-lists/issue-type-same-name",
+        "task": "A issue type with a name that is in use",
+        "role": "project administrator",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project issue types",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "project issue types",
+                "field": "Name",
+                "with": "Bug"
+            },
+            {
+                "do": "press",
+                "on": "project issue types",
+                "button": "Add issue type"
+            },
+            {
+                "do": "read",
+                "on": "project issue types",
+                "list": "Issue types"
+            }
+        ]
+    },
+    {
+        "id": "project-lists/issue-type-script",
+        "task": "A script as the name of a issue type",
+        "role": "project administrator",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project issue types",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "project issue types",
+                "field": "Name",
+                "with": "<script>1</script>"
+            },
+            {
+                "do": "press",
+                "on": "project issue types",
+                "button": "Add issue type"
+            },
+            {
+                "do": "read",
+                "on": "project issue types",
+                "list": "Issue types"
+            },
+            {
+                "do": "open",
+                "on": "new issue",
+                "project": "Online Store"
+            },
+            {
+                "do": "read options",
+                "on": "new issue",
+                "field": "Type"
+            }
+        ]
+    },
+    {
+        "id": "project-lists/issue-type-long",
+        "task": "A name of 80 characters for a issue type",
+        "role": "project administrator",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project issue types",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "project issue types",
+                "field": "Name",
+                "with": {
+                    "repeat": "x",
+                    "times": 80
+                }
+            },
+            {
+                "do": "press",
+                "on": "project issue types",
+                "button": "Add issue type"
+            },
+            {
+                "do": "read",
+                "on": "project issue types",
+                "list": "Issue types"
+            }
+        ]
+    },
+    {
+        "id": "project-lists/resolution-delete-used",
+        "task": "A project administrator deletes a resolution that issues use",
+        "role": "project administrator",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project resolutions",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "project resolutions",
+                "list": "Resolutions",
+                "row": {
+                    "Resolution": "Fixed"
+                },
+                "button": "Delete",
+                "answer": "accept"
+            },
+            {
+                "do": "open",
+                "on": "project resolutions",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "project resolutions",
+                "list": "Resolutions"
+            }
+        ]
+    },
+    {
+        "id": "project-lists/resolution-refused",
+        "task": "A developer opens the page for each resolution",
+        "role": "developer",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project resolutions",
+                "project": "Online Store"
+            }
+        ]
+    },
+    {
+        "id": "project-lists/milestone-dates",
+        "task": "A project administrator adds a milestone with dates and notes",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project milestones",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "project milestones",
+                "field": "Name",
+                "with": "1.3"
+            },
+            {
+                "do": "fill",
+                "on": "project milestones",
+                "field": "Due date",
+                "with": {
+                    "days": 90
+                }
+            },
+            {
+                "do": "fill",
+                "on": "project milestones",
+                "field": "Notes",
+                "with": "Gift cards."
+            },
+            {
+                "do": "press",
+                "on": "project milestones",
+                "button": "Add milestone"
+            },
+            {
+                "do": "read",
+                "on": "project milestones",
+                "list": "Milestones"
+            }
+        ]
+    },
+    {
+        "id": "project-lists/milestone-complete",
+        "task": "A project administrator completes a milestone",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project milestones",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "project milestones",
+                "list": "Milestones",
+                "row": {
+                    "Milestone": "1.1"
+                },
+                "button": "Edit"
+            },
+            {
+                "do": "fill",
+                "on": "project milestones",
+                "field": "Edited release date",
+                "with": {
+                    "days": 0
+                }
+            },
+            {
+                "do": "tick",
+                "on": "project milestones",
+                "field": "Edited completed",
+                "to": true
+            },
+            {
+                "do": "press",
+                "on": "project milestones",
+                "list": "Milestones",
+                "row": {
+                    "Milestone": "1.1"
+                },
+                "button": "Save row"
+            },
+            {
+                "do": "read",
+                "on": "project milestones",
+                "list": "Milestones"
+            },
+            {
+                "do": "open",
+                "on": "new issue",
+                "project": "Online Store"
+            },
+            {
+                "do": "read options",
+                "on": "new issue",
+                "field": "Milestone"
+            }
+        ]
+    },
+    {
+        "id": "project-lists/milestone-word-date",
+        "task": "A word as the date of a milestone",
+        "role": "project administrator",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project milestones",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "project milestones",
+                "field": "Name",
+                "with": "1.3"
+            },
+            {
+                "do": "fill",
+                "on": "project milestones",
+                "field": "Due date",
+                "with": "spring"
+            },
+            {
+                "do": "press",
+                "on": "project milestones",
+                "button": "Add milestone"
+            },
+            {
+                "do": "read",
+                "on": "project milestones",
+                "list": "Milestones"
+            }
+        ]
+    }
+]

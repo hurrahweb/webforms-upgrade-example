@@ -1,0 +1,678 @@
+[
+    {
+        "id": "project-access/add-member",
+        "task": "A new member gets a role and can use it",
+        "role": "project administrator",
+        "secondRole": "quality assurance",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project members",
+                "project": "Staff Handbook"
+            },
+            {
+                "do": "choose",
+                "on": "project members",
+                "field": "All users",
+                "option": [
+                    "Quinn Fox"
+                ]
+            },
+            {
+                "do": "press",
+                "on": "project members",
+                "button": "Add user"
+            },
+            {
+                "do": "choose",
+                "on": "project members",
+                "field": "Username",
+                "option": "Quinn Fox"
+            },
+            {
+                "do": "choose",
+                "on": "project members",
+                "field": "All roles",
+                "option": "Reporter"
+            },
+            {
+                "do": "press",
+                "on": "project members",
+                "button": "Add role"
+            },
+            {
+                "do": "read options",
+                "on": "project members",
+                "field": "Assigned roles"
+            },
+            {
+                "do": "open",
+                "on": "new issue",
+                "project": "Staff Handbook",
+                "window": "second"
+            },
+            {
+                "do": "read button",
+                "on": "new issue",
+                "button": "Save",
+                "window": "second"
+            }
+        ]
+    },
+    {
+        "id": "project-access/add-to-private",
+        "task": "A person joins a private project and sees it",
+        "role": "super user",
+        "secondRole": "quality assurance",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project members",
+                "project": "Warehouse"
+            },
+            {
+                "do": "choose",
+                "on": "project members",
+                "field": "All users",
+                "option": [
+                    "Quinn Fox"
+                ]
+            },
+            {
+                "do": "press",
+                "on": "project members",
+                "button": "Add user"
+            },
+            {
+                "do": "read options",
+                "on": "project members",
+                "field": "Selected users"
+            },
+            {
+                "do": "open",
+                "on": "home",
+                "window": "second"
+            },
+            {
+                "do": "read",
+                "on": "home",
+                "list": "Projects",
+                "window": "second"
+            }
+        ]
+    },
+    {
+        "id": "project-access/remove-member",
+        "task": "A project administrator removes a member",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project members",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "project members",
+                "field": "Selected users",
+                "option": [
+                    "Eva Stone"
+                ]
+            },
+            {
+                "do": "press",
+                "on": "project members",
+                "button": "Remove user"
+            },
+            {
+                "do": "read options",
+                "on": "project members",
+                "field": "Selected users"
+            },
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Payment page times out"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "Assigned to"
+            }
+        ]
+    },
+    {
+        "id": "project-access/remove-role",
+        "task": "A developer loses the right to edit while an issue is open",
+        "role": "project administrator",
+        "secondRole": "developer",
+        "kind": "stale",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Product photos load slowly",
+                "window": "second"
+            },
+            {
+                "do": "open",
+                "on": "project members",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "project members",
+                "field": "Username",
+                "option": "Dan Wood"
+            },
+            {
+                "do": "choose",
+                "on": "project members",
+                "field": "Assigned roles",
+                "option": "Developer"
+            },
+            {
+                "do": "press",
+                "on": "project members",
+                "button": "Remove role"
+            },
+            {
+                "do": "choose",
+                "on": "issue",
+                "field": "Priority",
+                "option": "Low",
+                "window": "second"
+            },
+            {
+                "do": "press",
+                "on": "issue",
+                "button": "Save",
+                "window": "second"
+            },
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Product photos load slowly",
+                "window": "second"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "Priority",
+                "window": "second"
+            }
+        ]
+    },
+    {
+        "id": "project-access/members-refused",
+        "task": "A tester opens the member page",
+        "role": "quality assurance",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project members",
+                "project": "Online Store"
+            }
+        ]
+    },
+    {
+        "id": "project-access/role-add",
+        "task": "A project administrator adds a role",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project roles",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "project roles",
+                "button": "Add new role"
+            },
+            {
+                "do": "fill",
+                "on": "project roles",
+                "field": "Role name",
+                "with": "Editors"
+            },
+            {
+                "do": "fill",
+                "on": "project roles",
+                "field": "Description",
+                "with": "Checks texts"
+            },
+            {
+                "do": "tick",
+                "on": "project roles",
+                "field": "Add comments",
+                "to": true
+            },
+            {
+                "do": "tick",
+                "on": "project roles",
+                "field": "Edit issue titles",
+                "to": true
+            },
+            {
+                "do": "press",
+                "on": "project roles",
+                "button": "Save role"
+            },
+            {
+                "do": "open",
+                "on": "project roles",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "project roles",
+                "list": "Roles"
+            }
+        ]
+    },
+    {
+        "id": "project-access/role-no-name",
+        "task": "A role without a name",
+        "role": "project administrator",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project roles",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "project roles",
+                "button": "Add new role"
+            },
+            {
+                "do": "fill",
+                "on": "project roles",
+                "field": "Role name",
+                "with": ""
+            },
+            {
+                "do": "fill",
+                "on": "project roles",
+                "field": "Description",
+                "with": "Checks texts"
+            },
+            {
+                "do": "tick",
+                "on": "project roles",
+                "field": "Add comments",
+                "to": true
+            },
+            {
+                "do": "tick",
+                "on": "project roles",
+                "field": "Edit issue titles",
+                "to": true
+            },
+            {
+                "do": "press",
+                "on": "project roles",
+                "button": "Save role"
+            },
+            {
+                "do": "open",
+                "on": "project roles",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "project roles",
+                "list": "Roles"
+            }
+        ]
+    },
+    {
+        "id": "project-access/role-same-name",
+        "task": "A role with a name that is in use",
+        "role": "project administrator",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project roles",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "project roles",
+                "button": "Add new role"
+            },
+            {
+                "do": "fill",
+                "on": "project roles",
+                "field": "Role name",
+                "with": "Support"
+            },
+            {
+                "do": "fill",
+                "on": "project roles",
+                "field": "Description",
+                "with": "Checks texts"
+            },
+            {
+                "do": "tick",
+                "on": "project roles",
+                "field": "Add comments",
+                "to": true
+            },
+            {
+                "do": "tick",
+                "on": "project roles",
+                "field": "Edit issue titles",
+                "to": true
+            },
+            {
+                "do": "press",
+                "on": "project roles",
+                "button": "Save role"
+            },
+            {
+                "do": "open",
+                "on": "project roles",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "project roles",
+                "list": "Roles"
+            }
+        ]
+    },
+    {
+        "id": "project-access/role-script",
+        "task": "A script as the name of a role",
+        "role": "project administrator",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project roles",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "project roles",
+                "button": "Add new role"
+            },
+            {
+                "do": "fill",
+                "on": "project roles",
+                "field": "Role name",
+                "with": "<script>window.scriptRan=true</script>"
+            },
+            {
+                "do": "fill",
+                "on": "project roles",
+                "field": "Description",
+                "with": "Checks texts"
+            },
+            {
+                "do": "tick",
+                "on": "project roles",
+                "field": "Add comments",
+                "to": true
+            },
+            {
+                "do": "tick",
+                "on": "project roles",
+                "field": "Edit issue titles",
+                "to": true
+            },
+            {
+                "do": "press",
+                "on": "project roles",
+                "button": "Save role"
+            },
+            {
+                "do": "open",
+                "on": "project roles",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "project roles",
+                "list": "Roles"
+            }
+        ]
+    },
+    {
+        "id": "project-access/role-change",
+        "task": "Reporters get the right to edit issues",
+        "role": "project administrator",
+        "secondRole": "reporter",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project roles",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "project roles",
+                "list": "Roles",
+                "row": {
+                    "Name": "Reporter"
+                },
+                "button": "Edit"
+            },
+            {
+                "do": "tick",
+                "on": "project roles",
+                "field": "Edit issues",
+                "to": true
+            },
+            {
+                "do": "press",
+                "on": "project roles",
+                "button": "Save role"
+            },
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Product photos load slowly",
+                "window": "second"
+            },
+            {
+                "do": "read button",
+                "on": "issue",
+                "button": "Save",
+                "window": "second"
+            }
+        ]
+    },
+    {
+        "id": "project-access/role-delete",
+        "task": "A project administrator deletes an extra role",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project roles",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "project roles",
+                "list": "Roles",
+                "row": {
+                    "Name": "Support"
+                },
+                "button": "Edit"
+            },
+            {
+                "do": "press",
+                "on": "project roles",
+                "button": "Delete role",
+                "answer": "accept"
+            },
+            {
+                "do": "open",
+                "on": "project roles",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "project roles",
+                "list": "Roles"
+            }
+        ]
+    },
+    {
+        "id": "project-access/role-delete-built-in",
+        "task": "A project administrator looks for the delete button of a built-in role",
+        "role": "project administrator",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project roles",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "project roles",
+                "list": "Roles",
+                "row": {
+                    "Name": "Developer"
+                },
+                "button": "Edit"
+            },
+            {
+                "do": "read button",
+                "on": "project roles",
+                "button": "Delete role"
+            }
+        ]
+    },
+    {
+        "id": "project-access/role-read",
+        "task": "A super user reads the rights of a role",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project roles",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "project roles",
+                "list": "Roles",
+                "row": {
+                    "Name": "Quality Assurance"
+                },
+                "button": "Edit"
+            },
+            {
+                "do": "read",
+                "on": "project roles",
+                "field": "Close issues"
+            },
+            {
+                "do": "read",
+                "on": "project roles",
+                "field": "Re-open issues"
+            },
+            {
+                "do": "read",
+                "on": "project roles",
+                "field": "Delete issues"
+            },
+            {
+                "do": "read",
+                "on": "project roles",
+                "field": "Edit project"
+            }
+        ]
+    },
+    {
+        "id": "project-access/notify-add",
+        "task": "A project administrator adds a person to the project email",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project notifications",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "project notifications",
+                "field": "All users",
+                "option": [
+                    "Tom Reed"
+                ]
+            },
+            {
+                "do": "press",
+                "on": "project notifications",
+                "button": "Add user"
+            },
+            {
+                "do": "read options",
+                "on": "project notifications",
+                "field": "Notified users"
+            }
+        ]
+    },
+    {
+        "id": "project-access/notify-remove",
+        "task": "A project administrator removes a person from the project email",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project notifications",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "project notifications",
+                "field": "Notified users",
+                "option": [
+                    "Quinn Fox"
+                ]
+            },
+            {
+                "do": "press",
+                "on": "project notifications",
+                "button": "Remove user"
+            },
+            {
+                "do": "read options",
+                "on": "project notifications",
+                "field": "Notified users"
+            }
+        ]
+    },
+    {
+        "id": "project-access/notify-refused",
+        "task": "A reporter opens the project email page",
+        "role": "reporter",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project notifications",
+                "project": "Online Store"
+            }
+        ]
+    }
+]

@@ -1,0 +1,392 @@
+[
+    {
+        "id": "services/list-issue-types",
+        "task": "A program uses \"list issue types\"",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "call service",
+                "operation": "list issue types",
+                "with": {
+                    "project": "Online Store"
+                }
+            }
+        ]
+    },
+    {
+        "id": "services/list-issue-types-private",
+        "task": "A program uses \"list issue types\" on a private project without the user",
+        "role": "quality assurance",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "call service",
+                "operation": "list issue types",
+                "with": {
+                    "project": "Warehouse"
+                }
+            }
+        ]
+    },
+    {
+        "id": "services/list-issue-types-visitor",
+        "task": "A program uses \"list issue types\" without a sign-in",
+        "role": "visitor",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "call service",
+                "operation": "list issue types",
+                "with": {
+                    "project": "Online Store"
+                }
+            }
+        ]
+    },
+    {
+        "id": "services/find-project",
+        "task": "A program finds a project by its code",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "call service",
+                "operation": "find project",
+                "with": {
+                    "code": "STORE"
+                }
+            }
+        ]
+    },
+    {
+        "id": "services/find-project-missing",
+        "task": "A program looks for a code that does not exist",
+        "role": "developer",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "call service",
+                "operation": "find project",
+                "with": {
+                    "code": "NONE"
+                }
+            }
+        ]
+    },
+    {
+        "id": "services/valid-issue",
+        "task": "A program checks an issue number",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "call service",
+                "operation": "is valid issue",
+                "with": {
+                    "issue": "Payment page times out"
+                }
+            }
+        ]
+    },
+    {
+        "id": "services/valid-issue-missing",
+        "task": "A program checks a number that does not exist",
+        "role": "developer",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "call service",
+                "operation": "is valid issue",
+                "with": {
+                    "issue": {
+                        "missing": true
+                    }
+                }
+            }
+        ]
+    },
+    {
+        "id": "services/valid-issue-zero",
+        "task": "A program checks the number 0",
+        "role": "developer",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "call service",
+                "operation": "is valid issue",
+                "with": {
+                    "issue": {
+                        "badId": "0"
+                    }
+                }
+            }
+        ]
+    },
+    {
+        "id": "services/add-revision-private",
+        "task": "A program adds a revision to a private project without the user",
+        "role": "quality assurance",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "call service",
+                "operation": "add revision",
+                "with": {
+                    "issue": "Stock count is off by one box",
+                    "revision": "482",
+                    "repository": "web-shop",
+                    "author": "dan.wood",
+                    "date": "2026-12-01",
+                    "message": "Smaller photos",
+                    "changeset": "a1b2c3",
+                    "branch": "main"
+                }
+            }
+        ]
+    },
+    {
+        "id": "services/add-revision-visitor",
+        "task": "A program adds a revision without a sign-in",
+        "role": "visitor",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "call service",
+                "operation": "add revision",
+                "with": {
+                    "issue": "Product photos load slowly",
+                    "revision": "482",
+                    "repository": "web-shop",
+                    "author": "dan.wood",
+                    "date": "2026-12-01",
+                    "message": "Smaller photos",
+                    "changeset": "a1b2c3",
+                    "branch": "main"
+                }
+            }
+        ]
+    },
+    {
+        "id": "services/add-attachment",
+        "task": "A program adds a file",
+        "role": "reporter",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "call service",
+                "operation": "add attachment",
+                "with": {
+                    "issue": "Product photos load slowly",
+                    "user": "tom.reed",
+                    "file": "cart-log.txt",
+                    "description": "The log"
+                }
+            },
+            {
+                "do": "open",
+                "on": "issue attachments",
+                "issue": "Product photos load slowly"
+            },
+            {
+                "do": "read",
+                "on": "issue attachments",
+                "list": "Attachments"
+            }
+        ]
+    },
+    {
+        "id": "services/add-category",
+        "task": "A program adds a category for a project administrator",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "call service",
+                "operation": "add category",
+                "with": {
+                    "project": "Online Store",
+                    "name": "Returns",
+                    "parent": "0"
+                }
+            },
+            {
+                "do": "open",
+                "on": "project categories",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "project categories",
+                "list": "Categories"
+            }
+        ]
+    },
+    {
+        "id": "services/rename-category-refused",
+        "task": "A program renames a category for a developer",
+        "role": "developer",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "call service",
+                "operation": "rename category",
+                "with": {
+                    "project": "Online Store",
+                    "category": "Cart",
+                    "name": "Basket"
+                }
+            },
+            {
+                "do": "call service",
+                "operation": "list categories",
+                "with": {
+                    "project": "Online Store"
+                }
+            }
+        ]
+    },
+    {
+        "id": "services/move-category",
+        "task": "A program moves a category for a project administrator",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "call service",
+                "operation": "move category",
+                "with": {
+                    "project": "Online Store",
+                    "category": "Shipping",
+                    "parent": "Catalog"
+                }
+            },
+            {
+                "do": "open",
+                "on": "project categories",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "project categories",
+                "list": "Categories"
+            }
+        ]
+    },
+    {
+        "id": "services/move-category-refused",
+        "task": "A program moves a category for a developer",
+        "role": "developer",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "call service",
+                "operation": "move category",
+                "with": {
+                    "project": "Online Store",
+                    "category": "Shipping",
+                    "parent": "Catalog"
+                }
+            },
+            {
+                "do": "call service",
+                "operation": "list categories",
+                "with": {
+                    "project": "Online Store"
+                }
+            }
+        ]
+    },
+    {
+        "id": "services/delete-category",
+        "task": "A program deletes a category for a project administrator",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "call service",
+                "operation": "delete category",
+                "with": {
+                    "project": "Online Store",
+                    "category": "Accounts"
+                }
+            },
+            {
+                "do": "open",
+                "on": "project categories",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "project categories",
+                "list": "Categories"
+            }
+        ]
+    },
+    {
+        "id": "services/delete-category-refused",
+        "task": "A program deletes a category for a developer",
+        "role": "developer",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "call service",
+                "operation": "delete category",
+                "with": {
+                    "project": "Online Store",
+                    "category": "Accounts"
+                }
+            },
+            {
+                "do": "call service",
+                "operation": "list categories",
+                "with": {
+                    "project": "Online Store"
+                }
+            }
+        ]
+    },
+    {
+        "id": "services/add-category-no-name",
+        "task": "A program adds a category without a name",
+        "role": "project administrator",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "call service",
+                "operation": "add category",
+                "with": {
+                    "project": "Online Store",
+                    "name": "",
+                    "parent": "0"
+                }
+            },
+            {
+                "do": "open",
+                "on": "project categories",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "project categories",
+                "list": "Categories"
+            }
+        ]
+    },
+    {
+        "id": "services/list-issues",
+        "task": "A program lists issues",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "call service",
+                "operation": "list issues",
+                "with": {
+                    "project": "Online Store",
+                    "filter": ""
+                }
+            }
+        ]
+    }
+]

@@ -1,0 +1,453 @@
+[
+    {
+        "id": "new-project/complete",
+        "task": "A super user creates a project with every step",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "new project"
+            },
+            {
+                "do": "press",
+                "on": "new project",
+                "button": "Next"
+            },
+            {
+                "do": "fill",
+                "on": "project details",
+                "field": "Name",
+                "with": "Garden"
+            },
+            {
+                "do": "fill",
+                "on": "project details",
+                "field": "Description",
+                "with": "Plans for the garden."
+            },
+            {
+                "do": "fill",
+                "on": "project details",
+                "field": "Code",
+                "with": "GARD"
+            },
+            {
+                "do": "choose",
+                "on": "project details",
+                "field": "Manager",
+                "option": "Peter Lane"
+            },
+            {
+                "do": "choose",
+                "on": "project details",
+                "field": "Access type",
+                "option": "Public"
+            },
+            {
+                "do": "press",
+                "on": "new project",
+                "button": "Next"
+            },
+            {
+                "do": "press",
+                "on": "project categories",
+                "button": "Add category"
+            },
+            {
+                "do": "fill",
+                "on": "project categories",
+                "field": "Name",
+                "with": "Plants"
+            },
+            {
+                "do": "press",
+                "on": "project categories",
+                "button": "Add category"
+            },
+            {
+                "do": "press",
+                "on": "new project",
+                "button": "Next"
+            },
+            {
+                "do": "fill",
+                "on": "project statuses",
+                "field": "Name",
+                "with": "Open"
+            },
+            {
+                "do": "press",
+                "on": "project statuses",
+                "button": "Add status"
+            },
+            {
+                "do": "press",
+                "on": "new project",
+                "button": "Next"
+            },
+            {
+                "do": "fill",
+                "on": "project priorities",
+                "field": "Name",
+                "with": "Normal"
+            },
+            {
+                "do": "press",
+                "on": "project priorities",
+                "button": "Add priority"
+            },
+            {
+                "do": "press",
+                "on": "new project",
+                "button": "Next"
+            },
+            {
+                "do": "fill",
+                "on": "project milestones",
+                "field": "Name",
+                "with": "First"
+            },
+            {
+                "do": "press",
+                "on": "project milestones",
+                "button": "Add milestone"
+            },
+            {
+                "do": "press",
+                "on": "new project",
+                "button": "Next"
+            },
+            {
+                "do": "fill",
+                "on": "project issue types",
+                "field": "Name",
+                "with": "Job"
+            },
+            {
+                "do": "press",
+                "on": "project issue types",
+                "button": "Add issue type"
+            },
+            {
+                "do": "press",
+                "on": "new project",
+                "button": "Next"
+            },
+            {
+                "do": "fill",
+                "on": "project resolutions",
+                "field": "Name",
+                "with": "Done"
+            },
+            {
+                "do": "press",
+                "on": "project resolutions",
+                "button": "Add resolution"
+            },
+            {
+                "do": "press",
+                "on": "new project",
+                "button": "Next"
+            },
+            {
+                "do": "choose",
+                "on": "project members",
+                "field": "All users",
+                "option": [
+                    "Dan Wood"
+                ]
+            },
+            {
+                "do": "press",
+                "on": "project members",
+                "button": "Add user"
+            },
+            {
+                "do": "press",
+                "on": "new project",
+                "button": "Next"
+            },
+            {
+                "do": "press",
+                "on": "new project",
+                "button": "Next"
+            },
+            {
+                "do": "open",
+                "on": "project list"
+            },
+            {
+                "do": "read",
+                "on": "project list",
+                "list": "Projects"
+            }
+        ]
+    },
+    {
+        "id": "new-project/path-outside",
+        "task": "An upload path that leaves the folder",
+        "role": "super user",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "new project"
+            },
+            {
+                "do": "press",
+                "on": "new project",
+                "button": "Next"
+            },
+            {
+                "do": "fill",
+                "on": "project details",
+                "field": "Name",
+                "with": "Garden"
+            },
+            {
+                "do": "fill",
+                "on": "project details",
+                "field": "Description",
+                "with": "Plans for the garden."
+            },
+            {
+                "do": "fill",
+                "on": "project details",
+                "field": "Code",
+                "with": "GARD"
+            },
+            {
+                "do": "choose",
+                "on": "project details",
+                "field": "Manager",
+                "option": "Peter Lane"
+            },
+            {
+                "do": "choose",
+                "on": "project details",
+                "field": "Access type",
+                "option": "Public"
+            },
+            {
+                "do": "tick",
+                "on": "project details",
+                "field": "Allow attachments",
+                "to": true
+            },
+            {
+                "do": "choose",
+                "on": "project details",
+                "field": "Storage type",
+                "option": "File system"
+            },
+            {
+                "do": "fill",
+                "on": "project details",
+                "field": "Upload path",
+                "with": "..\\..\\outside"
+            },
+            {
+                "do": "press",
+                "on": "new project",
+                "button": "Next"
+            },
+            {
+                "do": "read",
+                "on": "new project",
+                "value": "Step title"
+            }
+        ]
+    },
+    {
+        "id": "new-project/no-category",
+        "task": "A new project without a category",
+        "role": "super user",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "new project"
+            },
+            {
+                "do": "press",
+                "on": "new project",
+                "button": "Next"
+            },
+            {
+                "do": "fill",
+                "on": "project details",
+                "field": "Name",
+                "with": "Garden"
+            },
+            {
+                "do": "fill",
+                "on": "project details",
+                "field": "Description",
+                "with": "Plans for the garden."
+            },
+            {
+                "do": "fill",
+                "on": "project details",
+                "field": "Code",
+                "with": "GARD"
+            },
+            {
+                "do": "choose",
+                "on": "project details",
+                "field": "Manager",
+                "option": "Peter Lane"
+            },
+            {
+                "do": "choose",
+                "on": "project details",
+                "field": "Access type",
+                "option": "Public"
+            },
+            {
+                "do": "press",
+                "on": "new project",
+                "button": "Next"
+            },
+            {
+                "do": "press",
+                "on": "new project",
+                "button": "Next"
+            },
+            {
+                "do": "read",
+                "on": "new project",
+                "value": "Step title"
+            }
+        ]
+    },
+    {
+        "id": "new-project/back",
+        "task": "A super user goes one step back",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "new project"
+            },
+            {
+                "do": "press",
+                "on": "new project",
+                "button": "Next"
+            },
+            {
+                "do": "fill",
+                "on": "project details",
+                "field": "Name",
+                "with": "Garden"
+            },
+            {
+                "do": "fill",
+                "on": "project details",
+                "field": "Description",
+                "with": "Plans for the garden."
+            },
+            {
+                "do": "fill",
+                "on": "project details",
+                "field": "Code",
+                "with": "GARD"
+            },
+            {
+                "do": "choose",
+                "on": "project details",
+                "field": "Manager",
+                "option": "Peter Lane"
+            },
+            {
+                "do": "choose",
+                "on": "project details",
+                "field": "Access type",
+                "option": "Public"
+            },
+            {
+                "do": "press",
+                "on": "new project",
+                "button": "Next"
+            },
+            {
+                "do": "press",
+                "on": "new project",
+                "button": "Back"
+            },
+            {
+                "do": "read",
+                "on": "project details",
+                "field": "Name"
+            }
+        ]
+    },
+    {
+        "id": "new-project/cancel",
+        "task": "A super user cancels a new project",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "new project"
+            },
+            {
+                "do": "press",
+                "on": "new project",
+                "button": "Next"
+            },
+            {
+                "do": "press",
+                "on": "new project",
+                "button": "Cancel"
+            },
+            {
+                "do": "open",
+                "on": "project list"
+            },
+            {
+                "do": "read",
+                "on": "project list",
+                "list": "Projects"
+            }
+        ]
+    },
+    {
+        "id": "new-project/refused-project-administrator",
+        "task": "A project administrator opens the new project page",
+        "role": "project administrator",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "new project"
+            }
+        ]
+    },
+    {
+        "id": "new-project/refused-reporter",
+        "task": "A reporter opens the new project page",
+        "role": "reporter",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "new project"
+            }
+        ]
+    },
+    {
+        "id": "new-project/refused-visitor",
+        "task": "A visitor opens the new project page",
+        "role": "visitor",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "new project"
+            }
+        ]
+    }
+]

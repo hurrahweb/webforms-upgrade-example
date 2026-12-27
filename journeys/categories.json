@@ -1,0 +1,343 @@
+[
+    {
+        "id": "categories/add-below",
+        "task": "A project administrator adds a category below another",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project categories",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "project categories",
+                "list": "Categories",
+                "row": {
+                    "Name": "Checkout"
+                },
+                "button": "Add below"
+            },
+            {
+                "do": "fill",
+                "on": "project categories",
+                "field": "Name",
+                "with": "Receipts"
+            },
+            {
+                "do": "press",
+                "on": "project categories",
+                "button": "Add category"
+            },
+            {
+                "do": "read",
+                "on": "project categories",
+                "list": "Categories"
+            }
+        ]
+    },
+    {
+        "id": "categories/move",
+        "task": "A project administrator moves a category",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project categories",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "project categories",
+                "list": "Categories",
+                "row": {
+                    "Name": "Search"
+                },
+                "button": "Move below",
+                "value": "Accounts"
+            },
+            {
+                "do": "read",
+                "on": "project categories",
+                "list": "Categories"
+            }
+        ]
+    },
+    {
+        "id": "categories/delete-to-existing",
+        "task": "A project administrator deletes a category and moves its issues",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project categories",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "project categories",
+                "list": "Categories",
+                "row": {
+                    "Name": "Accounts"
+                },
+                "button": "Delete"
+            },
+            {
+                "do": "choose",
+                "on": "project categories",
+                "field": "What happens to the issues",
+                "option": "Move to an existing category"
+            },
+            {
+                "do": "choose",
+                "on": "project categories",
+                "field": "Existing category",
+                "option": "Cart"
+            },
+            {
+                "do": "press",
+                "on": "project categories",
+                "button": "Confirm delete"
+            },
+            {
+                "do": "read",
+                "on": "project categories",
+                "list": "Categories"
+            },
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            }
+        ]
+    },
+    {
+        "id": "categories/delete-to-new",
+        "task": "A project administrator deletes a category and moves its issues to a new one",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project categories",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "project categories",
+                "list": "Categories",
+                "row": {
+                    "Name": "Accounts"
+                },
+                "button": "Delete"
+            },
+            {
+                "do": "choose",
+                "on": "project categories",
+                "field": "What happens to the issues",
+                "option": "Move to a new category"
+            },
+            {
+                "do": "fill",
+                "on": "project categories",
+                "field": "New category",
+                "with": "People"
+            },
+            {
+                "do": "press",
+                "on": "project categories",
+                "button": "Confirm delete"
+            },
+            {
+                "do": "read",
+                "on": "project categories",
+                "list": "Categories"
+            },
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            }
+        ]
+    },
+    {
+        "id": "categories/delete-to-itself",
+        "task": "The issues move to the category that is deleted",
+        "role": "project administrator",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project categories",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "project categories",
+                "list": "Categories",
+                "row": {
+                    "Name": "Accounts"
+                },
+                "button": "Delete"
+            },
+            {
+                "do": "choose",
+                "on": "project categories",
+                "field": "What happens to the issues",
+                "option": "Move to an existing category"
+            },
+            {
+                "do": "choose",
+                "on": "project categories",
+                "field": "Existing category",
+                "option": "Accounts"
+            },
+            {
+                "do": "press",
+                "on": "project categories",
+                "button": "Confirm delete"
+            },
+            {
+                "do": "read",
+                "on": "project categories",
+                "list": "Categories"
+            },
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            }
+        ]
+    },
+    {
+        "id": "categories/delete-to-new-empty",
+        "task": "The new category has no name",
+        "role": "project administrator",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project categories",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "project categories",
+                "list": "Categories",
+                "row": {
+                    "Name": "Accounts"
+                },
+                "button": "Delete"
+            },
+            {
+                "do": "choose",
+                "on": "project categories",
+                "field": "What happens to the issues",
+                "option": "Move to a new category"
+            },
+            {
+                "do": "fill",
+                "on": "project categories",
+                "field": "New category",
+                "with": ""
+            },
+            {
+                "do": "press",
+                "on": "project categories",
+                "button": "Confirm delete"
+            },
+            {
+                "do": "read",
+                "on": "project categories",
+                "list": "Categories"
+            },
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            }
+        ]
+    },
+    {
+        "id": "categories/delete-parent",
+        "task": "A category with categories below it",
+        "role": "project administrator",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project categories",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "project categories",
+                "list": "Categories",
+                "row": {
+                    "Name": "Checkout"
+                },
+                "button": "Delete"
+            },
+            {
+                "do": "read",
+                "on": "project categories",
+                "list": "Categories"
+            }
+        ]
+    },
+    {
+        "id": "categories/delete-cancel",
+        "task": "A project administrator cancels a delete",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project categories",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "project categories",
+                "list": "Categories",
+                "row": {
+                    "Name": "Accounts"
+                },
+                "button": "Delete"
+            },
+            {
+                "do": "press",
+                "on": "project categories",
+                "button": "Cancel delete"
+            },
+            {
+                "do": "read",
+                "on": "project categories",
+                "list": "Categories"
+            }
+        ]
+    }
+]

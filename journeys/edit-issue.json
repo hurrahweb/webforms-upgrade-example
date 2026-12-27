@@ -1,0 +1,1203 @@
+[
+    {
+        "id": "edit-issue/status-in-progress",
+        "task": "A developer sets Status to In progress",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Product photos load slowly"
+            },
+            {
+                "do": "choose",
+                "on": "issue",
+                "field": "Status",
+                "option": "In progress"
+            },
+            {
+                "do": "press",
+                "on": "issue",
+                "button": "Save"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "Status"
+            },
+            {
+                "do": "read",
+                "on": "issue history",
+                "list": "Changes"
+            }
+        ]
+    },
+    {
+        "id": "edit-issue/priority-critical",
+        "task": "A developer sets Priority to Critical",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Product photos load slowly"
+            },
+            {
+                "do": "choose",
+                "on": "issue",
+                "field": "Priority",
+                "option": "Critical"
+            },
+            {
+                "do": "press",
+                "on": "issue",
+                "button": "Save"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "Priority"
+            },
+            {
+                "do": "read",
+                "on": "issue history",
+                "list": "Changes"
+            }
+        ]
+    },
+    {
+        "id": "edit-issue/category-shipping",
+        "task": "A developer sets Category to Shipping",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Product photos load slowly"
+            },
+            {
+                "do": "choose",
+                "on": "issue",
+                "field": "Category",
+                "option": "Shipping"
+            },
+            {
+                "do": "press",
+                "on": "issue",
+                "button": "Save"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "Category"
+            },
+            {
+                "do": "read",
+                "on": "issue history",
+                "list": "Changes"
+            }
+        ]
+    },
+    {
+        "id": "edit-issue/milestone-1-2",
+        "task": "A developer sets Milestone to 1.2",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Product photos load slowly"
+            },
+            {
+                "do": "choose",
+                "on": "issue",
+                "field": "Milestone",
+                "option": "1.2"
+            },
+            {
+                "do": "press",
+                "on": "issue",
+                "button": "Save"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "Milestone"
+            },
+            {
+                "do": "read",
+                "on": "issue history",
+                "list": "Changes"
+            }
+        ]
+    },
+    {
+        "id": "edit-issue/type-task",
+        "task": "A developer sets Type to Task",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Product photos load slowly"
+            },
+            {
+                "do": "choose",
+                "on": "issue",
+                "field": "Type",
+                "option": "Task"
+            },
+            {
+                "do": "press",
+                "on": "issue",
+                "button": "Save"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "Type"
+            },
+            {
+                "do": "read",
+                "on": "issue history",
+                "list": "Changes"
+            }
+        ]
+    },
+    {
+        "id": "edit-issue/assigned-to-eva-stone",
+        "task": "A developer sets Assigned to to Eva Stone",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Product photos load slowly"
+            },
+            {
+                "do": "choose",
+                "on": "issue",
+                "field": "Assigned to",
+                "option": "Eva Stone"
+            },
+            {
+                "do": "press",
+                "on": "issue",
+                "button": "Save"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "Assigned to"
+            },
+            {
+                "do": "read",
+                "on": "issue history",
+                "list": "Changes"
+            }
+        ]
+    },
+    {
+        "id": "edit-issue/owned-by-quinn-fox",
+        "task": "A developer sets Owned by to Quinn Fox",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Product photos load slowly"
+            },
+            {
+                "do": "choose",
+                "on": "issue",
+                "field": "Owned by",
+                "option": "Quinn Fox"
+            },
+            {
+                "do": "press",
+                "on": "issue",
+                "button": "Save"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "Owned by"
+            },
+            {
+                "do": "read",
+                "on": "issue history",
+                "list": "Changes"
+            }
+        ]
+    },
+    {
+        "id": "edit-issue/milestone-none",
+        "task": "A developer sets Milestone to nothing",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Product photos load slowly"
+            },
+            {
+                "do": "choose",
+                "on": "issue",
+                "field": "Milestone",
+                "option": ""
+            },
+            {
+                "do": "press",
+                "on": "issue",
+                "button": "Save"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "Milestone"
+            },
+            {
+                "do": "read",
+                "on": "issue history",
+                "list": "Changes"
+            }
+        ]
+    },
+    {
+        "id": "edit-issue/assigned-to-none",
+        "task": "A developer sets Assigned to to nothing",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Product photos load slowly"
+            },
+            {
+                "do": "choose",
+                "on": "issue",
+                "field": "Assigned to",
+                "option": ""
+            },
+            {
+                "do": "press",
+                "on": "issue",
+                "button": "Save"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "Assigned to"
+            },
+            {
+                "do": "read",
+                "on": "issue history",
+                "list": "Changes"
+            }
+        ]
+    },
+    {
+        "id": "edit-issue/category-payment",
+        "task": "A developer sets Category to Payment",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Product photos load slowly"
+            },
+            {
+                "do": "choose",
+                "on": "issue",
+                "field": "Category",
+                "option": "Payment"
+            },
+            {
+                "do": "press",
+                "on": "issue",
+                "button": "Save"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "Category"
+            },
+            {
+                "do": "read",
+                "on": "issue history",
+                "list": "Changes"
+            }
+        ]
+    },
+    {
+        "id": "edit-issue/estimation",
+        "task": "An estimation with a fraction on an issue",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Product photos load slowly"
+            },
+            {
+                "do": "fill",
+                "on": "issue",
+                "field": "Estimation",
+                "with": "2.75"
+            },
+            {
+                "do": "press",
+                "on": "issue",
+                "button": "Save"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "Estimation"
+            }
+        ]
+    },
+    {
+        "id": "edit-issue/percent",
+        "task": "A new percent complete on an issue",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Product photos load slowly"
+            },
+            {
+                "do": "fill",
+                "on": "issue",
+                "field": "Percent complete",
+                "with": "80"
+            },
+            {
+                "do": "press",
+                "on": "issue",
+                "button": "Save"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "Percent complete"
+            }
+        ]
+    },
+    {
+        "id": "edit-issue/word-estimation",
+        "task": "A word as the estimation on an issue",
+        "role": "developer",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Product photos load slowly"
+            },
+            {
+                "do": "fill",
+                "on": "issue",
+                "field": "Estimation",
+                "with": "many"
+            },
+            {
+                "do": "press",
+                "on": "issue",
+                "button": "Save"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "Estimation"
+            }
+        ]
+    },
+    {
+        "id": "edit-issue/estimation-three-decimals",
+        "task": "An estimation with three decimals on an issue",
+        "role": "developer",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Product photos load slowly"
+            },
+            {
+                "do": "fill",
+                "on": "issue",
+                "field": "Estimation",
+                "with": "1.239"
+            },
+            {
+                "do": "press",
+                "on": "issue",
+                "button": "Save"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "Estimation"
+            }
+        ]
+    },
+    {
+        "id": "edit-issue/percent-101",
+        "task": "101 percent complete on an issue",
+        "role": "developer",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Product photos load slowly"
+            },
+            {
+                "do": "fill",
+                "on": "issue",
+                "field": "Percent complete",
+                "with": "101"
+            },
+            {
+                "do": "press",
+                "on": "issue",
+                "button": "Save"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "Percent complete"
+            }
+        ]
+    },
+    {
+        "id": "edit-issue/percent-negative",
+        "task": "A negative percent complete on an issue",
+        "role": "developer",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Product photos load slowly"
+            },
+            {
+                "do": "fill",
+                "on": "issue",
+                "field": "Percent complete",
+                "with": "-1"
+            },
+            {
+                "do": "press",
+                "on": "issue",
+                "button": "Save"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "Percent complete"
+            }
+        ]
+    },
+    {
+        "id": "edit-issue/title",
+        "task": "A tester changes a title",
+        "role": "quality assurance",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Show stock on the product page"
+            },
+            {
+                "do": "press",
+                "on": "issue",
+                "button": "Edit title"
+            },
+            {
+                "do": "fill",
+                "on": "issue",
+                "field": "Title",
+                "with": "Show the stock level"
+            },
+            {
+                "do": "press",
+                "on": "issue",
+                "button": "Save"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "value": "Title"
+            },
+            {
+                "do": "read",
+                "on": "issue history",
+                "list": "Changes"
+            }
+        ]
+    },
+    {
+        "id": "edit-issue/title-script",
+        "task": "A script as the new title",
+        "role": "project administrator",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Show stock on the product page"
+            },
+            {
+                "do": "press",
+                "on": "issue",
+                "button": "Edit title"
+            },
+            {
+                "do": "fill",
+                "on": "issue",
+                "field": "Title",
+                "with": "<script>window.scriptRan=true</script>"
+            },
+            {
+                "do": "press",
+                "on": "issue",
+                "button": "Save"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "value": "Title"
+            },
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            }
+        ]
+    },
+    {
+        "id": "edit-issue/title-long",
+        "task": "A new title of 600 characters",
+        "role": "project administrator",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Show stock on the product page"
+            },
+            {
+                "do": "press",
+                "on": "issue",
+                "button": "Edit title"
+            },
+            {
+                "do": "fill",
+                "on": "issue",
+                "field": "Title",
+                "with": {
+                    "repeat": "x",
+                    "times": 600
+                }
+            },
+            {
+                "do": "press",
+                "on": "issue",
+                "button": "Save"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "value": "Title"
+            }
+        ]
+    },
+    {
+        "id": "edit-issue/close",
+        "task": "A tester closes an issue",
+        "role": "quality assurance",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Card number field loses focus"
+            },
+            {
+                "do": "read options",
+                "on": "issue",
+                "field": "Status"
+            },
+            {
+                "do": "choose",
+                "on": "issue",
+                "field": "Status",
+                "option": "Closed"
+            },
+            {
+                "do": "choose",
+                "on": "issue",
+                "field": "Resolution",
+                "option": "Fixed"
+            },
+            {
+                "do": "press",
+                "on": "issue",
+                "button": "Save"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "Status"
+            },
+            {
+                "do": "read mail",
+                "to": "eva.stone"
+            }
+        ]
+    },
+    {
+        "id": "edit-issue/close-developer",
+        "task": "A developer has no right to close an issue",
+        "role": "developer",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Card number field loses focus"
+            },
+            {
+                "do": "read options",
+                "on": "issue",
+                "field": "Status"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "Status"
+            }
+        ]
+    },
+    {
+        "id": "edit-issue/reopen",
+        "task": "A project administrator reopens a closed issue",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Menu closes too fast"
+            },
+            {
+                "do": "choose",
+                "on": "issue",
+                "field": "Status",
+                "option": "New"
+            },
+            {
+                "do": "press",
+                "on": "issue",
+                "button": "Save"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "Status"
+            }
+        ]
+    },
+    {
+        "id": "edit-issue/edit-closed",
+        "task": "A developer looks at a closed issue",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Shipping cost shows twice"
+            },
+            {
+                "do": "read button",
+                "on": "issue",
+                "button": "Save"
+            },
+            {
+                "do": "read options",
+                "on": "issue",
+                "field": "Status"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "Resolution"
+            }
+        ]
+    },
+    {
+        "id": "edit-issue/make-private",
+        "task": "A project administrator makes an issue private",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Product photos load slowly"
+            },
+            {
+                "do": "tick",
+                "on": "issue",
+                "field": "Private",
+                "to": true
+            },
+            {
+                "do": "press",
+                "on": "issue",
+                "button": "Save"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "Private"
+            }
+        ]
+    },
+    {
+        "id": "edit-issue/private-hides",
+        "task": "An issue becomes private, and a reader loses it",
+        "role": "project administrator",
+        "secondRole": "read only",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Show stock on the product page",
+                "window": "second"
+            },
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Show stock on the product page"
+            },
+            {
+                "do": "tick",
+                "on": "issue",
+                "field": "Private",
+                "to": true
+            },
+            {
+                "do": "press",
+                "on": "issue",
+                "button": "Save"
+            },
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Show stock on the product page",
+                "window": "second"
+            }
+        ]
+    },
+    {
+        "id": "edit-issue/custom-fields",
+        "task": "A developer changes custom fields",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Cart total is wrong after a coupon"
+            },
+            {
+                "do": "choose",
+                "on": "issue",
+                "field": "custom: Browser",
+                "option": "Edge"
+            },
+            {
+                "do": "tick",
+                "on": "issue",
+                "field": "custom: Can repeat",
+                "to": false
+            },
+            {
+                "do": "press",
+                "on": "issue",
+                "button": "Save"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "custom: Browser"
+            },
+            {
+                "do": "read",
+                "on": "issue history",
+                "list": "Changes"
+            }
+        ]
+    },
+    {
+        "id": "edit-issue/no-change",
+        "task": "A developer saves an issue without a change",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Sort products by price"
+            },
+            {
+                "do": "press",
+                "on": "issue",
+                "button": "Save"
+            },
+            {
+                "do": "read",
+                "on": "issue history",
+                "list": "Changes"
+            }
+        ]
+    },
+    {
+        "id": "edit-issue/save-and-return",
+        "task": "A developer saves and goes back to the list",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Online Store"
+            },
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Sort products by price"
+            },
+            {
+                "do": "choose",
+                "on": "issue",
+                "field": "Priority",
+                "option": "Low"
+            },
+            {
+                "do": "press",
+                "on": "issue",
+                "button": "Save and return"
+            }
+        ]
+    },
+    {
+        "id": "edit-issue/cancel",
+        "task": "A developer cancels a change",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Online Store"
+            },
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Sort products by price"
+            },
+            {
+                "do": "choose",
+                "on": "issue",
+                "field": "Priority",
+                "option": "Low"
+            },
+            {
+                "do": "press",
+                "on": "issue",
+                "button": "Cancel"
+            },
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Sort products by price"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "Priority"
+            }
+        ]
+    },
+    {
+        "id": "edit-issue/assign-email",
+        "task": "The new assignee gets an email",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Accept bank transfer"
+            },
+            {
+                "do": "choose",
+                "on": "issue",
+                "field": "Assigned to",
+                "option": "Dan Wood"
+            },
+            {
+                "do": "press",
+                "on": "issue",
+                "button": "Save"
+            },
+            {
+                "do": "read mail",
+                "to": "dan.wood"
+            },
+            {
+                "do": "read mail",
+                "to": "quinn.fox"
+            }
+        ]
+    },
+    {
+        "id": "edit-issue/two-editors-same-field",
+        "task": "Two people change the same field at the same time",
+        "role": "developer",
+        "secondRole": "project administrator",
+        "kind": "stale",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Sort products by price"
+            },
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Sort products by price",
+                "window": "second"
+            },
+            {
+                "do": "choose",
+                "on": "issue",
+                "field": "Priority",
+                "option": "High"
+            },
+            {
+                "do": "press",
+                "on": "issue",
+                "button": "Save"
+            },
+            {
+                "do": "choose",
+                "on": "issue",
+                "field": "Priority",
+                "option": "Low",
+                "window": "second"
+            },
+            {
+                "do": "press",
+                "on": "issue",
+                "button": "Save",
+                "window": "second"
+            },
+            {
+                "do": "read",
+                "on": "issue history",
+                "list": "Changes"
+            }
+        ]
+    },
+    {
+        "id": "edit-issue/two-editors-other-field",
+        "task": "Two people change different fields at the same time",
+        "role": "developer",
+        "secondRole": "project administrator",
+        "kind": "stale",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Sort products by price"
+            },
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Sort products by price",
+                "window": "second"
+            },
+            {
+                "do": "choose",
+                "on": "issue",
+                "field": "Priority",
+                "option": "High"
+            },
+            {
+                "do": "press",
+                "on": "issue",
+                "button": "Save"
+            },
+            {
+                "do": "choose",
+                "on": "issue",
+                "field": "Category",
+                "option": "Search",
+                "window": "second"
+            },
+            {
+                "do": "press",
+                "on": "issue",
+                "button": "Save",
+                "window": "second"
+            },
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Sort products by price"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "Priority"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "Category"
+            }
+        ]
+    },
+    {
+        "id": "edit-issue/deleted-while-open",
+        "task": "A developer saves an issue that somebody deleted",
+        "role": "developer",
+        "secondRole": "quality assurance",
+        "kind": "stale",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Sort products by price"
+            },
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Sort products by price",
+                "window": "second"
+            },
+            {
+                "do": "press",
+                "on": "issue",
+                "button": "Delete",
+                "answer": "accept",
+                "window": "second"
+            },
+            {
+                "do": "choose",
+                "on": "issue",
+                "field": "Priority",
+                "option": "High"
+            },
+            {
+                "do": "press",
+                "on": "issue",
+                "button": "Save"
+            },
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Sort products by price"
+            }
+        ]
+    },
+    {
+        "id": "edit-issue/status-removed-while-open",
+        "task": "A developer saves an issue with a priority that somebody renamed",
+        "role": "developer",
+        "secondRole": "project administrator",
+        "kind": "stale",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Sort products by price"
+            },
+            {
+                "do": "open",
+                "on": "project priorities",
+                "project": "Online Store",
+                "window": "second"
+            },
+            {
+                "do": "press",
+                "on": "project priorities",
+                "list": "Priorities",
+                "row": {
+                    "Priority": "High"
+                },
+                "button": "Edit",
+                "window": "second"
+            },
+            {
+                "do": "fill",
+                "on": "project priorities",
+                "field": "Edited name",
+                "with": "Urgent",
+                "window": "second"
+            },
+            {
+                "do": "press",
+                "on": "project priorities",
+                "list": "Priorities",
+                "row": {
+                    "Priority": "High"
+                },
+                "button": "Save row",
+                "window": "second"
+            },
+            {
+                "do": "choose",
+                "on": "issue",
+                "field": "Priority",
+                "option": "High"
+            },
+            {
+                "do": "press",
+                "on": "issue",
+                "button": "Save"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "Priority"
+            }
+        ]
+    }
+]

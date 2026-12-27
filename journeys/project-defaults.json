@@ -1,0 +1,249 @@
+[
+    {
+        "id": "project-defaults/change",
+        "task": "New defaults show on the next new issue",
+        "role": "project administrator",
+        "secondRole": "reporter",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project defaults",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "project defaults",
+                "field": "Priority",
+                "option": "High"
+            },
+            {
+                "do": "choose",
+                "on": "project defaults",
+                "field": "Category",
+                "option": "Cart"
+            },
+            {
+                "do": "fill",
+                "on": "project defaults",
+                "field": "Due date",
+                "with": "7"
+            },
+            {
+                "do": "press",
+                "on": "project defaults",
+                "button": "Save"
+            },
+            {
+                "do": "open",
+                "on": "new issue",
+                "project": "Online Store",
+                "window": "second"
+            },
+            {
+                "do": "read",
+                "on": "new issue",
+                "field": "Priority",
+                "window": "second"
+            },
+            {
+                "do": "read",
+                "on": "new issue",
+                "field": "Category",
+                "window": "second"
+            },
+            {
+                "do": "read",
+                "on": "new issue",
+                "field": "Due date",
+                "window": "second"
+            }
+        ]
+    },
+    {
+        "id": "project-defaults/hide",
+        "task": "A hidden field is gone from the new issue page",
+        "role": "project administrator",
+        "secondRole": "reporter",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project defaults",
+                "project": "Online Store"
+            },
+            {
+                "do": "tick",
+                "on": "project defaults",
+                "field": "Estimation: shown on new issues",
+                "to": false
+            },
+            {
+                "do": "press",
+                "on": "project defaults",
+                "button": "Save"
+            },
+            {
+                "do": "open",
+                "on": "new issue",
+                "project": "Online Store",
+                "window": "second"
+            },
+            {
+                "do": "read",
+                "on": "new issue",
+                "field": "Estimation",
+                "window": "second"
+            }
+        ]
+    },
+    {
+        "id": "project-defaults/word-days",
+        "task": "A word as the number of days in the default values",
+        "role": "project administrator",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project defaults",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "project defaults",
+                "field": "Due date",
+                "with": "week"
+            },
+            {
+                "do": "press",
+                "on": "project defaults",
+                "button": "Save"
+            },
+            {
+                "do": "open",
+                "on": "project defaults",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "project defaults",
+                "field": "Due date"
+            }
+        ]
+    },
+    {
+        "id": "project-defaults/negative-days",
+        "task": "A negative number of days in the default values",
+        "role": "project administrator",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project defaults",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "project defaults",
+                "field": "Due date",
+                "with": "-5"
+            },
+            {
+                "do": "press",
+                "on": "project defaults",
+                "button": "Save"
+            },
+            {
+                "do": "open",
+                "on": "project defaults",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "project defaults",
+                "field": "Due date"
+            }
+        ]
+    },
+    {
+        "id": "project-defaults/percent",
+        "task": "120 percent in the default values",
+        "role": "project administrator",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project defaults",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "project defaults",
+                "field": "Percent complete",
+                "with": "120"
+            },
+            {
+                "do": "press",
+                "on": "project defaults",
+                "button": "Save"
+            },
+            {
+                "do": "open",
+                "on": "project defaults",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "project defaults",
+                "field": "Percent complete"
+            }
+        ]
+    },
+    {
+        "id": "project-defaults/word-estimation",
+        "task": "A word as the estimation in the default values",
+        "role": "project administrator",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project defaults",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "project defaults",
+                "field": "Estimation",
+                "with": "long"
+            },
+            {
+                "do": "press",
+                "on": "project defaults",
+                "button": "Save"
+            },
+            {
+                "do": "open",
+                "on": "project defaults",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "project defaults",
+                "field": "Estimation"
+            }
+        ]
+    },
+    {
+        "id": "project-defaults/refused",
+        "task": "A tester opens the default values",
+        "role": "quality assurance",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project defaults",
+                "project": "Online Store"
+            }
+        ]
+    }
+]

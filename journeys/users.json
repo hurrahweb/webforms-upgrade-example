@@ -1,0 +1,1050 @@
+[
+    {
+        "id": "users/list",
+        "task": "A super user reads the user list",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "user list"
+            },
+            {
+                "do": "read",
+                "on": "user list",
+                "list": "Users"
+            },
+            {
+                "do": "read",
+                "on": "user list",
+                "value": "Row summary"
+            }
+        ]
+    },
+    {
+        "id": "users/list-from-project",
+        "task": "A project administrator opens the page of a user",
+        "role": "project administrator",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "user details",
+                "user": "dan.wood"
+            }
+        ]
+    },
+    {
+        "id": "users/sort-username",
+        "task": "A super user sorts users by Username",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "user list"
+            },
+            {
+                "do": "press",
+                "on": "user list",
+                "list": "Users",
+                "button": "Sort by Username"
+            },
+            {
+                "do": "read",
+                "on": "user list",
+                "list": "Users"
+            },
+            {
+                "do": "press",
+                "on": "user list",
+                "list": "Users",
+                "button": "Sort by Username"
+            },
+            {
+                "do": "read",
+                "on": "user list",
+                "list": "Users"
+            }
+        ]
+    },
+    {
+        "id": "users/sort-email",
+        "task": "A super user sorts users by Email",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "user list"
+            },
+            {
+                "do": "press",
+                "on": "user list",
+                "list": "Users",
+                "button": "Sort by Email"
+            },
+            {
+                "do": "read",
+                "on": "user list",
+                "list": "Users"
+            },
+            {
+                "do": "press",
+                "on": "user list",
+                "list": "Users",
+                "button": "Sort by Email"
+            },
+            {
+                "do": "read",
+                "on": "user list",
+                "list": "Users"
+            }
+        ]
+    },
+    {
+        "id": "users/sort-created",
+        "task": "A super user sorts users by Created",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "user list"
+            },
+            {
+                "do": "press",
+                "on": "user list",
+                "list": "Users",
+                "button": "Sort by Created"
+            },
+            {
+                "do": "read",
+                "on": "user list",
+                "list": "Users"
+            },
+            {
+                "do": "press",
+                "on": "user list",
+                "list": "Users",
+                "button": "Sort by Created"
+            },
+            {
+                "do": "read",
+                "on": "user list",
+                "list": "Users"
+            }
+        ]
+    },
+    {
+        "id": "users/search-name",
+        "task": "A super user finds a person by username",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "user list"
+            },
+            {
+                "do": "choose",
+                "on": "user list",
+                "field": "Search by",
+                "option": "Username"
+            },
+            {
+                "do": "fill",
+                "on": "user list",
+                "field": "Search",
+                "with": "dan"
+            },
+            {
+                "do": "press",
+                "on": "user list",
+                "button": "Search"
+            },
+            {
+                "do": "read",
+                "on": "user list",
+                "list": "Users"
+            }
+        ]
+    },
+    {
+        "id": "users/search-email",
+        "task": "A super user finds a person by email",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "user list"
+            },
+            {
+                "do": "choose",
+                "on": "user list",
+                "field": "Search by",
+                "option": "Email"
+            },
+            {
+                "do": "fill",
+                "on": "user list",
+                "field": "Search",
+                "with": "eva.stone@example.com"
+            },
+            {
+                "do": "press",
+                "on": "user list",
+                "button": "Search"
+            },
+            {
+                "do": "read",
+                "on": "user list",
+                "list": "Users"
+            }
+        ]
+    },
+    {
+        "id": "users/search-nothing",
+        "task": "A super user finds nobody",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "user list"
+            },
+            {
+                "do": "choose",
+                "on": "user list",
+                "field": "Search by",
+                "option": "Username"
+            },
+            {
+                "do": "fill",
+                "on": "user list",
+                "field": "Search",
+                "with": "zebra"
+            },
+            {
+                "do": "press",
+                "on": "user list",
+                "button": "Search"
+            },
+            {
+                "do": "read",
+                "on": "user list",
+                "list": "Users"
+            }
+        ]
+    },
+    {
+        "id": "users/search-script",
+        "task": "A script in the user search",
+        "role": "super user",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "user list"
+            },
+            {
+                "do": "choose",
+                "on": "user list",
+                "field": "Search by",
+                "option": "Username"
+            },
+            {
+                "do": "fill",
+                "on": "user list",
+                "field": "Search",
+                "with": "<script>window.scriptRan=true</script>"
+            },
+            {
+                "do": "press",
+                "on": "user list",
+                "button": "Search"
+            },
+            {
+                "do": "read",
+                "on": "user list",
+                "list": "Users"
+            }
+        ]
+    },
+    {
+        "id": "users/add",
+        "task": "A super user adds a person, who then signs in",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "new user"
+            },
+            {
+                "do": "fill",
+                "on": "new user",
+                "field": "Username",
+                "with": "ivy.moss"
+            },
+            {
+                "do": "fill",
+                "on": "new user",
+                "field": "First name",
+                "with": "Ivy"
+            },
+            {
+                "do": "fill",
+                "on": "new user",
+                "field": "Last name",
+                "with": "Moss"
+            },
+            {
+                "do": "fill",
+                "on": "new user",
+                "field": "Display name",
+                "with": "Ivy Moss"
+            },
+            {
+                "do": "fill",
+                "on": "new user",
+                "field": "Email",
+                "with": "ivy.moss@example.com"
+            },
+            {
+                "do": "fill",
+                "on": "new user",
+                "field": "Password",
+                "with": "password1"
+            },
+            {
+                "do": "fill",
+                "on": "new user",
+                "field": "Confirm password",
+                "with": "password1"
+            },
+            {
+                "do": "tick",
+                "on": "new user",
+                "field": "Active user",
+                "to": true
+            },
+            {
+                "do": "press",
+                "on": "new user",
+                "button": "Add new user"
+            },
+            {
+                "do": "open",
+                "on": "user list"
+            },
+            {
+                "do": "read",
+                "on": "user list",
+                "list": "Users"
+            },
+            {
+                "do": "press",
+                "on": "navigation",
+                "button": "Log out"
+            },
+            {
+                "do": "open",
+                "on": "log in"
+            },
+            {
+                "do": "fill",
+                "on": "log in",
+                "field": "Username",
+                "with": "ivy.moss"
+            },
+            {
+                "do": "fill",
+                "on": "log in",
+                "field": "Password",
+                "with": "password1"
+            },
+            {
+                "do": "press",
+                "on": "log in",
+                "button": "Log in"
+            },
+            {
+                "do": "open",
+                "on": "home"
+            },
+            {
+                "do": "read",
+                "on": "home",
+                "list": "Projects"
+            }
+        ]
+    },
+    {
+        "id": "users/add-random-password",
+        "task": "A super user adds a person with a random password",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "new user"
+            },
+            {
+                "do": "fill",
+                "on": "new user",
+                "field": "Username",
+                "with": "ivy.moss"
+            },
+            {
+                "do": "fill",
+                "on": "new user",
+                "field": "First name",
+                "with": "Ivy"
+            },
+            {
+                "do": "fill",
+                "on": "new user",
+                "field": "Last name",
+                "with": "Moss"
+            },
+            {
+                "do": "fill",
+                "on": "new user",
+                "field": "Display name",
+                "with": "Ivy Moss"
+            },
+            {
+                "do": "fill",
+                "on": "new user",
+                "field": "Email",
+                "with": "ivy.moss@example.com"
+            },
+            {
+                "do": "tick",
+                "on": "new user",
+                "field": "Random password",
+                "to": true
+            },
+            {
+                "do": "press",
+                "on": "new user",
+                "button": "Add new user"
+            },
+            {
+                "do": "open",
+                "on": "user list"
+            },
+            {
+                "do": "read",
+                "on": "user list",
+                "list": "Users"
+            },
+            {
+                "do": "read mail",
+                "to": "ivy.moss"
+            }
+        ]
+    },
+    {
+        "id": "users/add-inactive",
+        "task": "A super user tries to add a person who may not sign in yet",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "new user"
+            },
+            {
+                "do": "read",
+                "on": "new user",
+                "field": "Active user"
+            },
+            {
+                "do": "tick",
+                "on": "new user",
+                "field": "Active user",
+                "to": false
+            }
+        ]
+    },
+    {
+        "id": "users/unlock",
+        "task": "A super user unlocks a person, who then signs in",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "user details",
+                "user": "lena.ford"
+            },
+            {
+                "do": "press",
+                "on": "user details",
+                "button": "Unlock user"
+            },
+            {
+                "do": "press",
+                "on": "navigation",
+                "button": "Log out"
+            },
+            {
+                "do": "open",
+                "on": "log in"
+            },
+            {
+                "do": "fill",
+                "on": "log in",
+                "field": "Username",
+                "with": "lena.ford"
+            },
+            {
+                "do": "fill",
+                "on": "log in",
+                "field": "Password",
+                "with": "password"
+            },
+            {
+                "do": "press",
+                "on": "log in",
+                "button": "Log in"
+            },
+            {
+                "do": "read",
+                "on": "navigation",
+                "value": "Signed-in name"
+            }
+        ]
+    },
+    {
+        "id": "users/authorize",
+        "task": "A super user approves a person, who then signs in",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "user details",
+                "user": "paul.marsh"
+            },
+            {
+                "do": "press",
+                "on": "user details",
+                "button": "Authorize user"
+            },
+            {
+                "do": "press",
+                "on": "navigation",
+                "button": "Log out"
+            },
+            {
+                "do": "open",
+                "on": "log in"
+            },
+            {
+                "do": "fill",
+                "on": "log in",
+                "field": "Username",
+                "with": "paul.marsh"
+            },
+            {
+                "do": "fill",
+                "on": "log in",
+                "field": "Password",
+                "with": "password"
+            },
+            {
+                "do": "press",
+                "on": "log in",
+                "button": "Log in"
+            },
+            {
+                "do": "read",
+                "on": "navigation",
+                "value": "Signed-in name"
+            }
+        ]
+    },
+    {
+        "id": "users/unauthorize",
+        "task": "A super user withdraws the approval of a person",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "user details",
+                "user": "uma.price"
+            },
+            {
+                "do": "press",
+                "on": "user details",
+                "button": "Unauthorize user"
+            },
+            {
+                "do": "press",
+                "on": "navigation",
+                "button": "Log out"
+            },
+            {
+                "do": "open",
+                "on": "log in"
+            },
+            {
+                "do": "fill",
+                "on": "log in",
+                "field": "Username",
+                "with": "uma.price"
+            },
+            {
+                "do": "fill",
+                "on": "log in",
+                "field": "Password",
+                "with": "password"
+            },
+            {
+                "do": "press",
+                "on": "log in",
+                "button": "Log in"
+            }
+        ]
+    },
+    {
+        "id": "users/missing",
+        "task": "The page of a person who does not exist",
+        "role": "super user",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "user details",
+                "user": {
+                    "missing": true
+                }
+            }
+        ]
+    },
+    {
+        "id": "users/bad-id",
+        "task": "The page of a person with a word as the number",
+        "role": "super user",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "user details",
+                "user": {
+                    "badId": "abc"
+                }
+            }
+        ]
+    },
+    {
+        "id": "users/give-role",
+        "task": "A super user gives a person a role",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "user roles",
+                "user": "nina.cole"
+            },
+            {
+                "do": "choose",
+                "on": "user roles",
+                "field": "Project",
+                "option": "Online Store"
+            },
+            {
+                "do": "read options",
+                "on": "user roles",
+                "field": "Roles"
+            },
+            {
+                "do": "choose",
+                "on": "user roles",
+                "field": "Roles",
+                "option": [
+                    "Reporter"
+                ]
+            },
+            {
+                "do": "press",
+                "on": "user roles",
+                "button": "Save"
+            },
+            {
+                "do": "press",
+                "on": "navigation",
+                "button": "Log out"
+            },
+            {
+                "do": "open",
+                "on": "log in"
+            },
+            {
+                "do": "fill",
+                "on": "log in",
+                "field": "Username",
+                "with": "nina.cole"
+            },
+            {
+                "do": "fill",
+                "on": "log in",
+                "field": "Password",
+                "with": "password"
+            },
+            {
+                "do": "press",
+                "on": "log in",
+                "button": "Log in"
+            },
+            {
+                "do": "open",
+                "on": "new issue",
+                "project": "Online Store"
+            },
+            {
+                "do": "read button",
+                "on": "new issue",
+                "button": "Save"
+            }
+        ]
+    },
+    {
+        "id": "users/make-super-user",
+        "task": "A developer becomes a super user",
+        "role": "super user",
+        "secondRole": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "user roles",
+                "user": "dan.wood"
+            },
+            {
+                "do": "tick",
+                "on": "user roles",
+                "field": "Super users",
+                "to": true
+            },
+            {
+                "do": "press",
+                "on": "user roles",
+                "button": "Save"
+            },
+            {
+                "do": "open",
+                "on": "user list",
+                "window": "second"
+            },
+            {
+                "do": "read",
+                "on": "user list",
+                "list": "Users",
+                "window": "second"
+            }
+        ]
+    },
+    {
+        "id": "users/remove-role",
+        "task": "A super user takes a role away",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "user roles",
+                "user": "uma.price"
+            },
+            {
+                "do": "choose",
+                "on": "user roles",
+                "field": "Project",
+                "option": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "user roles",
+                "field": "Roles",
+                "option": []
+            },
+            {
+                "do": "press",
+                "on": "user roles",
+                "button": "Save"
+            },
+            {
+                "do": "open",
+                "on": "project members",
+                "project": "Online Store"
+            },
+            {
+                "do": "read options",
+                "on": "project members",
+                "field": "Selected users"
+            }
+        ]
+    },
+    {
+        "id": "users/password",
+        "task": "A super user sets a password",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "user password",
+                "user": "uma.price"
+            },
+            {
+                "do": "fill",
+                "on": "user password",
+                "field": "New password",
+                "with": "fresh-password"
+            },
+            {
+                "do": "fill",
+                "on": "user password",
+                "field": "Confirm password",
+                "with": "fresh-password"
+            },
+            {
+                "do": "press",
+                "on": "user password",
+                "button": "Change password"
+            },
+            {
+                "do": "press",
+                "on": "navigation",
+                "button": "Log out"
+            },
+            {
+                "do": "open",
+                "on": "log in"
+            },
+            {
+                "do": "fill",
+                "on": "log in",
+                "field": "Username",
+                "with": "uma.price"
+            },
+            {
+                "do": "fill",
+                "on": "log in",
+                "field": "Password",
+                "with": "fresh-password"
+            },
+            {
+                "do": "press",
+                "on": "log in",
+                "button": "Log in"
+            },
+            {
+                "do": "read",
+                "on": "navigation",
+                "value": "Signed-in name"
+            }
+        ]
+    },
+    {
+        "id": "users/password-differ",
+        "task": "A super user types two different passwords",
+        "role": "super user",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "user password",
+                "user": "uma.price"
+            },
+            {
+                "do": "fill",
+                "on": "user password",
+                "field": "New password",
+                "with": "fresh-password"
+            },
+            {
+                "do": "fill",
+                "on": "user password",
+                "field": "Confirm password",
+                "with": "other-password"
+            },
+            {
+                "do": "press",
+                "on": "user password",
+                "button": "Change password"
+            }
+        ]
+    },
+    {
+        "id": "users/password-short",
+        "task": "A super user types a short password",
+        "role": "super user",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "user password",
+                "user": "uma.price"
+            },
+            {
+                "do": "fill",
+                "on": "user password",
+                "field": "New password",
+                "with": "abc"
+            },
+            {
+                "do": "fill",
+                "on": "user password",
+                "field": "Confirm password",
+                "with": "abc"
+            },
+            {
+                "do": "press",
+                "on": "user password",
+                "button": "Change password"
+            }
+        ]
+    },
+    {
+        "id": "users/password-reset",
+        "task": "A super user sends a new password",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "user password",
+                "user": "uma.price"
+            },
+            {
+                "do": "press",
+                "on": "user password",
+                "button": "Reset password"
+            },
+            {
+                "do": "read mail",
+                "to": "uma.price"
+            }
+        ]
+    },
+    {
+        "id": "users/profile",
+        "task": "A super user changes the display name of a person",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "user profile",
+                "user": "eva.stone"
+            },
+            {
+                "do": "fill",
+                "on": "user profile",
+                "field": "Display name",
+                "with": "Eva S."
+            },
+            {
+                "do": "press",
+                "on": "user profile",
+                "button": "Save"
+            },
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Payment page times out"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "Assigned to"
+            }
+        ]
+    },
+    {
+        "id": "users/delete",
+        "task": "A super user deletes a person without work",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "user delete",
+                "user": "nina.cole"
+            },
+            {
+                "do": "press",
+                "on": "user delete",
+                "button": "Delete this user",
+                "answer": "accept"
+            },
+            {
+                "do": "open",
+                "on": "user list"
+            },
+            {
+                "do": "read",
+                "on": "user list",
+                "list": "Users"
+            }
+        ]
+    },
+    {
+        "id": "users/delete-with-issues",
+        "task": "A super user deletes a person who created issues",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "user delete",
+                "user": "uma.price"
+            },
+            {
+                "do": "press",
+                "on": "user delete",
+                "button": "Delete this user",
+                "answer": "accept"
+            },
+            {
+                "do": "open",
+                "on": "user list"
+            },
+            {
+                "do": "read",
+                "on": "user list",
+                "list": "Users"
+            },
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Payment page times out"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "value": "Created by"
+            }
+        ]
+    },
+    {
+        "id": "users/delete-refused",
+        "task": "A tester opens the page that deletes a person",
+        "role": "quality assurance",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "user delete",
+                "user": "nina.cole"
+            }
+        ]
+    }
+]

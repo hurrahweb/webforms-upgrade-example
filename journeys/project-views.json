@@ -1,0 +1,779 @@
+[
+    {
+        "id": "project-views/project-summary-project-administrator",
+        "task": "A project administrator reads the project summary",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project summary",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "project summary",
+                "value": "Project name"
+            },
+            {
+                "do": "read",
+                "on": "project summary",
+                "list": "By milestone"
+            },
+            {
+                "do": "read",
+                "on": "project summary",
+                "list": "By category"
+            },
+            {
+                "do": "read",
+                "on": "project summary",
+                "list": "By assignee"
+            },
+            {
+                "do": "read",
+                "on": "project summary",
+                "list": "By status"
+            },
+            {
+                "do": "read",
+                "on": "project summary",
+                "list": "By priority"
+            },
+            {
+                "do": "read",
+                "on": "project summary",
+                "list": "By type"
+            }
+        ]
+    },
+    {
+        "id": "project-views/project-summary-read-only",
+        "task": "A read only reads the project summary",
+        "role": "read only",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project summary",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "project summary",
+                "value": "Project name"
+            },
+            {
+                "do": "read",
+                "on": "project summary",
+                "list": "By milestone"
+            },
+            {
+                "do": "read",
+                "on": "project summary",
+                "list": "By category"
+            },
+            {
+                "do": "read",
+                "on": "project summary",
+                "list": "By assignee"
+            },
+            {
+                "do": "read",
+                "on": "project summary",
+                "list": "By status"
+            },
+            {
+                "do": "read",
+                "on": "project summary",
+                "list": "By priority"
+            },
+            {
+                "do": "read",
+                "on": "project summary",
+                "list": "By type"
+            }
+        ]
+    },
+    {
+        "id": "project-views/project-summary-visitor",
+        "task": "A visitor opens the project summary",
+        "role": "visitor",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project summary",
+                "project": "Online Store"
+            }
+        ]
+    },
+    {
+        "id": "project-views/project-summary-private",
+        "task": "A tester opens the project summary of a private project without them",
+        "role": "quality assurance",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project summary",
+                "project": "Warehouse"
+            }
+        ]
+    },
+    {
+        "id": "project-views/project-summary-missing",
+        "task": "The project summary of a project that does not exist",
+        "role": "developer",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project summary",
+                "project": {
+                    "missing": true
+                }
+            }
+        ]
+    },
+    {
+        "id": "project-views/project-summary-bad-id",
+        "task": "The project summary with a word as the project number",
+        "role": "developer",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project summary",
+                "project": {
+                    "badId": "abc"
+                }
+            }
+        ]
+    },
+    {
+        "id": "project-views/project-summary-small",
+        "task": "The project summary of a small project",
+        "role": "reporter",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project summary",
+                "project": "Staff Handbook"
+            },
+            {
+                "do": "read",
+                "on": "project summary",
+                "list": "By milestone"
+            },
+            {
+                "do": "read",
+                "on": "project summary",
+                "list": "By category"
+            },
+            {
+                "do": "read",
+                "on": "project summary",
+                "list": "By assignee"
+            },
+            {
+                "do": "read",
+                "on": "project summary",
+                "list": "By status"
+            },
+            {
+                "do": "read",
+                "on": "project summary",
+                "list": "By priority"
+            },
+            {
+                "do": "read",
+                "on": "project summary",
+                "list": "By type"
+            }
+        ]
+    },
+    {
+        "id": "project-views/roadmap-project-administrator",
+        "task": "A project administrator reads the roadmap",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "roadmap",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "roadmap",
+                "value": "Project name"
+            },
+            {
+                "do": "read",
+                "on": "roadmap",
+                "list": "Milestones"
+            },
+            {
+                "do": "read",
+                "on": "roadmap",
+                "list": "Issues"
+            }
+        ]
+    },
+    {
+        "id": "project-views/roadmap-read-only",
+        "task": "A read only reads the roadmap",
+        "role": "read only",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "roadmap",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "roadmap",
+                "value": "Project name"
+            },
+            {
+                "do": "read",
+                "on": "roadmap",
+                "list": "Milestones"
+            },
+            {
+                "do": "read",
+                "on": "roadmap",
+                "list": "Issues"
+            }
+        ]
+    },
+    {
+        "id": "project-views/roadmap-visitor",
+        "task": "A visitor opens the roadmap",
+        "role": "visitor",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "roadmap",
+                "project": "Online Store"
+            }
+        ]
+    },
+    {
+        "id": "project-views/roadmap-private",
+        "task": "A tester opens the roadmap of a private project without them",
+        "role": "quality assurance",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "roadmap",
+                "project": "Warehouse"
+            }
+        ]
+    },
+    {
+        "id": "project-views/roadmap-missing",
+        "task": "The roadmap of a project that does not exist",
+        "role": "developer",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "roadmap",
+                "project": {
+                    "missing": true
+                }
+            }
+        ]
+    },
+    {
+        "id": "project-views/roadmap-bad-id",
+        "task": "The roadmap with a word as the project number",
+        "role": "developer",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "roadmap",
+                "project": {
+                    "badId": "abc"
+                }
+            }
+        ]
+    },
+    {
+        "id": "project-views/change-log-small",
+        "task": "The change log of a small project",
+        "role": "reporter",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "change log",
+                "project": "Staff Handbook"
+            },
+            {
+                "do": "read",
+                "on": "change log",
+                "list": "Milestones"
+            },
+            {
+                "do": "read",
+                "on": "change log",
+                "list": "Issues"
+            }
+        ]
+    },
+    {
+        "id": "project-views/summary-open-by-category",
+        "task": "A developer opens the issues by category from the summary",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project summary",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "project summary",
+                "list": "By category",
+                "row": {
+                    "Name": "Cart"
+                },
+                "button": "Name"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            }
+        ]
+    },
+    {
+        "id": "project-views/summary-open-by-assignee",
+        "task": "A developer opens the issues by assignee from the summary",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project summary",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "project summary",
+                "list": "By assignee",
+                "row": {
+                    "Name": "Eva Stone"
+                },
+                "button": "Name"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            }
+        ]
+    },
+    {
+        "id": "project-views/summary-open-by-status",
+        "task": "A developer opens the issues by status from the summary",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project summary",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "project summary",
+                "list": "By status",
+                "row": {
+                    "Name": "New"
+                },
+                "button": "Name"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            }
+        ]
+    },
+    {
+        "id": "project-views/summary-open-by-milestone",
+        "task": "A developer opens the issues by milestone from the summary",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project summary",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "project summary",
+                "list": "By milestone",
+                "row": {
+                    "Name": "1.1"
+                },
+                "button": "Name"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            }
+        ]
+    },
+    {
+        "id": "project-views/summary-open-by-priority",
+        "task": "A developer opens the issues by priority from the summary",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project summary",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "project summary",
+                "list": "By priority",
+                "row": {
+                    "Name": "High"
+                },
+                "button": "Name"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            }
+        ]
+    },
+    {
+        "id": "project-views/roadmap-sort",
+        "task": "A developer sorts the roadmap",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "roadmap",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "roadmap",
+                "list": "Issues",
+                "button": "Sort by Priority"
+            },
+            {
+                "do": "read",
+                "on": "roadmap",
+                "list": "Issues"
+            }
+        ]
+    },
+    {
+        "id": "project-views/release-notes",
+        "task": "A reporter opens the release notes from the change log",
+        "role": "reporter",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "change log",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "change log",
+                "list": "Milestones",
+                "row": {
+                    "Milestone": "1.0"
+                },
+                "button": "Release notes"
+            },
+            {
+                "do": "read",
+                "on": "release notes",
+                "list": "Issues"
+            },
+            {
+                "do": "read",
+                "on": "release notes",
+                "field": "Copy of the notes"
+            }
+        ]
+    },
+    {
+        "id": "project-views/release-notes-missing",
+        "task": "The release notes of a milestone that does not exist",
+        "role": "project administrator",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "release notes",
+                "project": "Online Store",
+                "milestone": {
+                    "missing": true
+                }
+            }
+        ]
+    },
+    {
+        "id": "project-views/calendar-project-administrator",
+        "task": "A project administrator reads the calendar",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "calendar",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "calendar",
+                "value": "Shown period"
+            },
+            {
+                "do": "read",
+                "on": "calendar",
+                "list": "Entries"
+            }
+        ]
+    },
+    {
+        "id": "project-views/calendar-read-only",
+        "task": "A read only reads the calendar",
+        "role": "read only",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "calendar",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "calendar",
+                "value": "Shown period"
+            },
+            {
+                "do": "read",
+                "on": "calendar",
+                "list": "Entries"
+            }
+        ]
+    },
+    {
+        "id": "project-views/calendar-developer",
+        "task": "A developer reads the calendar",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "calendar",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "calendar",
+                "value": "Shown period"
+            },
+            {
+                "do": "read",
+                "on": "calendar",
+                "list": "Entries"
+            }
+        ]
+    },
+    {
+        "id": "project-views/calendar-milestones",
+        "task": "A project administrator looks at milestone dates",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "calendar",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "calendar",
+                "field": "View",
+                "option": "Milestone due dates"
+            },
+            {
+                "do": "read",
+                "on": "calendar",
+                "value": "Shown period"
+            },
+            {
+                "do": "read",
+                "on": "calendar",
+                "list": "Entries"
+            },
+            {
+                "do": "press",
+                "on": "calendar",
+                "button": "Next"
+            },
+            {
+                "do": "read",
+                "on": "calendar",
+                "value": "Shown period"
+            },
+            {
+                "do": "read",
+                "on": "calendar",
+                "list": "Entries"
+            }
+        ]
+    },
+    {
+        "id": "project-views/calendar-week",
+        "task": "A developer looks at one week",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "calendar",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "calendar",
+                "field": "Period",
+                "option": "Week"
+            },
+            {
+                "do": "read",
+                "on": "calendar",
+                "value": "Shown period"
+            },
+            {
+                "do": "read",
+                "on": "calendar",
+                "list": "Entries"
+            },
+            {
+                "do": "press",
+                "on": "calendar",
+                "button": "Previous"
+            },
+            {
+                "do": "read",
+                "on": "calendar",
+                "value": "Shown period"
+            },
+            {
+                "do": "read",
+                "on": "calendar",
+                "list": "Entries"
+            }
+        ]
+    },
+    {
+        "id": "project-views/calendar-go",
+        "task": "A developer goes to a date",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "calendar",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "calendar",
+                "field": "Go to date",
+                "with": {
+                    "days": 47
+                }
+            },
+            {
+                "do": "press",
+                "on": "calendar",
+                "button": "Go"
+            },
+            {
+                "do": "read",
+                "on": "calendar",
+                "value": "Shown period"
+            },
+            {
+                "do": "read",
+                "on": "calendar",
+                "list": "Entries"
+            }
+        ]
+    },
+    {
+        "id": "project-views/calendar-word",
+        "task": "A word as the calendar date",
+        "role": "developer",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "calendar",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "calendar",
+                "field": "Go to date",
+                "with": "never"
+            },
+            {
+                "do": "press",
+                "on": "calendar",
+                "button": "Go"
+            },
+            {
+                "do": "read",
+                "on": "calendar",
+                "value": "Shown period"
+            },
+            {
+                "do": "read",
+                "on": "calendar",
+                "list": "Entries"
+            }
+        ]
+    },
+    {
+        "id": "project-views/calendar-visitor",
+        "task": "A visitor opens the calendar",
+        "role": "visitor",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "calendar",
+                "project": "Online Store"
+            }
+        ]
+    }
+]

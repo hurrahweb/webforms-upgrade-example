@@ -1,0 +1,135 @@
+[
+    {
+        "id": "search/description-only",
+        "task": "A developer searches only in descriptions",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue search"
+            },
+            {
+                "do": "fill",
+                "on": "issue search",
+                "field": "Search",
+                "with": "SPRING10"
+            },
+            {
+                "do": "tick",
+                "on": "issue search",
+                "field": "Search title",
+                "to": false
+            },
+            {
+                "do": "tick",
+                "on": "issue search",
+                "field": "Search description",
+                "to": true
+            },
+            {
+                "do": "press",
+                "on": "issue search",
+                "button": "Search"
+            },
+            {
+                "do": "read",
+                "on": "issue search",
+                "value": "Result text"
+            },
+            {
+                "do": "read",
+                "on": "issue search",
+                "list": "Issues found"
+            }
+        ]
+    },
+    {
+        "id": "search/comments",
+        "task": "A developer searches in comments",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue search"
+            },
+            {
+                "do": "fill",
+                "on": "issue search",
+                "field": "Search",
+                "with": "cached"
+            },
+            {
+                "do": "tick",
+                "on": "issue search",
+                "field": "Search comments",
+                "to": true
+            },
+            {
+                "do": "press",
+                "on": "issue search",
+                "button": "Search"
+            },
+            {
+                "do": "read",
+                "on": "issue search",
+                "value": "Result text"
+            },
+            {
+                "do": "read",
+                "on": "issue search",
+                "list": "Issues found"
+            },
+            {
+                "do": "read",
+                "on": "issue search",
+                "list": "Comments found"
+            }
+        ]
+    },
+    {
+        "id": "search/comment-people",
+        "task": "A tester types the writer of comments in the search",
+        "role": "quality assurance",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue search"
+            },
+            {
+                "do": "fill",
+                "on": "issue search",
+                "field": "Search",
+                "with": "dan.wood"
+            },
+            {
+                "do": "tick",
+                "on": "issue search",
+                "field": "Search comments",
+                "to": true
+            },
+            {
+                "do": "press",
+                "on": "issue search",
+                "button": "Search"
+            },
+            {
+                "do": "read",
+                "on": "issue search",
+                "value": "Result text"
+            },
+            {
+                "do": "read",
+                "on": "issue search",
+                "list": "Issues found"
+            },
+            {
+                "do": "read",
+                "on": "issue search",
+                "list": "Comments found"
+            }
+        ]
+    }
+]

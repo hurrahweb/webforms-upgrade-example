@@ -1,0 +1,612 @@
+[
+    {
+        "id": "attachments/add-super-user",
+        "task": "A super user adds a file",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue attachments",
+                "issue": "Sort products by price"
+            },
+            {
+                "do": "attach",
+                "on": "issue attachments",
+                "field": "File",
+                "file": "cart-log.txt"
+            },
+            {
+                "do": "fill",
+                "on": "issue attachments",
+                "field": "Description",
+                "with": "The log"
+            },
+            {
+                "do": "press",
+                "on": "issue attachments",
+                "button": "Add attachment"
+            },
+            {
+                "do": "read",
+                "on": "issue attachments",
+                "list": "Attachments"
+            }
+        ]
+    },
+    {
+        "id": "attachments/add-project-administrator",
+        "task": "A project administrator adds a file",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue attachments",
+                "issue": "Sort products by price"
+            },
+            {
+                "do": "attach",
+                "on": "issue attachments",
+                "field": "File",
+                "file": "cart-log.txt"
+            },
+            {
+                "do": "fill",
+                "on": "issue attachments",
+                "field": "Description",
+                "with": "The log"
+            },
+            {
+                "do": "press",
+                "on": "issue attachments",
+                "button": "Add attachment"
+            },
+            {
+                "do": "read",
+                "on": "issue attachments",
+                "list": "Attachments"
+            }
+        ]
+    },
+    {
+        "id": "attachments/add-reporter",
+        "task": "A reporter adds a file",
+        "role": "reporter",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue attachments",
+                "issue": "Sort products by price"
+            },
+            {
+                "do": "attach",
+                "on": "issue attachments",
+                "field": "File",
+                "file": "cart-log.txt"
+            },
+            {
+                "do": "fill",
+                "on": "issue attachments",
+                "field": "Description",
+                "with": "The log"
+            },
+            {
+                "do": "press",
+                "on": "issue attachments",
+                "button": "Add attachment"
+            },
+            {
+                "do": "read",
+                "on": "issue attachments",
+                "list": "Attachments"
+            }
+        ]
+    },
+    {
+        "id": "attachments/add-developer",
+        "task": "A developer adds a file",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue attachments",
+                "issue": "Sort products by price"
+            },
+            {
+                "do": "attach",
+                "on": "issue attachments",
+                "field": "File",
+                "file": "cart-log.txt"
+            },
+            {
+                "do": "fill",
+                "on": "issue attachments",
+                "field": "Description",
+                "with": "The log"
+            },
+            {
+                "do": "press",
+                "on": "issue attachments",
+                "button": "Add attachment"
+            },
+            {
+                "do": "read",
+                "on": "issue attachments",
+                "list": "Attachments"
+            }
+        ]
+    },
+    {
+        "id": "attachments/add-quality-assurance",
+        "task": "A quality assurance adds a file",
+        "role": "quality assurance",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue attachments",
+                "issue": "Sort products by price"
+            },
+            {
+                "do": "attach",
+                "on": "issue attachments",
+                "field": "File",
+                "file": "cart-log.txt"
+            },
+            {
+                "do": "fill",
+                "on": "issue attachments",
+                "field": "Description",
+                "with": "The log"
+            },
+            {
+                "do": "press",
+                "on": "issue attachments",
+                "button": "Add attachment"
+            },
+            {
+                "do": "read",
+                "on": "issue attachments",
+                "list": "Attachments"
+            }
+        ]
+    },
+    {
+        "id": "attachments/download",
+        "task": "A reader downloads a picture",
+        "role": "read only",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue attachments",
+                "issue": "Cart total is wrong after a coupon"
+            },
+            {
+                "do": "download",
+                "on": "issue attachments",
+                "list": "Attachments",
+                "row": {
+                    "Name": "cart-total.png"
+                },
+                "button": "Name"
+            }
+        ]
+    },
+    {
+        "id": "attachments/download-private-project",
+        "task": "A member downloads a file from a private project",
+        "role": "reporter",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue attachments",
+                "issue": "Stock count is off by one box"
+            },
+            {
+                "do": "download",
+                "on": "issue attachments",
+                "list": "Attachments",
+                "row": {
+                    "Name": "stock-count.csv"
+                },
+                "button": "Name"
+            }
+        ]
+    },
+    {
+        "id": "attachments/download-own",
+        "task": "A reporter adds a file and downloads it",
+        "role": "reporter",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue attachments",
+                "issue": "Sort products by price"
+            },
+            {
+                "do": "attach",
+                "on": "issue attachments",
+                "field": "File",
+                "file": "notes & ideas.txt"
+            },
+            {
+                "do": "fill",
+                "on": "issue attachments",
+                "field": "Description",
+                "with": ""
+            },
+            {
+                "do": "press",
+                "on": "issue attachments",
+                "button": "Add attachment"
+            },
+            {
+                "do": "read",
+                "on": "issue attachments",
+                "list": "Attachments"
+            },
+            {
+                "do": "open",
+                "on": "issue attachments",
+                "issue": "Sort products by price"
+            },
+            {
+                "do": "download",
+                "on": "issue attachments",
+                "list": "Attachments",
+                "row": {
+                    "Name": "notes & ideas.txt"
+                },
+                "button": "Name"
+            }
+        ]
+    },
+    {
+        "id": "attachments/none-chosen",
+        "task": "No file is chosen",
+        "role": "reporter",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue attachments",
+                "issue": "Sort products by price"
+            },
+            {
+                "do": "press",
+                "on": "issue attachments",
+                "button": "Add attachment"
+            },
+            {
+                "do": "read",
+                "on": "issue attachments",
+                "value": "Empty text"
+            }
+        ]
+    },
+    {
+        "id": "attachments/empty-file",
+        "task": "An empty file",
+        "role": "reporter",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue attachments",
+                "issue": "Sort products by price"
+            },
+            {
+                "do": "attach",
+                "on": "issue attachments",
+                "field": "File",
+                "file": "empty.txt"
+            },
+            {
+                "do": "fill",
+                "on": "issue attachments",
+                "field": "Description",
+                "with": "Empty"
+            },
+            {
+                "do": "press",
+                "on": "issue attachments",
+                "button": "Add attachment"
+            },
+            {
+                "do": "read",
+                "on": "issue attachments",
+                "value": "Empty text"
+            }
+        ]
+    },
+    {
+        "id": "attachments/web-page",
+        "task": "A web page with a script, opened from the list",
+        "role": "reporter",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue attachments",
+                "issue": "Sort products by price"
+            },
+            {
+                "do": "attach",
+                "on": "issue attachments",
+                "field": "File",
+                "file": "report.html"
+            },
+            {
+                "do": "fill",
+                "on": "issue attachments",
+                "field": "Description",
+                "with": "A page"
+            },
+            {
+                "do": "press",
+                "on": "issue attachments",
+                "button": "Add attachment"
+            },
+            {
+                "do": "open",
+                "on": "issue attachments",
+                "issue": "Sort products by price"
+            },
+            {
+                "do": "download",
+                "on": "issue attachments",
+                "list": "Attachments",
+                "row": {
+                    "Name": "report.html"
+                },
+                "button": "Name"
+            }
+        ]
+    },
+    {
+        "id": "attachments/long-description",
+        "task": "A description of 100 characters",
+        "role": "reporter",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue attachments",
+                "issue": "Sort products by price"
+            },
+            {
+                "do": "attach",
+                "on": "issue attachments",
+                "field": "File",
+                "file": "cart-log.txt"
+            },
+            {
+                "do": "fill",
+                "on": "issue attachments",
+                "field": "Description",
+                "with": {
+                    "repeat": "x",
+                    "times": 100
+                }
+            },
+            {
+                "do": "press",
+                "on": "issue attachments",
+                "button": "Add attachment"
+            },
+            {
+                "do": "read",
+                "on": "issue attachments",
+                "list": "Attachments"
+            }
+        ]
+    },
+    {
+        "id": "attachments/script-description",
+        "task": "A script as the description",
+        "role": "reporter",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue attachments",
+                "issue": "Sort products by price"
+            },
+            {
+                "do": "attach",
+                "on": "issue attachments",
+                "field": "File",
+                "file": "cart-log.txt"
+            },
+            {
+                "do": "fill",
+                "on": "issue attachments",
+                "field": "Description",
+                "with": "<script>window.scriptRan=true</script>"
+            },
+            {
+                "do": "press",
+                "on": "issue attachments",
+                "button": "Add attachment"
+            },
+            {
+                "do": "read",
+                "on": "issue attachments",
+                "list": "Attachments"
+            }
+        ]
+    },
+    {
+        "id": "attachments/same-name",
+        "task": "A file with the name of another file",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue attachments",
+                "issue": "Cart total is wrong after a coupon"
+            },
+            {
+                "do": "attach",
+                "on": "issue attachments",
+                "field": "File",
+                "file": "cart-log.txt"
+            },
+            {
+                "do": "fill",
+                "on": "issue attachments",
+                "field": "Description",
+                "with": "A second log"
+            },
+            {
+                "do": "press",
+                "on": "issue attachments",
+                "button": "Add attachment"
+            },
+            {
+                "do": "read",
+                "on": "issue attachments",
+                "list": "Attachments"
+            }
+        ]
+    },
+    {
+        "id": "attachments/type-refused",
+        "task": "A file of a type that the settings refuse",
+        "role": "reporter",
+        "secondRole": "super user",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "settings attachments",
+                "window": "second"
+            },
+            {
+                "do": "fill",
+                "on": "settings attachments",
+                "field": "Allowed file extensions",
+                "with": "*.txt;*.csv",
+                "window": "second"
+            },
+            {
+                "do": "press",
+                "on": "settings attachments",
+                "button": "Update settings",
+                "window": "second"
+            },
+            {
+                "do": "open",
+                "on": "issue attachments",
+                "issue": "Sort products by price"
+            },
+            {
+                "do": "attach",
+                "on": "issue attachments",
+                "field": "File",
+                "file": "cart-total.png"
+            },
+            {
+                "do": "fill",
+                "on": "issue attachments",
+                "field": "Description",
+                "with": "A picture"
+            },
+            {
+                "do": "press",
+                "on": "issue attachments",
+                "button": "Add attachment"
+            },
+            {
+                "do": "read",
+                "on": "issue attachments",
+                "list": "Attachments"
+            }
+        ]
+    },
+    {
+        "id": "attachments/delete-super-user",
+        "task": "A super user deletes a file",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue attachments",
+                "issue": "Cart total is wrong after a coupon"
+            },
+            {
+                "do": "press",
+                "on": "issue attachments",
+                "list": "Attachments",
+                "row": {
+                    "Name": "cart-log.txt"
+                },
+                "button": "Delete",
+                "answer": "accept"
+            },
+            {
+                "do": "read",
+                "on": "issue attachments",
+                "list": "Attachments"
+            }
+        ]
+    },
+    {
+        "id": "attachments/delete-project-administrator",
+        "task": "A project administrator deletes a file",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue attachments",
+                "issue": "Cart total is wrong after a coupon"
+            },
+            {
+                "do": "press",
+                "on": "issue attachments",
+                "list": "Attachments",
+                "row": {
+                    "Name": "cart-log.txt"
+                },
+                "button": "Delete",
+                "answer": "accept"
+            },
+            {
+                "do": "read",
+                "on": "issue attachments",
+                "list": "Attachments"
+            }
+        ]
+    },
+    {
+        "id": "attachments/delete-refused",
+        "task": "A reporter cannot delete their own file",
+        "role": "reporter",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue attachments",
+                "issue": "Cart total is wrong after a coupon"
+            },
+            {
+                "do": "read button",
+                "on": "issue attachments",
+                "list": "Attachments",
+                "row": {
+                    "Name": "cart-total.png"
+                },
+                "button": "Delete"
+            }
+        ]
+    }
+]

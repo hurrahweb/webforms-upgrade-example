@@ -1,0 +1,376 @@
+[
+    {
+        "id": "my-issues/counts-super-user",
+        "task": "A super user reads the page with their own issues",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "my issues"
+            },
+            {
+                "do": "read",
+                "on": "my issues",
+                "value": "Display name"
+            },
+            {
+                "do": "read",
+                "on": "my issues",
+                "value": "Assigned count"
+            },
+            {
+                "do": "read",
+                "on": "my issues",
+                "value": "Created count"
+            },
+            {
+                "do": "read",
+                "on": "my issues",
+                "value": "Owned count"
+            },
+            {
+                "do": "read",
+                "on": "my issues",
+                "value": "Monitored count"
+            },
+            {
+                "do": "read",
+                "on": "my issues",
+                "value": "Closed count"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            }
+        ]
+    },
+    {
+        "id": "my-issues/counts-project-administrator",
+        "task": "A project administrator reads the page with their own issues",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "my issues"
+            },
+            {
+                "do": "read",
+                "on": "my issues",
+                "value": "Display name"
+            },
+            {
+                "do": "read",
+                "on": "my issues",
+                "value": "Assigned count"
+            },
+            {
+                "do": "read",
+                "on": "my issues",
+                "value": "Created count"
+            },
+            {
+                "do": "read",
+                "on": "my issues",
+                "value": "Owned count"
+            },
+            {
+                "do": "read",
+                "on": "my issues",
+                "value": "Monitored count"
+            },
+            {
+                "do": "read",
+                "on": "my issues",
+                "value": "Closed count"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            }
+        ]
+    },
+    {
+        "id": "my-issues/counts-read-only",
+        "task": "A read only reads the page with their own issues",
+        "role": "read only",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "my issues"
+            },
+            {
+                "do": "read",
+                "on": "my issues",
+                "value": "Display name"
+            },
+            {
+                "do": "read",
+                "on": "my issues",
+                "value": "Assigned count"
+            },
+            {
+                "do": "read",
+                "on": "my issues",
+                "value": "Created count"
+            },
+            {
+                "do": "read",
+                "on": "my issues",
+                "value": "Owned count"
+            },
+            {
+                "do": "read",
+                "on": "my issues",
+                "value": "Monitored count"
+            },
+            {
+                "do": "read",
+                "on": "my issues",
+                "value": "Closed count"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            }
+        ]
+    },
+    {
+        "id": "my-issues/counts-reporter",
+        "task": "A reporter reads the page with their own issues",
+        "role": "reporter",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "my issues"
+            },
+            {
+                "do": "read",
+                "on": "my issues",
+                "value": "Display name"
+            },
+            {
+                "do": "read",
+                "on": "my issues",
+                "value": "Assigned count"
+            },
+            {
+                "do": "read",
+                "on": "my issues",
+                "value": "Created count"
+            },
+            {
+                "do": "read",
+                "on": "my issues",
+                "value": "Owned count"
+            },
+            {
+                "do": "read",
+                "on": "my issues",
+                "value": "Monitored count"
+            },
+            {
+                "do": "read",
+                "on": "my issues",
+                "value": "Closed count"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            }
+        ]
+    },
+    {
+        "id": "my-issues/counts-developer",
+        "task": "A developer reads the page with their own issues",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "my issues"
+            },
+            {
+                "do": "read",
+                "on": "my issues",
+                "value": "Display name"
+            },
+            {
+                "do": "read",
+                "on": "my issues",
+                "value": "Assigned count"
+            },
+            {
+                "do": "read",
+                "on": "my issues",
+                "value": "Created count"
+            },
+            {
+                "do": "read",
+                "on": "my issues",
+                "value": "Owned count"
+            },
+            {
+                "do": "read",
+                "on": "my issues",
+                "value": "Monitored count"
+            },
+            {
+                "do": "read",
+                "on": "my issues",
+                "value": "Closed count"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            }
+        ]
+    },
+    {
+        "id": "my-issues/counts-quality-assurance",
+        "task": "A quality assurance reads the page with their own issues",
+        "role": "quality assurance",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "my issues"
+            },
+            {
+                "do": "read",
+                "on": "my issues",
+                "value": "Display name"
+            },
+            {
+                "do": "read",
+                "on": "my issues",
+                "value": "Assigned count"
+            },
+            {
+                "do": "read",
+                "on": "my issues",
+                "value": "Created count"
+            },
+            {
+                "do": "read",
+                "on": "my issues",
+                "value": "Owned count"
+            },
+            {
+                "do": "read",
+                "on": "my issues",
+                "value": "Monitored count"
+            },
+            {
+                "do": "read",
+                "on": "my issues",
+                "value": "Closed count"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            }
+        ]
+    },
+    {
+        "id": "my-issues/view-created-by-you",
+        "task": "A reporter picks \"Created by you\" on their own page",
+        "role": "reporter",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "my issues"
+            },
+            {
+                "do": "choose",
+                "on": "my issues",
+                "field": "View",
+                "option": "Created by you"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            }
+        ]
+    },
+    {
+        "id": "my-issues/view-owned-by-you",
+        "task": "A reporter picks \"Owned by you\" on their own page",
+        "role": "reporter",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "my issues"
+            },
+            {
+                "do": "choose",
+                "on": "my issues",
+                "field": "View",
+                "option": "Owned by you"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            }
+        ]
+    },
+    {
+        "id": "my-issues/view-monitored-by-you",
+        "task": "A reporter picks \"Monitored by you\" on their own page",
+        "role": "reporter",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "my issues"
+            },
+            {
+                "do": "choose",
+                "on": "my issues",
+                "field": "View",
+                "option": "Monitored by you"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            }
+        ]
+    },
+    {
+        "id": "my-issues/view-closed-by-you",
+        "task": "A reporter picks \"Closed by you\" on their own page",
+        "role": "reporter",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "my issues"
+            },
+            {
+                "do": "choose",
+                "on": "my issues",
+                "field": "View",
+                "option": "Closed by you"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            }
+        ]
+    }
+]

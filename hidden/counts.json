@@ -1,0 +1,199 @@
+{
+    "total": 873,
+    "hidden": 262,
+    "visible": 611,
+    "groups": {
+        "total": 536,
+        "hidden": 161
+    },
+    "roles": {
+        "developer": {
+            "total": 226,
+            "hidden": 70
+        },
+        "project administrator": {
+            "total": 236,
+            "hidden": 66
+        },
+        "quality assurance": {
+            "total": 69,
+            "hidden": 24
+        },
+        "read only": {
+            "total": 68,
+            "hidden": 22
+        },
+        "reporter": {
+            "total": 83,
+            "hidden": 22
+        },
+        "super user": {
+            "total": 127,
+            "hidden": 40
+        },
+        "visitor": {
+            "total": 64,
+            "hidden": 18
+        }
+    },
+    "kinds": {
+        "bad input": {
+            "total": 220,
+            "hidden": 64
+        },
+        "normal": {
+            "total": 534,
+            "hidden": 158
+        },
+        "refused": {
+            "total": 106,
+            "hidden": 37
+        },
+        "stale": {
+            "total": 13,
+            "hidden": 3
+        }
+    },
+    "areas": {
+        "attachments": {
+            "total": 20,
+            "hidden": 2
+        },
+        "categories": {
+            "total": 15,
+            "hidden": 7
+        },
+        "comments": {
+            "total": 23,
+            "hidden": 14
+        },
+        "custom-fields": {
+            "total": 20,
+            "hidden": 2
+        },
+        "delete-and-vote": {
+            "total": 11,
+            "hidden": 10
+        },
+        "edit-issue": {
+            "total": 51,
+            "hidden": 17
+        },
+        "feeds": {
+            "total": 23,
+            "hidden": 6
+        },
+        "issue-links": {
+            "total": 25,
+            "hidden": 15
+        },
+        "issue-list": {
+            "total": 33,
+            "hidden": 9
+        },
+        "links": {
+            "total": 56,
+            "hidden": 10
+        },
+        "many-issues": {
+            "total": 19,
+            "hidden": 3
+        },
+        "more-fields": {
+            "total": 28,
+            "hidden": 7
+        },
+        "my-issues": {
+            "total": 13,
+            "hidden": 3
+        },
+        "navigation": {
+            "total": 13,
+            "hidden": 3
+        },
+        "new-issue": {
+            "total": 45,
+            "hidden": 6
+        },
+        "new-project": {
+            "total": 12,
+            "hidden": 4
+        },
+        "passwords": {
+            "total": 12,
+            "hidden": 2
+        },
+        "profile": {
+            "total": 19,
+            "hidden": 5
+        },
+        "project-access": {
+            "total": 18,
+            "hidden": 2
+        },
+        "project-defaults": {
+            "total": 8,
+            "hidden": 1
+        },
+        "project-lists": {
+            "total": 55,
+            "hidden": 28
+        },
+        "project-settings": {
+            "total": 41,
+            "hidden": 12
+        },
+        "project-views": {
+            "total": 40,
+            "hidden": 10
+        },
+        "queries": {
+            "total": 51,
+            "hidden": 3
+        },
+        "registration": {
+            "total": 11,
+            "hidden": 1
+        },
+        "search": {
+            "total": 22,
+            "hidden": 19
+        },
+        "services": {
+            "total": 37,
+            "hidden": 18
+        },
+        "settings": {
+            "total": 24,
+            "hidden": 5
+        },
+        "sign-in": {
+            "total": 14,
+            "hidden": 2
+        },
+        "small-project": {
+            "total": 5,
+            "hidden": 1
+        },
+        "sorting": {
+            "total": 11,
+            "hidden": 4
+        },
+        "time": {
+            "total": 15,
+            "hidden": 7
+        },
+        "users": {
+            "total": 47,
+            "hidden": 19
+        },
+        "view-issue": {
+            "total": 27,
+            "hidden": 2
+        },
+        "watching": {
+            "total": 9,
+            "hidden": 3
+        }
+    }
+}

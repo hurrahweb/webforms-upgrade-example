@@ -1,0 +1,1007 @@
+[
+    {
+        "id": "more-fields/new-issue",
+        "task": "A project administrator tells only the owner about a new issue",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "new issue",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Title",
+                "with": "Old logo in the email"
+            },
+            {
+                "do": "choose",
+                "on": "new issue",
+                "field": "Owned by",
+                "option": "Eva Stone"
+            },
+            {
+                "do": "tick",
+                "on": "new issue",
+                "field": "Notify owner",
+                "to": false
+            },
+            {
+                "do": "read",
+                "on": "new issue",
+                "field": "Affected milestone"
+            },
+            {
+                "do": "press",
+                "on": "new issue",
+                "button": "Save"
+            },
+            {
+                "do": "read mail",
+                "to": "eva.stone"
+            }
+        ]
+    },
+    {
+        "id": "more-fields/project-statuses-cancel",
+        "task": "A project administrator cancels a change on \"project statuses\"",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project statuses",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "project statuses",
+                "list": "Statuses",
+                "row": {
+                    "Status": "New"
+                },
+                "button": "Edit"
+            },
+            {
+                "do": "fill",
+                "on": "project statuses",
+                "field": "Edited name",
+                "with": "Not saved"
+            },
+            {
+                "do": "press",
+                "on": "project statuses",
+                "list": "Statuses",
+                "row": {
+                    "Status": "New"
+                },
+                "button": "Cancel row"
+            },
+            {
+                "do": "read",
+                "on": "project statuses",
+                "list": "Statuses"
+            }
+        ]
+    },
+    {
+        "id": "more-fields/project-statuses-images",
+        "task": "A project administrator reads the image choices on \"project statuses\"",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project statuses",
+                "project": "Online Store"
+            },
+            {
+                "do": "read options",
+                "on": "project statuses",
+                "field": "Image"
+            },
+            {
+                "do": "press",
+                "on": "project statuses",
+                "list": "Statuses",
+                "row": {
+                    "Status": "New"
+                },
+                "button": "Edit"
+            },
+            {
+                "do": "read",
+                "on": "project statuses",
+                "field": "Edited image"
+            }
+        ]
+    },
+    {
+        "id": "more-fields/project-priorities-cancel",
+        "task": "A project administrator cancels a change on \"project priorities\"",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project priorities",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "project priorities",
+                "list": "Priorities",
+                "row": {
+                    "Priority": "High"
+                },
+                "button": "Edit"
+            },
+            {
+                "do": "fill",
+                "on": "project priorities",
+                "field": "Edited name",
+                "with": "Not saved"
+            },
+            {
+                "do": "press",
+                "on": "project priorities",
+                "list": "Priorities",
+                "row": {
+                    "Priority": "High"
+                },
+                "button": "Cancel row"
+            },
+            {
+                "do": "read",
+                "on": "project priorities",
+                "list": "Priorities"
+            }
+        ]
+    },
+    {
+        "id": "more-fields/project-milestones-cancel",
+        "task": "A project administrator cancels a change on \"project milestones\"",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project milestones",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "project milestones",
+                "list": "Milestones",
+                "row": {
+                    "Milestone": "1.1"
+                },
+                "button": "Edit"
+            },
+            {
+                "do": "fill",
+                "on": "project milestones",
+                "field": "Edited name",
+                "with": "Not saved"
+            },
+            {
+                "do": "press",
+                "on": "project milestones",
+                "list": "Milestones",
+                "row": {
+                    "Milestone": "1.1"
+                },
+                "button": "Cancel row"
+            },
+            {
+                "do": "read",
+                "on": "project milestones",
+                "list": "Milestones"
+            }
+        ]
+    },
+    {
+        "id": "more-fields/project-issue-types-cancel",
+        "task": "A project administrator cancels a change on \"project issue types\"",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project issue types",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "project issue types",
+                "list": "Issue types",
+                "row": {
+                    "Issue type": "Bug"
+                },
+                "button": "Edit"
+            },
+            {
+                "do": "fill",
+                "on": "project issue types",
+                "field": "Edited name",
+                "with": "Not saved"
+            },
+            {
+                "do": "press",
+                "on": "project issue types",
+                "list": "Issue types",
+                "row": {
+                    "Issue type": "Bug"
+                },
+                "button": "Cancel row"
+            },
+            {
+                "do": "read",
+                "on": "project issue types",
+                "list": "Issue types"
+            }
+        ]
+    },
+    {
+        "id": "more-fields/project-issue-types-images",
+        "task": "A project administrator reads the image choices on \"project issue types\"",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project issue types",
+                "project": "Online Store"
+            },
+            {
+                "do": "read options",
+                "on": "project issue types",
+                "field": "Image"
+            },
+            {
+                "do": "press",
+                "on": "project issue types",
+                "list": "Issue types",
+                "row": {
+                    "Issue type": "Bug"
+                },
+                "button": "Edit"
+            },
+            {
+                "do": "read",
+                "on": "project issue types",
+                "field": "Edited image"
+            }
+        ]
+    },
+    {
+        "id": "more-fields/project-resolutions-cancel",
+        "task": "A project administrator cancels a change on \"project resolutions\"",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project resolutions",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "project resolutions",
+                "list": "Resolutions",
+                "row": {
+                    "Resolution": "Fixed"
+                },
+                "button": "Edit"
+            },
+            {
+                "do": "fill",
+                "on": "project resolutions",
+                "field": "Edited name",
+                "with": "Not saved"
+            },
+            {
+                "do": "press",
+                "on": "project resolutions",
+                "list": "Resolutions",
+                "row": {
+                    "Resolution": "Fixed"
+                },
+                "button": "Cancel row"
+            },
+            {
+                "do": "read",
+                "on": "project resolutions",
+                "list": "Resolutions"
+            }
+        ]
+    },
+    {
+        "id": "more-fields/project-resolutions-images",
+        "task": "A project administrator reads the image choices on \"project resolutions\"",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project resolutions",
+                "project": "Online Store"
+            },
+            {
+                "do": "read options",
+                "on": "project resolutions",
+                "field": "Image"
+            },
+            {
+                "do": "press",
+                "on": "project resolutions",
+                "list": "Resolutions",
+                "row": {
+                    "Resolution": "Fixed"
+                },
+                "button": "Edit"
+            },
+            {
+                "do": "read",
+                "on": "project resolutions",
+                "field": "Edited image"
+            }
+        ]
+    },
+    {
+        "id": "more-fields/closed-status",
+        "task": "A project administrator adds a closed status",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project statuses",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "project statuses",
+                "field": "Name",
+                "with": "Withdrawn"
+            },
+            {
+                "do": "tick",
+                "on": "project statuses",
+                "field": "Is closed state",
+                "to": true
+            },
+            {
+                "do": "press",
+                "on": "project statuses",
+                "button": "Add status"
+            },
+            {
+                "do": "read",
+                "on": "project statuses",
+                "list": "Statuses"
+            }
+        ]
+    },
+    {
+        "id": "more-fields/past-milestone",
+        "task": "A project administrator adds a completed milestone",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project milestones",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "project milestones",
+                "field": "Name",
+                "with": "0.9"
+            },
+            {
+                "do": "fill",
+                "on": "project milestones",
+                "field": "Release date",
+                "with": {
+                    "days": -100
+                }
+            },
+            {
+                "do": "tick",
+                "on": "project milestones",
+                "field": "Completed",
+                "to": true
+            },
+            {
+                "do": "press",
+                "on": "project milestones",
+                "button": "Add milestone"
+            },
+            {
+                "do": "read",
+                "on": "project milestones",
+                "list": "Milestones"
+            }
+        ]
+    },
+    {
+        "id": "more-fields/milestone-edit",
+        "task": "A project administrator moves the date of a milestone",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project milestones",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "project milestones",
+                "list": "Milestones",
+                "row": {
+                    "Milestone": "1.2"
+                },
+                "button": "Edit"
+            },
+            {
+                "do": "fill",
+                "on": "project milestones",
+                "field": "Edited due date",
+                "with": {
+                    "days": 60
+                }
+            },
+            {
+                "do": "fill",
+                "on": "project milestones",
+                "field": "Edited notes",
+                "with": "Saved carts."
+            },
+            {
+                "do": "press",
+                "on": "project milestones",
+                "list": "Milestones",
+                "row": {
+                    "Milestone": "1.2"
+                },
+                "button": "Save row"
+            },
+            {
+                "do": "open",
+                "on": "roadmap",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "roadmap",
+                "list": "Milestones"
+            }
+        ]
+    },
+    {
+        "id": "more-fields/role-cancel",
+        "task": "A project administrator cancels a change of a role",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project roles",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "project roles",
+                "list": "Roles",
+                "row": {
+                    "Name": "Developer"
+                },
+                "button": "Edit"
+            },
+            {
+                "do": "tick",
+                "on": "project roles",
+                "field": "Delete issues",
+                "to": true
+            },
+            {
+                "do": "press",
+                "on": "project roles",
+                "button": "Cancel"
+            },
+            {
+                "do": "open",
+                "on": "project roles",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "project roles",
+                "list": "Roles",
+                "row": {
+                    "Name": "Developer"
+                },
+                "button": "Edit"
+            },
+            {
+                "do": "read",
+                "on": "project roles",
+                "field": "Delete issues"
+            }
+        ]
+    },
+    {
+        "id": "more-fields/custom-field-cancel",
+        "task": "A project administrator cancels a change of a custom field",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project custom fields",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "project custom fields",
+                "list": "Custom fields",
+                "row": {
+                    "Field": "Order number"
+                },
+                "button": "Edit"
+            },
+            {
+                "do": "fill",
+                "on": "project custom fields",
+                "field": "Edited name",
+                "with": "Not saved"
+            },
+            {
+                "do": "press",
+                "on": "project custom fields",
+                "list": "Custom fields",
+                "row": {
+                    "Field": "Order number"
+                },
+                "button": "Cancel row"
+            },
+            {
+                "do": "read",
+                "on": "project custom fields",
+                "list": "Custom fields"
+            }
+        ]
+    },
+    {
+        "id": "more-fields/option-edit",
+        "task": "A project administrator renames an option",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project custom fields",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "project custom fields",
+                "list": "Options",
+                "row": {
+                    "Name": "Edge"
+                },
+                "button": "Edit"
+            },
+            {
+                "do": "fill",
+                "on": "project custom fields",
+                "field": "Edited option name",
+                "with": "Edge 120"
+            },
+            {
+                "do": "fill",
+                "on": "project custom fields",
+                "field": "Edited option value",
+                "with": "Edge 120"
+            },
+            {
+                "do": "press",
+                "on": "project custom fields",
+                "list": "Options",
+                "row": {
+                    "Name": "Edge"
+                },
+                "button": "Save row"
+            },
+            {
+                "do": "read",
+                "on": "project custom fields",
+                "list": "Options"
+            }
+        ]
+    },
+    {
+        "id": "more-fields/option-order",
+        "task": "A project administrator moves an option and cancels an edit",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project custom fields",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "project custom fields",
+                "list": "Options",
+                "row": {
+                    "Name": "Safari"
+                },
+                "button": "Move up"
+            },
+            {
+                "do": "read",
+                "on": "project custom fields",
+                "list": "Options"
+            },
+            {
+                "do": "press",
+                "on": "project custom fields",
+                "list": "Options",
+                "row": {
+                    "Name": "Safari"
+                },
+                "button": "Move down"
+            },
+            {
+                "do": "press",
+                "on": "project custom fields",
+                "list": "Options",
+                "row": {
+                    "Name": "Chrome"
+                },
+                "button": "Edit"
+            },
+            {
+                "do": "press",
+                "on": "project custom fields",
+                "list": "Options",
+                "row": {
+                    "Name": "Chrome"
+                },
+                "button": "Cancel row"
+            },
+            {
+                "do": "read",
+                "on": "project custom fields",
+                "list": "Options"
+            }
+        ]
+    },
+    {
+        "id": "more-fields/defaults-all",
+        "task": "A project administrator reads every default value and which fields show",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project defaults",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "project defaults",
+                "field": "Owned by"
+            },
+            {
+                "do": "read",
+                "on": "project defaults",
+                "field": "Affected milestone"
+            },
+            {
+                "do": "read",
+                "on": "project defaults",
+                "field": "Private"
+            },
+            {
+                "do": "read",
+                "on": "project defaults",
+                "field": "Resolution"
+            },
+            {
+                "do": "read",
+                "on": "project defaults",
+                "field": "Notify owner"
+            },
+            {
+                "do": "read",
+                "on": "project defaults",
+                "field": "Notify assigned"
+            },
+            {
+                "do": "read",
+                "on": "project defaults",
+                "field": "Status: shown on new issues"
+            },
+            {
+                "do": "read",
+                "on": "project defaults",
+                "field": "Status: shown on existing issues"
+            },
+            {
+                "do": "read",
+                "on": "project defaults",
+                "field": "Owned by: shown on new issues"
+            },
+            {
+                "do": "read",
+                "on": "project defaults",
+                "field": "Owned by: shown on existing issues"
+            },
+            {
+                "do": "read",
+                "on": "project defaults",
+                "field": "Priority: shown on new issues"
+            },
+            {
+                "do": "read",
+                "on": "project defaults",
+                "field": "Priority: shown on existing issues"
+            },
+            {
+                "do": "read",
+                "on": "project defaults",
+                "field": "Affected milestone: shown on new issues"
+            },
+            {
+                "do": "read",
+                "on": "project defaults",
+                "field": "Affected milestone: shown on existing issues"
+            },
+            {
+                "do": "read",
+                "on": "project defaults",
+                "field": "Assigned to: shown on new issues"
+            },
+            {
+                "do": "read",
+                "on": "project defaults",
+                "field": "Assigned to: shown on existing issues"
+            },
+            {
+                "do": "read",
+                "on": "project defaults",
+                "field": "Private: shown on new issues"
+            },
+            {
+                "do": "read",
+                "on": "project defaults",
+                "field": "Private: shown on existing issues"
+            },
+            {
+                "do": "read",
+                "on": "project defaults",
+                "field": "Category: shown on new issues"
+            },
+            {
+                "do": "read",
+                "on": "project defaults",
+                "field": "Category: shown on existing issues"
+            },
+            {
+                "do": "read",
+                "on": "project defaults",
+                "field": "Due date: shown on new issues"
+            },
+            {
+                "do": "read",
+                "on": "project defaults",
+                "field": "Due date: shown on existing issues"
+            },
+            {
+                "do": "read",
+                "on": "project defaults",
+                "field": "Type: shown on new issues"
+            },
+            {
+                "do": "read",
+                "on": "project defaults",
+                "field": "Type: shown on existing issues"
+            },
+            {
+                "do": "read",
+                "on": "project defaults",
+                "field": "Percent complete: shown on new issues"
+            },
+            {
+                "do": "read",
+                "on": "project defaults",
+                "field": "Percent complete: shown on existing issues"
+            },
+            {
+                "do": "read",
+                "on": "project defaults",
+                "field": "Milestone: shown on new issues"
+            },
+            {
+                "do": "read",
+                "on": "project defaults",
+                "field": "Milestone: shown on existing issues"
+            },
+            {
+                "do": "read",
+                "on": "project defaults",
+                "field": "Estimation: shown on new issues"
+            },
+            {
+                "do": "read",
+                "on": "project defaults",
+                "field": "Estimation: shown on existing issues"
+            },
+            {
+                "do": "read",
+                "on": "project defaults",
+                "field": "Resolution: shown on new issues"
+            },
+            {
+                "do": "read",
+                "on": "project defaults",
+                "field": "Resolution: shown on existing issues"
+            }
+        ]
+    },
+    {
+        "id": "more-fields/user-names",
+        "task": "A super user changes the name of a person",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "user profile",
+                "user": "nina.cole"
+            },
+            {
+                "do": "fill",
+                "on": "user profile",
+                "field": "First name",
+                "with": "Nora"
+            },
+            {
+                "do": "fill",
+                "on": "user profile",
+                "field": "Last name",
+                "with": "Coleman"
+            },
+            {
+                "do": "press",
+                "on": "user profile",
+                "button": "Save"
+            },
+            {
+                "do": "open",
+                "on": "user details",
+                "user": "nina.cole"
+            },
+            {
+                "do": "read",
+                "on": "user details",
+                "field": "First name"
+            },
+            {
+                "do": "read",
+                "on": "user details",
+                "field": "Last name"
+            },
+            {
+                "do": "read",
+                "on": "user details",
+                "field": "Online"
+            }
+        ]
+    },
+    {
+        "id": "more-fields/basic-settings",
+        "task": "A super user turns user pictures off",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "settings basic"
+            },
+            {
+                "do": "read",
+                "on": "settings basic",
+                "field": "Default url"
+            },
+            {
+                "do": "tick",
+                "on": "settings basic",
+                "field": "Enable gravatar",
+                "to": false
+            },
+            {
+                "do": "press",
+                "on": "settings basic",
+                "button": "Update settings"
+            },
+            {
+                "do": "open",
+                "on": "settings basic"
+            },
+            {
+                "do": "read",
+                "on": "settings basic",
+                "field": "Enable gravatar"
+            }
+        ]
+    },
+    {
+        "id": "more-fields/sign-in-settings",
+        "task": "A super user reads every sign-in setting",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "settings authentication"
+            },
+            {
+                "do": "read",
+                "on": "settings authentication",
+                "field": "User account source"
+            },
+            {
+                "do": "read",
+                "on": "settings authentication",
+                "field": "User registration"
+            },
+            {
+                "do": "read",
+                "on": "settings authentication",
+                "field": "Anonymous access"
+            },
+            {
+                "do": "choose",
+                "on": "settings authentication",
+                "field": "User account source",
+                "option": "Active Directory"
+            },
+            {
+                "do": "read",
+                "on": "settings authentication",
+                "field": "Domain path"
+            },
+            {
+                "do": "read",
+                "on": "settings authentication",
+                "field": "Domain username"
+            }
+        ]
+    },
+    {
+        "id": "more-fields/mail-test",
+        "task": "A super user sends a test email",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "settings mail"
+            },
+            {
+                "do": "press",
+                "on": "settings mail",
+                "button": "Test"
+            }
+        ]
+    }
+]

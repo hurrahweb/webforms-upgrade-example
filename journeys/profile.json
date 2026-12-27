@@ -1,0 +1,556 @@
+[
+    {
+        "id": "profile/read-super-user",
+        "task": "A super user reads their own profile",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "my profile"
+            },
+            {
+                "do": "read",
+                "on": "my profile",
+                "field": "Username"
+            },
+            {
+                "do": "read",
+                "on": "my profile",
+                "field": "First name"
+            },
+            {
+                "do": "read",
+                "on": "my profile",
+                "field": "Last name"
+            },
+            {
+                "do": "read",
+                "on": "my profile",
+                "field": "Display name"
+            },
+            {
+                "do": "read",
+                "on": "my profile",
+                "field": "Email"
+            },
+            {
+                "do": "read",
+                "on": "my profile",
+                "field": "Issue page size"
+            },
+            {
+                "do": "read",
+                "on": "my profile",
+                "field": "Receive email notifications"
+            },
+            {
+                "do": "read",
+                "on": "my profile",
+                "field": "Notified projects"
+            }
+        ]
+    },
+    {
+        "id": "profile/read-project-administrator",
+        "task": "A project administrator reads their own profile",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "my profile"
+            },
+            {
+                "do": "read",
+                "on": "my profile",
+                "field": "Username"
+            },
+            {
+                "do": "read",
+                "on": "my profile",
+                "field": "First name"
+            },
+            {
+                "do": "read",
+                "on": "my profile",
+                "field": "Last name"
+            },
+            {
+                "do": "read",
+                "on": "my profile",
+                "field": "Display name"
+            },
+            {
+                "do": "read",
+                "on": "my profile",
+                "field": "Email"
+            },
+            {
+                "do": "read",
+                "on": "my profile",
+                "field": "Issue page size"
+            },
+            {
+                "do": "read",
+                "on": "my profile",
+                "field": "Receive email notifications"
+            },
+            {
+                "do": "read",
+                "on": "my profile",
+                "field": "Notified projects"
+            }
+        ]
+    },
+    {
+        "id": "profile/read-read-only",
+        "task": "A read only reads their own profile",
+        "role": "read only",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "my profile"
+            },
+            {
+                "do": "read",
+                "on": "my profile",
+                "field": "Username"
+            },
+            {
+                "do": "read",
+                "on": "my profile",
+                "field": "First name"
+            },
+            {
+                "do": "read",
+                "on": "my profile",
+                "field": "Last name"
+            },
+            {
+                "do": "read",
+                "on": "my profile",
+                "field": "Display name"
+            },
+            {
+                "do": "read",
+                "on": "my profile",
+                "field": "Email"
+            },
+            {
+                "do": "read",
+                "on": "my profile",
+                "field": "Issue page size"
+            },
+            {
+                "do": "read",
+                "on": "my profile",
+                "field": "Receive email notifications"
+            },
+            {
+                "do": "read",
+                "on": "my profile",
+                "field": "Notified projects"
+            }
+        ]
+    },
+    {
+        "id": "profile/read-reporter",
+        "task": "A reporter reads their own profile",
+        "role": "reporter",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "my profile"
+            },
+            {
+                "do": "read",
+                "on": "my profile",
+                "field": "Username"
+            },
+            {
+                "do": "read",
+                "on": "my profile",
+                "field": "First name"
+            },
+            {
+                "do": "read",
+                "on": "my profile",
+                "field": "Last name"
+            },
+            {
+                "do": "read",
+                "on": "my profile",
+                "field": "Display name"
+            },
+            {
+                "do": "read",
+                "on": "my profile",
+                "field": "Email"
+            },
+            {
+                "do": "read",
+                "on": "my profile",
+                "field": "Issue page size"
+            },
+            {
+                "do": "read",
+                "on": "my profile",
+                "field": "Receive email notifications"
+            },
+            {
+                "do": "read",
+                "on": "my profile",
+                "field": "Notified projects"
+            }
+        ]
+    },
+    {
+        "id": "profile/read-developer",
+        "task": "A developer reads their own profile",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "my profile"
+            },
+            {
+                "do": "read",
+                "on": "my profile",
+                "field": "Username"
+            },
+            {
+                "do": "read",
+                "on": "my profile",
+                "field": "First name"
+            },
+            {
+                "do": "read",
+                "on": "my profile",
+                "field": "Last name"
+            },
+            {
+                "do": "read",
+                "on": "my profile",
+                "field": "Display name"
+            },
+            {
+                "do": "read",
+                "on": "my profile",
+                "field": "Email"
+            },
+            {
+                "do": "read",
+                "on": "my profile",
+                "field": "Issue page size"
+            },
+            {
+                "do": "read",
+                "on": "my profile",
+                "field": "Receive email notifications"
+            },
+            {
+                "do": "read",
+                "on": "my profile",
+                "field": "Notified projects"
+            }
+        ]
+    },
+    {
+        "id": "profile/read-quality-assurance",
+        "task": "A quality assurance reads their own profile",
+        "role": "quality assurance",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "my profile"
+            },
+            {
+                "do": "read",
+                "on": "my profile",
+                "field": "Username"
+            },
+            {
+                "do": "read",
+                "on": "my profile",
+                "field": "First name"
+            },
+            {
+                "do": "read",
+                "on": "my profile",
+                "field": "Last name"
+            },
+            {
+                "do": "read",
+                "on": "my profile",
+                "field": "Display name"
+            },
+            {
+                "do": "read",
+                "on": "my profile",
+                "field": "Email"
+            },
+            {
+                "do": "read",
+                "on": "my profile",
+                "field": "Issue page size"
+            },
+            {
+                "do": "read",
+                "on": "my profile",
+                "field": "Receive email notifications"
+            },
+            {
+                "do": "read",
+                "on": "my profile",
+                "field": "Notified projects"
+            }
+        ]
+    },
+    {
+        "id": "profile/display-name",
+        "task": "A developer changes their display name, and an issue shows it",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "my profile"
+            },
+            {
+                "do": "fill",
+                "on": "my profile",
+                "field": "Display name",
+                "with": "Daniel Wood"
+            },
+            {
+                "do": "press",
+                "on": "my profile",
+                "button": "Save details"
+            },
+            {
+                "do": "read",
+                "on": "my profile",
+                "field": "Display name"
+            },
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Cart total is wrong after a coupon"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "Assigned to"
+            }
+        ]
+    },
+    {
+        "id": "profile/email",
+        "task": "A tester changes their email address",
+        "role": "quality assurance",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "my profile"
+            },
+            {
+                "do": "fill",
+                "on": "my profile",
+                "field": "Email",
+                "with": "quinn@example.org"
+            },
+            {
+                "do": "press",
+                "on": "my profile",
+                "button": "Save details"
+            },
+            {
+                "do": "read",
+                "on": "my profile",
+                "field": "Email"
+            }
+        ]
+    },
+    {
+        "id": "profile/empty-email",
+        "task": "No email address in the profile",
+        "role": "quality assurance",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "my profile"
+            },
+            {
+                "do": "fill",
+                "on": "my profile",
+                "field": "Email",
+                "with": ""
+            },
+            {
+                "do": "press",
+                "on": "my profile",
+                "button": "Save details"
+            },
+            {
+                "do": "read",
+                "on": "my profile",
+                "field": "Email"
+            }
+        ]
+    },
+    {
+        "id": "profile/bad-email",
+        "task": "A text that is not an email address in the profile",
+        "role": "quality assurance",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "my profile"
+            },
+            {
+                "do": "fill",
+                "on": "my profile",
+                "field": "Email",
+                "with": "quinn at example"
+            },
+            {
+                "do": "press",
+                "on": "my profile",
+                "button": "Save details"
+            },
+            {
+                "do": "read",
+                "on": "my profile",
+                "field": "Email"
+            }
+        ]
+    },
+    {
+        "id": "profile/email-in-use",
+        "task": "An email address that somebody has in the profile",
+        "role": "quality assurance",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "my profile"
+            },
+            {
+                "do": "fill",
+                "on": "my profile",
+                "field": "Email",
+                "with": "eva.stone@example.com"
+            },
+            {
+                "do": "press",
+                "on": "my profile",
+                "button": "Save details"
+            },
+            {
+                "do": "read",
+                "on": "my profile",
+                "field": "Email"
+            }
+        ]
+    },
+    {
+        "id": "profile/page-size",
+        "task": "A developer asks for five issues on a page",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "my profile"
+            },
+            {
+                "do": "choose",
+                "on": "my profile",
+                "field": "Issue page size",
+                "option": "5"
+            },
+            {
+                "do": "press",
+                "on": "my profile",
+                "button": "Save preferences"
+            },
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "value": "Row summary"
+            }
+        ]
+    },
+    {
+        "id": "profile/watch-project",
+        "task": "A developer asks for email about a project",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "my profile"
+            },
+            {
+                "do": "read options",
+                "on": "my profile",
+                "field": "All projects"
+            },
+            {
+                "do": "choose",
+                "on": "my profile",
+                "field": "All projects",
+                "option": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "my profile",
+                "button": "Add project"
+            },
+            {
+                "do": "press",
+                "on": "my profile",
+                "button": "Save notifications"
+            },
+            {
+                "do": "open",
+                "on": "my profile"
+            },
+            {
+                "do": "read options",
+                "on": "my profile",
+                "field": "Notified projects"
+            }
+        ]
+    },
+    {
+        "id": "profile/visitor",
+        "task": "A visitor opens the profile page",
+        "role": "visitor",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "my profile"
+            }
+        ]
+    }
+]

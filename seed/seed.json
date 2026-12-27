@@ -1,0 +1,306 @@
+{
+  "password": "password",
+  "signInAs": {
+    "super user": ["grace.hill"],
+    "project administrator": ["peter.lane"],
+    "read only": ["rosa.king"],
+    "reporter": ["tom.reed", "uma.price"],
+    "developer": ["dan.wood", "eva.stone"],
+    "quality assurance": ["quinn.fox"]
+  },
+  "default roles": {
+    "Project Administrators": ["Add issues", "Edit issues", "Delete issues", "Edit issue descriptions", "Edit issue titles", "Change issue status",
+      "Add comments", "Delete comments", "Edit comments", "Edit own comments", "Add attachments", "Delete attachments", "Add sub issues",
+      "Add related issues", "Add parent issues", "Delete sub issues", "Delete related issues", "Close issues", "Assign issues", "Subscribe issues",
+      "Add time entries", "Delete time entries", "Delete parent issues", "Re-open issues", "Add queries", "Edit queries", "Delete queries", "Edit project"],
+    "Read Only": ["Subscribe issues"],
+    "Reporter": ["Add issues", "Add comments", "Edit own comments", "Subscribe issues", "Add attachments", "Add related issues", "Add parent issues", "Add sub issues"],
+    "Developer": ["Add issues", "Add comments", "Add attachments", "Add related issues", "Add time entries", "Add parent issues", "Add sub issues", "Add queries",
+      "Edit own comments", "Subscribe issues", "Edit issues", "Assign issues", "Change issue status"],
+    "Quality Assurance": ["Add issues", "Add comments", "Add attachments", "Add related issues", "Add time entries", "Add parent issues", "Add sub issues", "Add queries",
+      "Edit own comments", "Subscribe issues", "Edit issues", "Edit issue titles", "Assign issues", "Close issues", "Delete issues", "Change issue status"]
+  },
+  "users": [
+    { "username": "grace.hill", "first name": "Grace", "last name": "Hill", "super user": true },
+    { "username": "peter.lane", "first name": "Peter", "last name": "Lane" },
+    { "username": "wes.young", "first name": "Wes", "last name": "Young" },
+    { "username": "rosa.king", "first name": "Rosa", "last name": "King" },
+    { "username": "tom.reed", "first name": "Tom", "last name": "Reed" },
+    { "username": "uma.price", "first name": "Uma", "last name": "Price", "wants email": false },
+    { "username": "dan.wood", "first name": "Dan", "last name": "Wood" },
+    { "username": "eva.stone", "first name": "Eva", "last name": "Stone", "issue page size": 25 },
+    { "username": "quinn.fox", "first name": "Quinn", "last name": "Fox" },
+    { "username": "nina.cole", "first name": "Nina", "last name": "Cole" },
+    { "username": "paul.marsh", "first name": "Paul", "last name": "Marsh", "authorized": false },
+    { "username": "lena.ford", "first name": "Lena", "last name": "Ford", "locked out": true }
+  ],
+  "projects": [
+    {
+      "name": "Online Store",
+      "code": "STORE",
+      "description": "<p>The public web shop: catalog, cart and checkout.</p>",
+      "manager": "peter.lane",
+      "access type": "Public",
+      "allows attachments": true,
+      "attachment storage": "Database",
+      "allows voting": true,
+      "members": {
+        "peter.lane": ["Project Administrators"],
+        "rosa.king": ["Read Only"],
+        "tom.reed": ["Reporter"],
+        "uma.price": ["Reporter", "Support"],
+        "dan.wood": ["Developer"],
+        "eva.stone": ["Developer"],
+        "quinn.fox": ["Quality Assurance"]
+      },
+      "extra roles": [
+        { "name": "Support", "description": "Answers customers and passes problems on", "permissions": ["Add comments", "Edit own comments", "Subscribe issues", "Add queries"] }
+      ],
+      "categories": [
+        { "name": "Catalog" },
+        { "name": "Search", "parent": "Catalog" },
+        { "name": "Cart" },
+        { "name": "Checkout" },
+        { "name": "Payment", "parent": "Checkout" },
+        { "name": "Shipping", "parent": "Checkout" },
+        { "name": "Accounts" },
+        { "name": "Gift cards", "disabled": true }
+      ],
+      "statuses": [
+        { "name": "New" }, { "name": "In progress" }, { "name": "Ready for test" }, { "name": "Closed", "closed": true }, { "name": "Rejected", "closed": true }
+      ],
+      "priorities": ["Critical", "High", "Medium", "Low"],
+      "issue types": ["Bug", "Feature", "Task"],
+      "resolutions": ["Fixed", "Won't fix", "Duplicate", "Cannot reproduce"],
+      "milestones": [
+        { "name": "1.0", "due": { "days": -60 }, "released": { "days": -58 }, "completed": true, "notes": "First public release." },
+        { "name": "1.1", "due": { "days": 12 }, "notes": "Faster checkout." },
+        { "name": "1.2", "due": { "days": 47 } },
+        { "name": "Later" }
+      ],
+      "custom fields": [
+        { "name": "Browser", "type": "Drop Down List", "data type": "String", "options": ["Chrome", "Edge", "Firefox", "Safari"] },
+        { "name": "Order number", "type": "Text", "data type": "Integer" },
+        { "name": "First seen", "type": "Date", "data type": "Date" },
+        { "name": "Steps", "type": "Rich Text", "data type": "String" },
+        { "name": "Can repeat", "type": "Yes / No", "data type": "String" },
+        { "name": "Tester", "type": "User List", "data type": "String" }
+      ],
+      "defaults": {
+        "values": { "Status": "New", "Priority": "Medium", "Type": "Bug", "Assigned to": "dan.wood", "Due date": "14", "Milestone": "1.1" },
+        "hidden on new": ["Affected milestone"],
+        "hidden on existing": []
+      },
+      "notified users": ["peter.lane", "quinn.fox"],
+      "queries": [
+        { "owner": "dan.wood", "name": "My open bugs", "clauses": [
+          { "join": "AND", "field": "Type", "compare": "EQUALS", "value": "Bug" },
+          { "join": "AND", "field": "Assigned", "compare": "EQUALS", "value": "dan.wood" },
+          { "join": "AND NOT", "field": "Status", "compare": "EQUALS", "value": "Closed" } ] },
+        { "owner": "peter.lane", "name": "High priority", "public": true, "clauses": [
+          { "join": "AND", "field": "Priority", "compare": "EQUALS", "value": "High" } ] },
+        { "owner": "quinn.fox", "name": "Safari problems", "public": true, "clauses": [
+          { "join": "AND", "custom field": "Browser", "compare": "EQUALS", "value": "Safari" } ] }
+      ]
+    },
+    {
+      "name": "Warehouse",
+      "code": "WARE",
+      "description": "<p>Stock counts and picking lists. Staff only.</p>",
+      "manager": "wes.young",
+      "access type": "Private",
+      "allows attachments": true,
+      "attachment storage": "Database",
+      "allows voting": true,
+      "members": {
+        "wes.young": ["Project Administrators"],
+        "eva.stone": ["Developer"],
+        "dan.wood": ["Reporter"],
+        "tom.reed": ["Reporter"]
+      },
+      "categories": [ { "name": "Stock" }, { "name": "Picking" }, { "name": "Labels" } ],
+      "statuses": [ { "name": "Open" }, { "name": "Waiting" }, { "name": "Done", "closed": true } ],
+      "priorities": ["Urgent", "Normal"],
+      "issue types": ["Problem", "Request"],
+      "resolutions": ["Done", "Not needed"],
+      "milestones": [
+        { "name": "Spring", "due": { "days": -5 } },
+        { "name": "Summer", "due": { "days": 80 } }
+      ],
+      "custom fields": [
+        { "name": "Bay", "type": "Text", "data type": "String", "required": true }
+      ],
+      "notified users": ["wes.young"],
+      "queries": []
+    },
+    {
+      "name": "Staff Handbook",
+      "code": "BOOK",
+      "description": "<p>Questions about the staff handbook.</p>",
+      "manager": "peter.lane",
+      "access type": "Public",
+      "allows attachments": false,
+      "attachment storage": "None",
+      "allows voting": false,
+      "members": {
+        "peter.lane": ["Project Administrators"],
+        "rosa.king": ["Readers"]
+      },
+      "extra roles": [
+        { "name": "Readers", "description": "Every new user gets this role", "auto assigned": true, "permissions": ["Subscribe issues"] }
+      ],
+      "categories": [ { "name": "Pages" } ],
+      "statuses": [ { "name": "Open" }, { "name": "Answered", "closed": true } ],
+      "priorities": ["Normal"],
+      "issue types": ["Question"],
+      "resolutions": ["Answered"],
+      "milestones": [ { "name": "Next edition" } ],
+      "custom fields": [],
+      "notified users": [],
+      "queries": []
+    }
+  ],
+  "issues": [
+    {
+      "project": "Online Store", "title": "Cart total is wrong after a coupon", "description": "<p>The cart shows the <strong>old total</strong> after a coupon.</p><ul><li>Add two items</li><li>Enter SPRING10</li></ul>",
+      "created": { "days": -34, "time": "09:15" }, "creator": "tom.reed", "owner": "peter.lane", "assigned": "dan.wood",
+      "type": "Bug", "status": "In progress", "priority": "High", "category": "Cart", "milestone": "1.1", "affected milestone": "1.0",
+      "due": { "days": 5 }, "estimation": 6.5, "progress": 50, "votes": ["tom.reed", "uma.price", "eva.stone"],
+      "custom fields": { "Browser": "Chrome", "Order number": "10452", "First seen": { "days": -36 }, "Steps": "<p>Use the coupon twice.</p>", "Can repeat": true, "Tester": "quinn.fox" },
+      "history": [
+        { "days": -33, "time": "10:00", "user": "peter.lane", "item": "Priority", "old": "Medium", "new": "High" },
+        { "days": -33, "time": "10:00", "user": "peter.lane", "item": "Assigned to", "old": "Unassigned", "new": "Dan Wood" },
+        { "days": -30, "time": "08:40", "user": "dan.wood", "item": "Status", "old": "New", "new": "In progress" },
+        { "days": -12, "time": "16:05", "user": "dan.wood", "item": "Progress", "old": "0 %", "new": "50 %" }
+      ],
+      "comments": [
+        { "days": -32, "time": "11:20", "author": "tom.reed", "text": "<p>A customer called about this again today.</p>" },
+        { "days": -30, "time": "08:45", "author": "dan.wood", "text": "<p>Found it. The total is cached before the coupon applies.</p>" },
+        { "days": -11, "time": "13:30", "author": "quinn.fox", "text": "<p>Still wrong with <em>two</em> coupons.</p>" }
+      ],
+      "attachments": [
+        { "days": -34, "time": "09:20", "creator": "tom.reed", "file": "cart-total.png", "content type": "image/png", "description": "The wrong total" },
+        { "days": -30, "time": "08:50", "creator": "dan.wood", "file": "cart-log.txt", "content type": "text/plain", "description": "" }
+      ],
+      "time entries": [
+        { "days": -30, "time": "17:00", "user": "dan.wood", "hours": 2.5, "comment": "<p>Traced the cache.</p>" },
+        { "days": -12, "time": "16:00", "user": "dan.wood", "hours": 1.25 }
+      ],
+      "subscribers": ["tom.reed", "dan.wood"],
+      "revisions": [
+        { "revision": 212, "repository": "store", "author": "dan.wood", "date": { "days": -12 }, "message": "Recalculate the total after a coupon", "changeset": "", "branch": "trunk" }
+      ]
+    },
+    {
+      "project": "Online Store", "title": "Payment page times out", "description": "<p>The payment page shows an error after 30 seconds.</p>",
+      "created": { "days": -28, "time": "14:02" }, "creator": "uma.price", "owner": "peter.lane", "assigned": "eva.stone",
+      "type": "Bug", "status": "New", "priority": "Critical", "category": "Payment", "milestone": "1.1", "due": { "days": -3 }, "votes": ["uma.price"],
+      "custom fields": { "Browser": "Safari", "Order number": "10460", "Can repeat": false },
+      "history": [
+        { "days": -27, "time": "09:00", "user": "peter.lane", "item": "Priority", "old": "High", "new": "Critical" }
+      ],
+      "comments": [ { "days": -27, "time": "09:05", "author": "peter.lane", "text": "<p>This one comes first.</p>" } ],
+      "attachments": [ { "days": -28, "time": "14:04", "creator": "uma.price", "file": "orders.csv", "content type": "text/csv", "description": "Orders that failed" } ],
+      "subscribers": ["uma.price", "peter.lane"]
+    },
+    {
+      "project": "Online Store", "title": "Search ignores accents in \"café\" & \"crème\"", "description": "<p>A search for cafe must find café.</p>",
+      "created": { "days": -25, "time": "10:10" }, "creator": "quinn.fox", "assigned": "dan.wood",
+      "type": "Bug", "status": "Ready for test", "priority": "Medium", "category": "Search", "milestone": "1.1", "affected milestone": "1.0", "progress": 100,
+      "custom fields": { "Browser": "Firefox", "Can repeat": true, "Tester": "quinn.fox" },
+      "history": [
+        { "days": -20, "time": "09:30", "user": "dan.wood", "item": "Status", "old": "New", "new": "In progress" },
+        { "days": -15, "time": "15:45", "user": "dan.wood", "item": "Status", "old": "In progress", "new": "Ready for test" },
+        { "days": -15, "time": "15:45", "user": "dan.wood", "item": "Progress", "old": "0 %", "new": "100 %" }
+      ]
+    },
+    {
+      "project": "Online Store", "title": "Shipping cost shows twice", "description": "<p>The order email lists shipping two times.</p>",
+      "created": { "days": -70, "time": "08:30" }, "creator": "tom.reed", "owner": "tom.reed", "assigned": "eva.stone",
+      "type": "Bug", "status": "Closed", "priority": "High", "category": "Shipping", "milestone": "1.0", "affected milestone": "1.0", "resolution": "Fixed", "estimation": 3, "progress": 100,
+      "history": [
+        { "days": -66, "time": "11:00", "user": "eva.stone", "item": "Status", "old": "New", "new": "Ready for test" },
+        { "days": -63, "time": "10:15", "user": "quinn.fox", "item": "Status", "old": "Ready for test", "new": "Closed" },
+        { "days": -63, "time": "10:15", "user": "quinn.fox", "item": "Resolution", "old": "Unassigned", "new": "Fixed" }
+      ],
+      "comments": [ { "days": -63, "time": "10:20", "author": "quinn.fox", "text": "<p>Tested on 1.0. Works.</p>" } ],
+      "time entries": [ { "days": -66, "time": "10:55", "user": "eva.stone", "hours": 3 } ]
+    },
+    {
+      "project": "Online Store", "title": "Customer list is visible in the page source", "description": "<p>Names and emails are in the HTML of the account page.</p>",
+      "created": { "days": -18, "time": "07:55" }, "creator": "quinn.fox", "owner": "peter.lane", "assigned": "eva.stone", "private": true,
+      "type": "Bug", "status": "In progress", "priority": "Critical", "category": "Accounts", "milestone": "1.1", "due": { "days": 1 },
+      "history": [ { "days": -17, "time": "08:10", "user": "eva.stone", "item": "Status", "old": "New", "new": "In progress" } ],
+      "comments": [ { "days": -17, "time": "08:15", "author": "eva.stone", "text": "<p>Only signed-in staff can see the page.</p>" } ]
+    },
+    {
+      "project": "Online Store", "title": "Let customers save a cart", "description": "<p>Customers ask to keep a cart for later.</p>",
+      "created": { "days": -40, "time": "12:00" }, "creator": "peter.lane", "owner": "peter.lane",
+      "type": "Feature", "status": "New", "priority": "Medium", "category": "Cart", "milestone": "1.2", "estimation": 24, "votes": ["tom.reed", "uma.price", "dan.wood", "quinn.fox"]
+    },
+    {
+      "project": "Online Store", "title": "Add a save button to the cart page", "description": "<p>First part of the saved cart.</p>",
+      "created": { "days": -39, "time": "12:30" }, "creator": "peter.lane", "assigned": "dan.wood",
+      "type": "Task", "status": "New", "priority": "Medium", "category": "Cart", "milestone": "1.2", "estimation": 8
+    },
+    {
+      "project": "Online Store", "title": "Email a link to the saved cart", "description": "<p>Second part of the saved cart.</p>",
+      "created": { "days": -39, "time": "12:35" }, "creator": "peter.lane", "assigned": "eva.stone",
+      "type": "Task", "status": "New", "priority": "Low", "category": "Cart", "milestone": "1.2", "estimation": 8
+    },
+    {
+      "project": "Online Store", "title": "Test order from the training day", "description": "<p>Please ignore.</p>",
+      "created": { "days": -45, "time": "15:00" }, "creator": "tom.reed", "deleted": true,
+      "type": "Task", "status": "New", "priority": "Low"
+    },
+    {
+      "project": "Online Store", "title": "Coupon field accepts spaces", "description": "<p>A space before the code gives an error.</p>",
+      "created": { "days": -22, "time": "09:40" }, "creator": "uma.price",
+      "type": "Bug", "status": "Rejected", "priority": "Low", "category": "Cart", "milestone": "1.1", "resolution": "Duplicate",
+      "history": [
+        { "days": -21, "time": "10:00", "user": "peter.lane", "item": "Status", "old": "New", "new": "Rejected" },
+        { "days": -21, "time": "10:00", "user": "peter.lane", "item": "Resolution", "old": "Unassigned", "new": "Duplicate" }
+      ]
+    },
+    { "project": "Online Store", "title": "No details yet", "description": "", "created": { "days": -2, "time": "16:20" }, "creator": "tom.reed" },
+    { "project": "Online Store", "title": "Product photos load slowly", "description": "<p>Photos take five seconds on a phone.</p>", "created": { "days": -31, "time": "08:05" }, "creator": "rosa.king", "assigned": "dan.wood", "type": "Bug", "status": "New", "priority": "High", "category": "Catalog", "milestone": "1.1", "due": { "days": 9 }, "custom fields": { "Browser": "Safari", "Can repeat": true } },
+    { "project": "Online Store", "title": "Sort products by price", "description": "<p>Lowest price first.</p>", "created": { "days": -29, "time": "13:10" }, "creator": "uma.price", "assigned": "eva.stone", "type": "Feature", "status": "In progress", "priority": "Medium", "category": "Catalog", "milestone": "1.1", "due": { "days": 11 }, "progress": 25 },
+    { "project": "Online Store", "title": "Show stock on the product page", "description": "<p>In stock, low, or out.</p>", "created": { "days": -27, "time": "10:45" }, "creator": "peter.lane", "type": "Feature", "status": "New", "priority": "Medium", "category": "Catalog", "milestone": "1.2" },
+    { "project": "Online Store", "title": "Card number field loses focus", "description": "<p>The cursor jumps after four digits.</p>", "created": { "days": -24, "time": "11:55" }, "creator": "quinn.fox", "assigned": "eva.stone", "type": "Bug", "status": "Ready for test", "priority": "High", "category": "Payment", "milestone": "1.1", "due": { "days": 3 }, "custom fields": { "Browser": "Edge", "Tester": "quinn.fox" } },
+    { "project": "Online Store", "title": "Accept bank transfer", "description": "<p>Some shops ask for it.</p>", "created": { "days": -23, "time": "14:30" }, "creator": "peter.lane", "type": "Feature", "status": "New", "priority": "Low", "category": "Payment", "milestone": "Later" },
+    { "project": "Online Store", "title": "Address form rejects long street names", "description": "<p>The limit is 30 characters.</p>", "created": { "days": -19, "time": "09:25" }, "creator": "tom.reed", "assigned": "dan.wood", "type": "Bug", "status": "New", "priority": "Medium", "category": "Shipping", "milestone": "1.1", "due": { "days": 0 } },
+    { "project": "Online Store", "title": "Print a return label", "description": "<p>Customers print it at home.</p>", "created": { "days": -16, "time": "15:15" }, "creator": "uma.price", "type": "Feature", "status": "New", "priority": "Low", "category": "Shipping", "milestone": "1.2" },
+    { "project": "Online Store", "title": "Password reset email arrives late", "description": "<p>It takes ten minutes.</p>", "created": { "days": -14, "time": "08:20" }, "creator": "tom.reed", "owner": "eva.stone", "assigned": "eva.stone", "type": "Bug", "status": "In progress", "priority": "High", "category": "Accounts", "milestone": "1.1", "due": { "days": 7 } },
+    { "project": "Online Store", "title": "Delete an old account", "description": "<p>Customers ask support to do it now.</p>", "created": { "days": -13, "time": "10:35" }, "creator": "uma.price", "type": "Feature", "status": "New", "priority": "Medium", "category": "Accounts", "milestone": "1.2" },
+    { "project": "Online Store", "title": "Search box is too small on a phone", "description": "<p>Only eight letters fit.</p>", "created": { "days": -9, "time": "12:50" }, "creator": "rosa.king", "assigned": "dan.wood", "type": "Bug", "status": "New", "priority": "Low", "category": "Search", "milestone": "1.2", "custom fields": { "Browser": "Chrome" } },
+    { "project": "Online Store", "title": "Write the 1.1 release notes", "description": "<p>One page for customers.</p>", "created": { "days": -8, "time": "09:00" }, "creator": "peter.lane", "owner": "peter.lane", "assigned": "peter.lane", "type": "Task", "status": "New", "priority": "Medium", "milestone": "1.1", "due": { "days": 12 } },
+    { "project": "Online Store", "title": "Order history shows the wrong year", "description": "<p>December orders show next year.</p>", "created": { "days": -75, "time": "11:11" }, "creator": "tom.reed", "assigned": "dan.wood", "type": "Bug", "status": "Closed", "priority": "Medium", "category": "Accounts", "milestone": "1.0", "resolution": "Fixed", "progress": 100 },
+    { "project": "Online Store", "title": "Menu closes too fast", "description": "<p>Seen one time.</p>", "created": { "days": -72, "time": "16:40" }, "creator": "uma.price", "type": "Bug", "status": "Closed", "priority": "Low", "category": "Catalog", "milestone": "1.0", "resolution": "Cannot reproduce" },
+
+    {
+      "project": "Warehouse", "title": "Stock count is off by one box", "description": "<p>The count for bay 12 is one box too low.</p>",
+      "created": { "days": -21, "time": "06:45" }, "creator": "dan.wood", "owner": "wes.young", "assigned": "eva.stone",
+      "type": "Problem", "status": "Open", "priority": "Urgent", "category": "Stock", "milestone": "Spring", "due": { "days": -5 }, "custom fields": { "Bay": "12" },
+      "comments": [ { "days": -20, "time": "07:00", "author": "wes.young", "text": "<p>Count it again on Monday.</p>" } ],
+      "attachments": [ { "days": -21, "time": "06:50", "creator": "dan.wood", "file": "stock-count.csv", "content type": "text/csv", "description": "Count from bay 12" } ],
+      "subscribers": ["wes.young"]
+    },
+    { "project": "Warehouse", "title": "Picking list prints in the wrong order", "description": "<p>Sort it by bay.</p>", "created": { "days": -17, "time": "07:30" }, "creator": "tom.reed", "assigned": "eva.stone", "type": "Problem", "status": "Waiting", "priority": "Normal", "category": "Picking", "milestone": "Spring", "custom fields": { "Bay": "3" }, "history": [ { "days": -16, "time": "08:00", "user": "eva.stone", "item": "Status", "old": "Open", "new": "Waiting" } ] },
+    { "project": "Warehouse", "title": "Larger text on shelf labels", "description": "<p>The night shift cannot read them.</p>", "created": { "days": -11, "time": "05:55" }, "creator": "dan.wood", "type": "Request", "status": "Open", "priority": "Normal", "category": "Labels", "milestone": "Summer", "custom fields": { "Bay": "all" } },
+    { "project": "Warehouse", "title": "Alarm code for the back door", "description": "<p>The code must change this month.</p>", "created": { "days": -7, "time": "06:10" }, "creator": "wes.young", "owner": "wes.young", "private": true, "type": "Request", "status": "Open", "priority": "Urgent", "milestone": "Summer", "custom fields": { "Bay": "dock" } },
+    { "project": "Warehouse", "title": "Replace the label printer", "description": "<p>The old one jams.</p>", "created": { "days": -50, "time": "09:45" }, "creator": "tom.reed", "assigned": "wes.young", "type": "Request", "status": "Done", "priority": "Normal", "category": "Labels", "milestone": "Spring", "resolution": "Done", "progress": 100, "custom fields": { "Bay": "1" } },
+
+    {
+      "project": "Staff Handbook", "title": "How many days of leave carry over?", "description": "<p>Page 14 gives two numbers.</p>",
+      "created": { "days": -26, "time": "10:00" }, "creator": "rosa.king", "assigned": "peter.lane",
+      "type": "Question", "status": "Open", "priority": "Normal", "category": "Pages", "milestone": "Next edition",
+      "comments": [ { "days": -25, "time": "10:30", "author": "peter.lane", "text": "<p>Five. I will fix the page.</p>" } ]
+    },
+    { "project": "Staff Handbook", "title": "Who approves travel?", "description": "<p>The page names a former manager.</p>", "created": { "days": -10, "time": "13:00" }, "creator": "rosa.king", "type": "Question", "status": "Answered", "priority": "Normal", "category": "Pages", "resolution": "Answered" }
+  ],
+  "issue links": [
+    { "kind": "parent", "from": "Let customers save a cart", "to": "Add a save button to the cart page" },
+    { "kind": "parent", "from": "Let customers save a cart", "to": "Email a link to the saved cart" },
+    { "kind": "related", "from": "Coupon field accepts spaces", "to": "Cart total is wrong after a coupon" }
+  ]
+}

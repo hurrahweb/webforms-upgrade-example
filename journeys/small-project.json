@@ -1,0 +1,131 @@
+[
+    {
+        "id": "small-project/answer",
+        "task": "A project administrator answers and closes a question",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue comments",
+                "issue": "How many days of leave carry over?"
+            },
+            {
+                "do": "fill",
+                "on": "issue comments",
+                "field": "New comment",
+                "with": "Page 14 is fixed."
+            },
+            {
+                "do": "press",
+                "on": "issue comments",
+                "button": "Add comment"
+            },
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "How many days of leave carry over?"
+            },
+            {
+                "do": "choose",
+                "on": "issue",
+                "field": "Status",
+                "option": "Answered"
+            },
+            {
+                "do": "choose",
+                "on": "issue",
+                "field": "Resolution",
+                "option": "Answered"
+            },
+            {
+                "do": "press",
+                "on": "issue",
+                "button": "Save"
+            },
+            {
+                "do": "read mail",
+                "to": "rosa.king"
+            }
+        ]
+    },
+    {
+        "id": "small-project/watch-as-reader",
+        "task": "A person with only the automatic role watches a question",
+        "role": "read only",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue notifications",
+                "issue": "Who approves travel?"
+            },
+            {
+                "do": "press",
+                "on": "issue notifications",
+                "button": "Receive notifications"
+            },
+            {
+                "do": "read",
+                "on": "issue notifications",
+                "list": "People notified"
+            }
+        ]
+    },
+    {
+        "id": "small-project/outsider-reporter",
+        "task": "A reporter from another project opens a question in this public project",
+        "role": "reporter",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "How many days of leave carry over?"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "value": "Title"
+            },
+            {
+                "do": "read button",
+                "on": "issue",
+                "button": "Save"
+            },
+            {
+                "do": "read button",
+                "on": "issue comments",
+                "button": "Add comment"
+            }
+        ]
+    },
+    {
+        "id": "small-project/outsider-developer",
+        "task": "A developer from another project opens a question in this public project",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "How many days of leave carry over?"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "value": "Title"
+            },
+            {
+                "do": "read button",
+                "on": "issue",
+                "button": "Save"
+            },
+            {
+                "do": "read button",
+                "on": "issue comments",
+                "button": "Add comment"
+            }
+        ]
+    }
+]

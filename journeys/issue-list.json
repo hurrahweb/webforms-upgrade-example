@@ -1,0 +1,744 @@
+[
+    {
+        "id": "issue-list/visitor",
+        "task": "A visitor opens the issue list",
+        "role": "visitor",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Online Store"
+            }
+        ]
+    },
+    {
+        "id": "issue-list/view-relevant-to-you",
+        "task": "A developer picks the view \"Relevant to you\"",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "issue list",
+                "field": "View",
+                "option": "Relevant to you"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "value": "Row summary"
+            }
+        ]
+    },
+    {
+        "id": "issue-list/view-assigned-to-you",
+        "task": "A developer picks the view \"Assigned to you\"",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "issue list",
+                "field": "View",
+                "option": "Assigned to you"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "value": "Row summary"
+            }
+        ]
+    },
+    {
+        "id": "issue-list/view-owned-by-you",
+        "task": "A developer picks the view \"Owned by you\"",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "issue list",
+                "field": "View",
+                "option": "Owned by you"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "value": "Row summary"
+            }
+        ]
+    },
+    {
+        "id": "issue-list/view-created-by-you",
+        "task": "A developer picks the view \"Created by you\"",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "issue list",
+                "field": "View",
+                "option": "Created by you"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "value": "Row summary"
+            }
+        ]
+    },
+    {
+        "id": "issue-list/view-all-issues",
+        "task": "A developer picks the view \"All issues\"",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "issue list",
+                "field": "View",
+                "option": "All issues"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "value": "Row summary"
+            }
+        ]
+    },
+    {
+        "id": "issue-list/view-closed-issues",
+        "task": "A developer picks the view \"Closed issues\"",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "issue list",
+                "field": "View",
+                "option": "Closed issues"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "value": "Row summary"
+            }
+        ]
+    },
+    {
+        "id": "issue-list/owned-by-manager",
+        "task": "A project administrator reads the issues that they own",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "issue list",
+                "field": "View",
+                "option": "Owned by you"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            }
+        ]
+    },
+    {
+        "id": "issue-list/sort-priority",
+        "task": "A reader sorts all issues by Priority, up and down",
+        "role": "read only",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "issue list",
+                "field": "View",
+                "option": "All issues"
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "button": "Select columns"
+            },
+            {
+                "do": "choose",
+                "on": "issue results",
+                "field": "Shown columns",
+                "option": [
+                    "Priority"
+                ]
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "button": "Save columns"
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "list": "Issues",
+                "button": "Sort by Priority"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "list": "Issues",
+                "button": "Sort by Priority"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            }
+        ]
+    },
+    {
+        "id": "issue-list/sort-due-date",
+        "task": "A reader sorts all issues by Due date, up and down",
+        "role": "read only",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "issue list",
+                "field": "View",
+                "option": "All issues"
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "button": "Select columns"
+            },
+            {
+                "do": "choose",
+                "on": "issue results",
+                "field": "Shown columns",
+                "option": [
+                    "Due date"
+                ]
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "button": "Save columns"
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "list": "Issues",
+                "button": "Sort by Due date"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "list": "Issues",
+                "button": "Sort by Due date"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            }
+        ]
+    },
+    {
+        "id": "issue-list/sort-created",
+        "task": "A reader sorts all issues by Created, up and down",
+        "role": "read only",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "issue list",
+                "field": "View",
+                "option": "All issues"
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "button": "Select columns"
+            },
+            {
+                "do": "choose",
+                "on": "issue results",
+                "field": "Shown columns",
+                "option": [
+                    "Created"
+                ]
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "button": "Save columns"
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "list": "Issues",
+                "button": "Sort by Created"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "list": "Issues",
+                "button": "Sort by Created"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            }
+        ]
+    },
+    {
+        "id": "issue-list/sort-status",
+        "task": "A reader sorts all issues by Status, up and down",
+        "role": "read only",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "issue list",
+                "field": "View",
+                "option": "All issues"
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "button": "Select columns"
+            },
+            {
+                "do": "choose",
+                "on": "issue results",
+                "field": "Shown columns",
+                "option": [
+                    "Status"
+                ]
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "button": "Save columns"
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "list": "Issues",
+                "button": "Sort by Status"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "list": "Issues",
+                "button": "Sort by Status"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            }
+        ]
+    },
+    {
+        "id": "issue-list/columns",
+        "task": "A tester picks columns, and the choice stays",
+        "role": "quality assurance",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "button": "Select columns"
+            },
+            {
+                "do": "choose",
+                "on": "issue results",
+                "field": "Shown columns",
+                "option": [
+                    "Votes",
+                    "Due date",
+                    "Estimation"
+                ]
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "button": "Save columns"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            },
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            }
+        ]
+    },
+    {
+        "id": "issue-list/pages",
+        "task": "A developer walks through the pages of the list",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "issue list",
+                "field": "View",
+                "option": "All issues"
+            },
+            {
+                "do": "choose",
+                "on": "issue results",
+                "field": "Rows per page",
+                "option": "5"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "value": "Row summary"
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "button": "Next page"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "button": "Go to page",
+                "value": "3"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "button": "Previous page"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "value": "Row summary"
+            }
+        ]
+    },
+    {
+        "id": "issue-list/open-row",
+        "task": "A reporter opens an issue from the list",
+        "role": "reporter",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "issue results",
+                "field": "Rows per page",
+                "option": "25"
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "list": "Issues",
+                "row": {
+                    "Title": "Payment page times out"
+                },
+                "button": "Title"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "value": "Title"
+            }
+        ]
+    },
+    {
+        "id": "issue-list/export-project-administrator",
+        "task": "A project administrator exports the issues",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "issue list",
+                "field": "View",
+                "option": "All issues"
+            },
+            {
+                "do": "download",
+                "on": "issue results",
+                "button": "Export"
+            }
+        ]
+    },
+    {
+        "id": "issue-list/export-read-only",
+        "task": "A read only exports the issues",
+        "role": "read only",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "issue list",
+                "field": "View",
+                "option": "All issues"
+            },
+            {
+                "do": "download",
+                "on": "issue results",
+                "button": "Export"
+            }
+        ]
+    },
+    {
+        "id": "issue-list/private-project",
+        "task": "A member reads the issues of a private project",
+        "role": "reporter",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Warehouse"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            }
+        ]
+    },
+    {
+        "id": "issue-list/private-project-project-administrator",
+        "task": "A project administrator opens the issue list of a private project without them",
+        "role": "project administrator",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Warehouse"
+            }
+        ]
+    },
+    {
+        "id": "issue-list/private-project-read-only",
+        "task": "A read only opens the issue list of a private project without them",
+        "role": "read only",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Warehouse"
+            }
+        ]
+    },
+    {
+        "id": "issue-list/private-project-quality-assurance",
+        "task": "A quality assurance opens the issue list of a private project without them",
+        "role": "quality assurance",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Warehouse"
+            }
+        ]
+    },
+    {
+        "id": "issue-list/missing-project",
+        "task": "The issue list of a project that does not exist",
+        "role": "developer",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": {
+                    "missing": true
+                }
+            }
+        ]
+    },
+    {
+        "id": "issue-list/bad-project",
+        "task": "The issue list with a word as the project number",
+        "role": "developer",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": {
+                    "badId": "abc"
+                }
+            }
+        ]
+    },
+    {
+        "id": "issue-list/other-project",
+        "task": "A tester reads a public project where they have no role",
+        "role": "quality assurance",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Staff Handbook"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            }
+        ]
+    }
+]

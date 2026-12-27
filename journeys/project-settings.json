@@ -1,0 +1,838 @@
+[
+    {
+        "id": "project-settings/refused-read-only",
+        "task": "A read only opens the project's settings",
+        "role": "read only",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project details",
+                "project": "Online Store"
+            }
+        ]
+    },
+    {
+        "id": "project-settings/refused-reporter",
+        "task": "A reporter opens the project's settings",
+        "role": "reporter",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project details",
+                "project": "Online Store"
+            }
+        ]
+    },
+    {
+        "id": "project-settings/refused-developer",
+        "task": "A developer opens the project's settings",
+        "role": "developer",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project details",
+                "project": "Online Store"
+            }
+        ]
+    },
+    {
+        "id": "project-settings/refused-quality-assurance",
+        "task": "A quality assurance opens the project's settings",
+        "role": "quality assurance",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project details",
+                "project": "Online Store"
+            }
+        ]
+    },
+    {
+        "id": "project-settings/refused-visitor",
+        "task": "A visitor opens the project's settings",
+        "role": "visitor",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project details",
+                "project": "Online Store"
+            }
+        ]
+    },
+    {
+        "id": "project-settings/other-project",
+        "task": "A project administrator opens the settings of another project",
+        "role": "project administrator",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project details",
+                "project": "Warehouse"
+            }
+        ]
+    },
+    {
+        "id": "project-settings/missing",
+        "task": "The settings of a project that does not exist",
+        "role": "super user",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project details",
+                "project": {
+                    "missing": true
+                }
+            }
+        ]
+    },
+    {
+        "id": "project-settings/rename",
+        "task": "A project administrator renames a project",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project details",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "project details",
+                "field": "Name",
+                "with": "Web Shop"
+            },
+            {
+                "do": "press",
+                "on": "project details",
+                "button": "Save"
+            },
+            {
+                "do": "open",
+                "on": "project details",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "project details",
+                "field": "Name"
+            },
+            {
+                "do": "open",
+                "on": "home"
+            },
+            {
+                "do": "read",
+                "on": "home",
+                "list": "Projects"
+            }
+        ]
+    },
+    {
+        "id": "project-settings/code",
+        "task": "A project administrator changes the code",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project details",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "project details",
+                "field": "Code",
+                "with": "SHOP"
+            },
+            {
+                "do": "press",
+                "on": "project details",
+                "button": "Save"
+            },
+            {
+                "do": "open",
+                "on": "project details",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "project details",
+                "field": "Code"
+            },
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            }
+        ]
+    },
+    {
+        "id": "project-settings/empty-name",
+        "task": "No name in the project's settings",
+        "role": "project administrator",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project details",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "project details",
+                "field": "Name",
+                "with": ""
+            },
+            {
+                "do": "press",
+                "on": "project details",
+                "button": "Save"
+            },
+            {
+                "do": "open",
+                "on": "project details",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "project details",
+                "field": "Name"
+            }
+        ]
+    },
+    {
+        "id": "project-settings/same-name",
+        "task": "The name of another project in the project's settings",
+        "role": "project administrator",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project details",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "project details",
+                "field": "Name",
+                "with": "Staff Handbook"
+            },
+            {
+                "do": "press",
+                "on": "project details",
+                "button": "Save"
+            },
+            {
+                "do": "open",
+                "on": "project details",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "project details",
+                "field": "Name"
+            }
+        ]
+    },
+    {
+        "id": "project-settings/long-name",
+        "task": "A name of 120 characters in the project's settings",
+        "role": "project administrator",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project details",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "project details",
+                "field": "Name",
+                "with": {
+                    "repeat": "x",
+                    "times": 120
+                }
+            },
+            {
+                "do": "press",
+                "on": "project details",
+                "button": "Save"
+            },
+            {
+                "do": "open",
+                "on": "project details",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "project details",
+                "field": "Name"
+            }
+        ]
+    },
+    {
+        "id": "project-settings/script-name",
+        "task": "A script as the name in the project's settings",
+        "role": "project administrator",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project details",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "project details",
+                "field": "Name",
+                "with": "<script>window.scriptRan=true</script>"
+            },
+            {
+                "do": "press",
+                "on": "project details",
+                "button": "Save"
+            },
+            {
+                "do": "open",
+                "on": "project details",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "project details",
+                "field": "Name"
+            }
+        ]
+    },
+    {
+        "id": "project-settings/empty-code",
+        "task": "No code in the project's settings",
+        "role": "project administrator",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project details",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "project details",
+                "field": "Code",
+                "with": ""
+            },
+            {
+                "do": "press",
+                "on": "project details",
+                "button": "Save"
+            },
+            {
+                "do": "open",
+                "on": "project details",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "project details",
+                "field": "Code"
+            }
+        ]
+    },
+    {
+        "id": "project-settings/same-code",
+        "task": "The code of another project in the project's settings",
+        "role": "project administrator",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project details",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "project details",
+                "field": "Code",
+                "with": "BOOK"
+            },
+            {
+                "do": "press",
+                "on": "project details",
+                "button": "Save"
+            },
+            {
+                "do": "open",
+                "on": "project details",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "project details",
+                "field": "Code"
+            }
+        ]
+    },
+    {
+        "id": "project-settings/long-code",
+        "task": "A code of 80 characters in the project's settings",
+        "role": "project administrator",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project details",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "project details",
+                "field": "Code",
+                "with": {
+                    "repeat": "x",
+                    "times": 80
+                }
+            },
+            {
+                "do": "press",
+                "on": "project details",
+                "button": "Save"
+            },
+            {
+                "do": "open",
+                "on": "project details",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "project details",
+                "field": "Code"
+            }
+        ]
+    },
+    {
+        "id": "project-settings/script-description",
+        "task": "A script in the description in the project's settings",
+        "role": "project administrator",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project details",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "project details",
+                "field": "Description",
+                "with": "<script>window.scriptRan=true</script>"
+            },
+            {
+                "do": "press",
+                "on": "project details",
+                "button": "Save"
+            },
+            {
+                "do": "open",
+                "on": "project details",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "project details",
+                "field": "Description"
+            }
+        ]
+    },
+    {
+        "id": "project-settings/empty-description",
+        "task": "No description in the project's settings",
+        "role": "project administrator",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project details",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "project details",
+                "field": "Description",
+                "with": ""
+            },
+            {
+                "do": "press",
+                "on": "project details",
+                "button": "Save"
+            },
+            {
+                "do": "open",
+                "on": "project details",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "project details",
+                "field": "Description"
+            }
+        ]
+    },
+    {
+        "id": "project-settings/manager",
+        "task": "A project administrator gives the project another manager",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project details",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "project details",
+                "field": "Manager",
+                "option": "Eva Stone"
+            },
+            {
+                "do": "press",
+                "on": "project details",
+                "button": "Save"
+            },
+            {
+                "do": "open",
+                "on": "home"
+            },
+            {
+                "do": "read",
+                "on": "home",
+                "list": "Projects"
+            }
+        ]
+    },
+    {
+        "id": "project-settings/make-private",
+        "task": "A project becomes private",
+        "role": "project administrator",
+        "secondRole": "visitor",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project details",
+                "project": "Staff Handbook"
+            },
+            {
+                "do": "choose",
+                "on": "project details",
+                "field": "Access type",
+                "option": "Private"
+            },
+            {
+                "do": "press",
+                "on": "project details",
+                "button": "Save"
+            },
+            {
+                "do": "open",
+                "on": "project summary",
+                "project": "Staff Handbook",
+                "window": "second"
+            }
+        ]
+    },
+    {
+        "id": "project-settings/make-public",
+        "task": "A private project becomes public",
+        "role": "super user",
+        "secondRole": "quality assurance",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project details",
+                "project": "Warehouse"
+            },
+            {
+                "do": "choose",
+                "on": "project details",
+                "field": "Access type",
+                "option": "Public"
+            },
+            {
+                "do": "press",
+                "on": "project details",
+                "button": "Save"
+            },
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Warehouse",
+                "window": "second"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues",
+                "window": "second"
+            }
+        ]
+    },
+    {
+        "id": "project-settings/voting-off",
+        "task": "A project administrator turns voting off",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project details",
+                "project": "Online Store"
+            },
+            {
+                "do": "tick",
+                "on": "project details",
+                "field": "Allow issue voting",
+                "to": false
+            },
+            {
+                "do": "press",
+                "on": "project details",
+                "button": "Save"
+            },
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Product photos load slowly"
+            },
+            {
+                "do": "read button",
+                "on": "issue",
+                "button": "Vote"
+            }
+        ]
+    },
+    {
+        "id": "project-settings/attachments-to-disk",
+        "task": "A project administrator tries to move the files of a project to disk",
+        "role": "project administrator",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project details",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "project details",
+                "field": "Storage type"
+            },
+            {
+                "do": "choose",
+                "on": "project details",
+                "field": "Storage type",
+                "option": "File system"
+            }
+        ]
+    },
+    {
+        "id": "project-settings/disabled-open",
+        "task": "A reader opens an issue in a project that was just disabled",
+        "role": "super user",
+        "secondRole": "read only",
+        "kind": "stale",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project details",
+                "project": "Staff Handbook"
+            },
+            {
+                "do": "press",
+                "on": "project details",
+                "button": "Disable project",
+                "answer": "accept"
+            },
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "How many days of leave carry over?",
+                "window": "second"
+            }
+        ]
+    },
+    {
+        "id": "project-settings/delete",
+        "task": "A super user deletes a project",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project details",
+                "project": "Staff Handbook"
+            },
+            {
+                "do": "press",
+                "on": "project details",
+                "button": "Delete project",
+                "answer": "accept"
+            },
+            {
+                "do": "open",
+                "on": "project list"
+            },
+            {
+                "do": "read",
+                "on": "project list",
+                "list": "Projects"
+            },
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "How many days of leave carry over?"
+            }
+        ]
+    },
+    {
+        "id": "project-settings/clone",
+        "task": "A super user copies a project",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "clone project"
+            },
+            {
+                "do": "choose",
+                "on": "clone project",
+                "field": "Existing project",
+                "option": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "clone project",
+                "field": "New project name",
+                "with": "Second Store"
+            },
+            {
+                "do": "press",
+                "on": "clone project",
+                "button": "Clone"
+            },
+            {
+                "do": "open",
+                "on": "project list"
+            },
+            {
+                "do": "read",
+                "on": "project list",
+                "list": "Projects"
+            }
+        ]
+    },
+    {
+        "id": "project-settings/clone-same-name",
+        "task": "A copy with the name of the original",
+        "role": "super user",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "clone project"
+            },
+            {
+                "do": "choose",
+                "on": "clone project",
+                "field": "Existing project",
+                "option": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "clone project",
+                "field": "New project name",
+                "with": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "clone project",
+                "button": "Clone"
+            },
+            {
+                "do": "open",
+                "on": "project list"
+            },
+            {
+                "do": "read",
+                "on": "project list",
+                "list": "Projects"
+            }
+        ]
+    },
+    {
+        "id": "project-settings/clone-no-name",
+        "task": "A copy without a name",
+        "role": "super user",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "clone project"
+            },
+            {
+                "do": "choose",
+                "on": "clone project",
+                "field": "Existing project",
+                "option": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "clone project",
+                "field": "New project name",
+                "with": ""
+            },
+            {
+                "do": "press",
+                "on": "clone project",
+                "button": "Clone"
+            },
+            {
+                "do": "open",
+                "on": "project list"
+            },
+            {
+                "do": "read",
+                "on": "project list",
+                "list": "Projects"
+            }
+        ]
+    },
+    {
+        "id": "project-settings/clone-refused",
+        "task": "A project administrator opens the copy page",
+        "role": "project administrator",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "clone project"
+            }
+        ]
+    }
+]

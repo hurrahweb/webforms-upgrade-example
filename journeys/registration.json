@@ -1,0 +1,769 @@
+[
+    {
+        "id": "registration/turned-off",
+        "task": "A visitor cannot register while registration is off",
+        "role": "visitor",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "register"
+            }
+        ]
+    },
+    {
+        "id": "registration/verified",
+        "task": "A visitor registers, follows the link in the email and signs in",
+        "role": "visitor",
+        "secondRole": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "settings authentication",
+                "window": "second"
+            },
+            {
+                "do": "choose",
+                "on": "settings authentication",
+                "field": "User registration",
+                "option": "Verified",
+                "window": "second"
+            },
+            {
+                "do": "press",
+                "on": "settings authentication",
+                "button": "Update settings",
+                "window": "second"
+            },
+            {
+                "do": "open",
+                "on": "register"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "Username",
+                "with": "ivy.moss"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "Email",
+                "with": "ivy.moss@example.com"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "First name",
+                "with": "Ivy"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "Last name",
+                "with": "Moss"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "Display name",
+                "with": "Ivy Moss"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "Password",
+                "with": "password1"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "Confirm password",
+                "with": "password1"
+            },
+            {
+                "do": "press",
+                "on": "register",
+                "button": "Register"
+            },
+            {
+                "do": "open",
+                "on": "log in"
+            },
+            {
+                "do": "fill",
+                "on": "log in",
+                "field": "Username",
+                "with": "ivy.moss"
+            },
+            {
+                "do": "fill",
+                "on": "log in",
+                "field": "Password",
+                "with": "password1"
+            },
+            {
+                "do": "press",
+                "on": "log in",
+                "button": "Log in"
+            },
+            {
+                "do": "read mail",
+                "to": "ivy.moss"
+            },
+            {
+                "do": "open mail link",
+                "to": "ivy.moss"
+            },
+            {
+                "do": "open",
+                "on": "log in"
+            },
+            {
+                "do": "fill",
+                "on": "log in",
+                "field": "Username",
+                "with": "ivy.moss"
+            },
+            {
+                "do": "fill",
+                "on": "log in",
+                "field": "Password",
+                "with": "password1"
+            },
+            {
+                "do": "press",
+                "on": "log in",
+                "button": "Log in"
+            }
+        ]
+    },
+    {
+        "id": "registration/name-in-use",
+        "task": "A username that somebody has on the registration form",
+        "role": "visitor",
+        "secondRole": "super user",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "settings authentication",
+                "window": "second"
+            },
+            {
+                "do": "choose",
+                "on": "settings authentication",
+                "field": "User registration",
+                "option": "Public",
+                "window": "second"
+            },
+            {
+                "do": "press",
+                "on": "settings authentication",
+                "button": "Update settings",
+                "window": "second"
+            },
+            {
+                "do": "open",
+                "on": "register"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "Username",
+                "with": "dan.wood"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "Email",
+                "with": "new@example.com"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "First name",
+                "with": "Dan"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "Last name",
+                "with": "Wood"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "Display name",
+                "with": "Dan Two"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "Password",
+                "with": "password1"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "Confirm password",
+                "with": "password1"
+            },
+            {
+                "do": "press",
+                "on": "register",
+                "button": "Register"
+            }
+        ]
+    },
+    {
+        "id": "registration/email-in-use",
+        "task": "An email address that somebody has on the registration form",
+        "role": "visitor",
+        "secondRole": "super user",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "settings authentication",
+                "window": "second"
+            },
+            {
+                "do": "choose",
+                "on": "settings authentication",
+                "field": "User registration",
+                "option": "Public",
+                "window": "second"
+            },
+            {
+                "do": "press",
+                "on": "settings authentication",
+                "button": "Update settings",
+                "window": "second"
+            },
+            {
+                "do": "open",
+                "on": "register"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "Username",
+                "with": "ivy.moss"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "Email",
+                "with": "dan.wood@example.com"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "First name",
+                "with": "Ivy"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "Last name",
+                "with": "Moss"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "Display name",
+                "with": "Ivy Moss"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "Password",
+                "with": "password1"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "Confirm password",
+                "with": "password1"
+            },
+            {
+                "do": "press",
+                "on": "register",
+                "button": "Register"
+            }
+        ]
+    },
+    {
+        "id": "registration/bad-email",
+        "task": "A text that is not an email address on the registration form",
+        "role": "visitor",
+        "secondRole": "super user",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "settings authentication",
+                "window": "second"
+            },
+            {
+                "do": "choose",
+                "on": "settings authentication",
+                "field": "User registration",
+                "option": "Public",
+                "window": "second"
+            },
+            {
+                "do": "press",
+                "on": "settings authentication",
+                "button": "Update settings",
+                "window": "second"
+            },
+            {
+                "do": "open",
+                "on": "register"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "Username",
+                "with": "ivy.moss"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "Email",
+                "with": "not-an-address"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "First name",
+                "with": "Ivy"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "Last name",
+                "with": "Moss"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "Display name",
+                "with": "Ivy Moss"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "Password",
+                "with": "password1"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "Confirm password",
+                "with": "password1"
+            },
+            {
+                "do": "press",
+                "on": "register",
+                "button": "Register"
+            }
+        ]
+    },
+    {
+        "id": "registration/short-password",
+        "task": "A password of six characters on the registration form",
+        "role": "visitor",
+        "secondRole": "super user",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "settings authentication",
+                "window": "second"
+            },
+            {
+                "do": "choose",
+                "on": "settings authentication",
+                "field": "User registration",
+                "option": "Public",
+                "window": "second"
+            },
+            {
+                "do": "press",
+                "on": "settings authentication",
+                "button": "Update settings",
+                "window": "second"
+            },
+            {
+                "do": "open",
+                "on": "register"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "Username",
+                "with": "ivy.moss"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "Email",
+                "with": "ivy.moss@example.com"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "First name",
+                "with": "Ivy"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "Last name",
+                "with": "Moss"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "Display name",
+                "with": "Ivy Moss"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "Password",
+                "with": "secret"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "Confirm password",
+                "with": "secret"
+            },
+            {
+                "do": "press",
+                "on": "register",
+                "button": "Register"
+            }
+        ]
+    },
+    {
+        "id": "registration/passwords-differ",
+        "task": "Two different passwords on the registration form",
+        "role": "visitor",
+        "secondRole": "super user",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "settings authentication",
+                "window": "second"
+            },
+            {
+                "do": "choose",
+                "on": "settings authentication",
+                "field": "User registration",
+                "option": "Public",
+                "window": "second"
+            },
+            {
+                "do": "press",
+                "on": "settings authentication",
+                "button": "Update settings",
+                "window": "second"
+            },
+            {
+                "do": "open",
+                "on": "register"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "Username",
+                "with": "ivy.moss"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "Email",
+                "with": "ivy.moss@example.com"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "First name",
+                "with": "Ivy"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "Last name",
+                "with": "Moss"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "Display name",
+                "with": "Ivy Moss"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "Password",
+                "with": "password1"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "Confirm password",
+                "with": "password2"
+            },
+            {
+                "do": "press",
+                "on": "register",
+                "button": "Register"
+            }
+        ]
+    },
+    {
+        "id": "registration/empty",
+        "task": "An empty form on the registration form",
+        "role": "visitor",
+        "secondRole": "super user",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "settings authentication",
+                "window": "second"
+            },
+            {
+                "do": "choose",
+                "on": "settings authentication",
+                "field": "User registration",
+                "option": "Public",
+                "window": "second"
+            },
+            {
+                "do": "press",
+                "on": "settings authentication",
+                "button": "Update settings",
+                "window": "second"
+            },
+            {
+                "do": "open",
+                "on": "register"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "Username",
+                "with": ""
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "Email",
+                "with": ""
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "First name",
+                "with": ""
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "Last name",
+                "with": ""
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "Display name",
+                "with": ""
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "Password",
+                "with": ""
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "Confirm password",
+                "with": ""
+            },
+            {
+                "do": "press",
+                "on": "register",
+                "button": "Register"
+            }
+        ]
+    },
+    {
+        "id": "registration/script-name",
+        "task": "A script as the display name on the registration form",
+        "role": "visitor",
+        "secondRole": "super user",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "settings authentication",
+                "window": "second"
+            },
+            {
+                "do": "choose",
+                "on": "settings authentication",
+                "field": "User registration",
+                "option": "Public",
+                "window": "second"
+            },
+            {
+                "do": "press",
+                "on": "settings authentication",
+                "button": "Update settings",
+                "window": "second"
+            },
+            {
+                "do": "open",
+                "on": "register"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "Username",
+                "with": "ivy.moss"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "Email",
+                "with": "ivy.moss@example.com"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "First name",
+                "with": "Ivy"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "Last name",
+                "with": "Moss"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "Display name",
+                "with": "<script>window.scriptRan=true</script>"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "Password",
+                "with": "password1"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "Confirm password",
+                "with": "password1"
+            },
+            {
+                "do": "press",
+                "on": "register",
+                "button": "Register"
+            }
+        ]
+    },
+    {
+        "id": "registration/long-name",
+        "task": "A username of 60 characters on the registration form",
+        "role": "visitor",
+        "secondRole": "super user",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "settings authentication",
+                "window": "second"
+            },
+            {
+                "do": "choose",
+                "on": "settings authentication",
+                "field": "User registration",
+                "option": "Public",
+                "window": "second"
+            },
+            {
+                "do": "press",
+                "on": "settings authentication",
+                "button": "Update settings",
+                "window": "second"
+            },
+            {
+                "do": "open",
+                "on": "register"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "Username",
+                "with": {
+                    "repeat": "x",
+                    "times": 60
+                }
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "Email",
+                "with": "ivy.moss@example.com"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "First name",
+                "with": "Ivy"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "Last name",
+                "with": "Moss"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "Display name",
+                "with": "Ivy Moss"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "Password",
+                "with": "password1"
+            },
+            {
+                "do": "fill",
+                "on": "register",
+                "field": "Confirm password",
+                "with": "password1"
+            },
+            {
+                "do": "press",
+                "on": "register",
+                "button": "Register"
+            }
+        ]
+    }
+]

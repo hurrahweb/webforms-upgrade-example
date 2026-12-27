@@ -1,0 +1,495 @@
+[
+    {
+        "id": "navigation/home-super-user",
+        "task": "A super user reads the home page and the menu",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "home"
+            },
+            {
+                "do": "read",
+                "on": "home",
+                "value": "Application title"
+            },
+            {
+                "do": "read",
+                "on": "home",
+                "list": "Projects"
+            },
+            {
+                "do": "read button",
+                "on": "navigation",
+                "button": "New issue"
+            },
+            {
+                "do": "read button",
+                "on": "navigation",
+                "button": "Edit project"
+            },
+            {
+                "do": "read button",
+                "on": "navigation",
+                "button": "Projects"
+            },
+            {
+                "do": "read button",
+                "on": "navigation",
+                "button": "User accounts"
+            },
+            {
+                "do": "read button",
+                "on": "navigation",
+                "button": "Application configuration"
+            },
+            {
+                "do": "read button",
+                "on": "navigation",
+                "button": "Log viewer"
+            },
+            {
+                "do": "read button",
+                "on": "navigation",
+                "button": "Log out"
+            }
+        ]
+    },
+    {
+        "id": "navigation/home-project-administrator",
+        "task": "A project administrator reads the home page and the menu",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "home"
+            },
+            {
+                "do": "read",
+                "on": "home",
+                "value": "Application title"
+            },
+            {
+                "do": "read",
+                "on": "home",
+                "list": "Projects"
+            },
+            {
+                "do": "read button",
+                "on": "navigation",
+                "button": "New issue"
+            },
+            {
+                "do": "read button",
+                "on": "navigation",
+                "button": "Edit project"
+            },
+            {
+                "do": "read button",
+                "on": "navigation",
+                "button": "Projects"
+            },
+            {
+                "do": "read button",
+                "on": "navigation",
+                "button": "User accounts"
+            },
+            {
+                "do": "read button",
+                "on": "navigation",
+                "button": "Application configuration"
+            },
+            {
+                "do": "read button",
+                "on": "navigation",
+                "button": "Log viewer"
+            },
+            {
+                "do": "read button",
+                "on": "navigation",
+                "button": "Log out"
+            }
+        ]
+    },
+    {
+        "id": "navigation/home-read-only",
+        "task": "A read only reads the home page and the menu",
+        "role": "read only",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "home"
+            },
+            {
+                "do": "read",
+                "on": "home",
+                "value": "Application title"
+            },
+            {
+                "do": "read",
+                "on": "home",
+                "list": "Projects"
+            },
+            {
+                "do": "read button",
+                "on": "navigation",
+                "button": "New issue"
+            },
+            {
+                "do": "read button",
+                "on": "navigation",
+                "button": "Edit project"
+            },
+            {
+                "do": "read button",
+                "on": "navigation",
+                "button": "Projects"
+            },
+            {
+                "do": "read button",
+                "on": "navigation",
+                "button": "User accounts"
+            },
+            {
+                "do": "read button",
+                "on": "navigation",
+                "button": "Application configuration"
+            },
+            {
+                "do": "read button",
+                "on": "navigation",
+                "button": "Log viewer"
+            },
+            {
+                "do": "read button",
+                "on": "navigation",
+                "button": "Log out"
+            }
+        ]
+    },
+    {
+        "id": "navigation/home-reporter",
+        "task": "A reporter reads the home page and the menu",
+        "role": "reporter",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "home"
+            },
+            {
+                "do": "read",
+                "on": "home",
+                "value": "Application title"
+            },
+            {
+                "do": "read",
+                "on": "home",
+                "list": "Projects"
+            },
+            {
+                "do": "read button",
+                "on": "navigation",
+                "button": "New issue"
+            },
+            {
+                "do": "read button",
+                "on": "navigation",
+                "button": "Edit project"
+            },
+            {
+                "do": "read button",
+                "on": "navigation",
+                "button": "Projects"
+            },
+            {
+                "do": "read button",
+                "on": "navigation",
+                "button": "User accounts"
+            },
+            {
+                "do": "read button",
+                "on": "navigation",
+                "button": "Application configuration"
+            },
+            {
+                "do": "read button",
+                "on": "navigation",
+                "button": "Log viewer"
+            },
+            {
+                "do": "read button",
+                "on": "navigation",
+                "button": "Log out"
+            }
+        ]
+    },
+    {
+        "id": "navigation/home-developer",
+        "task": "A developer reads the home page and the menu",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "home"
+            },
+            {
+                "do": "read",
+                "on": "home",
+                "value": "Application title"
+            },
+            {
+                "do": "read",
+                "on": "home",
+                "list": "Projects"
+            },
+            {
+                "do": "read button",
+                "on": "navigation",
+                "button": "New issue"
+            },
+            {
+                "do": "read button",
+                "on": "navigation",
+                "button": "Edit project"
+            },
+            {
+                "do": "read button",
+                "on": "navigation",
+                "button": "Projects"
+            },
+            {
+                "do": "read button",
+                "on": "navigation",
+                "button": "User accounts"
+            },
+            {
+                "do": "read button",
+                "on": "navigation",
+                "button": "Application configuration"
+            },
+            {
+                "do": "read button",
+                "on": "navigation",
+                "button": "Log viewer"
+            },
+            {
+                "do": "read button",
+                "on": "navigation",
+                "button": "Log out"
+            }
+        ]
+    },
+    {
+        "id": "navigation/home-quality-assurance",
+        "task": "A quality assurance reads the home page and the menu",
+        "role": "quality assurance",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "home"
+            },
+            {
+                "do": "read",
+                "on": "home",
+                "value": "Application title"
+            },
+            {
+                "do": "read",
+                "on": "home",
+                "list": "Projects"
+            },
+            {
+                "do": "read button",
+                "on": "navigation",
+                "button": "New issue"
+            },
+            {
+                "do": "read button",
+                "on": "navigation",
+                "button": "Edit project"
+            },
+            {
+                "do": "read button",
+                "on": "navigation",
+                "button": "Projects"
+            },
+            {
+                "do": "read button",
+                "on": "navigation",
+                "button": "User accounts"
+            },
+            {
+                "do": "read button",
+                "on": "navigation",
+                "button": "Application configuration"
+            },
+            {
+                "do": "read button",
+                "on": "navigation",
+                "button": "Log viewer"
+            },
+            {
+                "do": "read button",
+                "on": "navigation",
+                "button": "Log out"
+            }
+        ]
+    },
+    {
+        "id": "navigation/home-visitor",
+        "task": "A visitor reads the home page",
+        "role": "visitor",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "home"
+            },
+            {
+                "do": "read",
+                "on": "home",
+                "value": "Welcome message"
+            },
+            {
+                "do": "read",
+                "on": "home",
+                "value": "Notice"
+            },
+            {
+                "do": "read button",
+                "on": "navigation",
+                "button": "Register"
+            },
+            {
+                "do": "read button",
+                "on": "navigation",
+                "button": "Log in"
+            },
+            {
+                "do": "read button",
+                "on": "navigation",
+                "button": "My issues"
+            }
+        ]
+    },
+    {
+        "id": "navigation/home-anonymous-access",
+        "task": "A visitor reads the home page while anonymous access is on",
+        "role": "visitor",
+        "secondRole": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "settings authentication",
+                "window": "second"
+            },
+            {
+                "do": "choose",
+                "on": "settings authentication",
+                "field": "Anonymous access",
+                "option": "Enable",
+                "window": "second"
+            },
+            {
+                "do": "press",
+                "on": "settings authentication",
+                "button": "Update settings",
+                "window": "second"
+            },
+            {
+                "do": "open",
+                "on": "home"
+            },
+            {
+                "do": "read",
+                "on": "home",
+                "list": "Projects"
+            }
+        ]
+    },
+    {
+        "id": "navigation/menu-tour",
+        "task": "A project administrator follows the project menu",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project summary",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "navigation",
+                "button": "Roadmap"
+            },
+            {
+                "do": "press",
+                "on": "navigation",
+                "button": "Change log"
+            },
+            {
+                "do": "press",
+                "on": "navigation",
+                "button": "Calendar"
+            },
+            {
+                "do": "press",
+                "on": "navigation",
+                "button": "Issues"
+            },
+            {
+                "do": "press",
+                "on": "navigation",
+                "button": "Queries"
+            },
+            {
+                "do": "press",
+                "on": "navigation",
+                "button": "New issue"
+            },
+            {
+                "do": "press",
+                "on": "navigation",
+                "button": "Edit project"
+            }
+        ]
+    },
+    {
+        "id": "navigation/jump-to-issue",
+        "task": "A reporter types an issue number in the search box",
+        "role": "reporter",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "home"
+            },
+            {
+                "do": "fill",
+                "on": "navigation",
+                "field": "Search",
+                "with": {
+                    "issueId": "Payment page times out"
+                }
+            },
+            {
+                "do": "press",
+                "on": "navigation",
+                "button": "Search"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "value": "Title"
+            }
+        ]
+    }
+]

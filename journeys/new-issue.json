@@ -1,0 +1,1776 @@
+[
+    {
+        "id": "new-issue/all-fields-super-user",
+        "task": "A super user creates an issue with every field",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "new issue",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Title",
+                "with": "The footer is missing"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Description",
+                "with": "It happens on every page."
+            },
+            {
+                "do": "choose",
+                "on": "new issue",
+                "field": "Status",
+                "option": "New"
+            },
+            {
+                "do": "choose",
+                "on": "new issue",
+                "field": "Priority",
+                "option": "High"
+            },
+            {
+                "do": "choose",
+                "on": "new issue",
+                "field": "Type",
+                "option": "Bug"
+            },
+            {
+                "do": "choose",
+                "on": "new issue",
+                "field": "Category",
+                "option": "Cart"
+            },
+            {
+                "do": "choose",
+                "on": "new issue",
+                "field": "Milestone",
+                "option": "1.2"
+            },
+            {
+                "do": "choose",
+                "on": "new issue",
+                "field": "Assigned to",
+                "option": "Eva Stone"
+            },
+            {
+                "do": "choose",
+                "on": "new issue",
+                "field": "Owned by",
+                "option": "Peter Lane"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Due date",
+                "with": {
+                    "days": 20
+                }
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Estimation",
+                "with": "4.5"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Percent complete",
+                "with": "10"
+            },
+            {
+                "do": "press",
+                "on": "new issue",
+                "button": "Save"
+            },
+            {
+                "do": "read mail",
+                "to": "eva.stone"
+            },
+            {
+                "do": "read mail",
+                "to": "peter.lane"
+            },
+            {
+                "do": "read",
+                "on": "issue history",
+                "list": "Changes"
+            }
+        ]
+    },
+    {
+        "id": "new-issue/defaults-super-user",
+        "task": "A super user types only a title and keeps the project's defaults",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "new issue",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Title",
+                "with": "Only a title"
+            },
+            {
+                "do": "read",
+                "on": "new issue",
+                "field": "Status"
+            },
+            {
+                "do": "read",
+                "on": "new issue",
+                "field": "Priority"
+            },
+            {
+                "do": "read",
+                "on": "new issue",
+                "field": "Type"
+            },
+            {
+                "do": "read",
+                "on": "new issue",
+                "field": "Assigned to"
+            },
+            {
+                "do": "read",
+                "on": "new issue",
+                "field": "Milestone"
+            },
+            {
+                "do": "read",
+                "on": "new issue",
+                "field": "Due date"
+            },
+            {
+                "do": "press",
+                "on": "new issue",
+                "button": "Save"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "Status"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "Due date"
+            }
+        ]
+    },
+    {
+        "id": "new-issue/all-fields-project-administrator",
+        "task": "A project administrator creates an issue with every field",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "new issue",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Title",
+                "with": "The footer is missing"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Description",
+                "with": "It happens on every page."
+            },
+            {
+                "do": "choose",
+                "on": "new issue",
+                "field": "Status",
+                "option": "New"
+            },
+            {
+                "do": "choose",
+                "on": "new issue",
+                "field": "Priority",
+                "option": "High"
+            },
+            {
+                "do": "choose",
+                "on": "new issue",
+                "field": "Type",
+                "option": "Bug"
+            },
+            {
+                "do": "choose",
+                "on": "new issue",
+                "field": "Category",
+                "option": "Cart"
+            },
+            {
+                "do": "choose",
+                "on": "new issue",
+                "field": "Milestone",
+                "option": "1.2"
+            },
+            {
+                "do": "choose",
+                "on": "new issue",
+                "field": "Assigned to",
+                "option": "Eva Stone"
+            },
+            {
+                "do": "choose",
+                "on": "new issue",
+                "field": "Owned by",
+                "option": "Peter Lane"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Due date",
+                "with": {
+                    "days": 20
+                }
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Estimation",
+                "with": "4.5"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Percent complete",
+                "with": "10"
+            },
+            {
+                "do": "press",
+                "on": "new issue",
+                "button": "Save"
+            },
+            {
+                "do": "read mail",
+                "to": "eva.stone"
+            },
+            {
+                "do": "read mail",
+                "to": "peter.lane"
+            },
+            {
+                "do": "read",
+                "on": "issue history",
+                "list": "Changes"
+            }
+        ]
+    },
+    {
+        "id": "new-issue/defaults-project-administrator",
+        "task": "A project administrator types only a title and keeps the project's defaults",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "new issue",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Title",
+                "with": "Only a title"
+            },
+            {
+                "do": "read",
+                "on": "new issue",
+                "field": "Status"
+            },
+            {
+                "do": "read",
+                "on": "new issue",
+                "field": "Priority"
+            },
+            {
+                "do": "read",
+                "on": "new issue",
+                "field": "Type"
+            },
+            {
+                "do": "read",
+                "on": "new issue",
+                "field": "Assigned to"
+            },
+            {
+                "do": "read",
+                "on": "new issue",
+                "field": "Milestone"
+            },
+            {
+                "do": "read",
+                "on": "new issue",
+                "field": "Due date"
+            },
+            {
+                "do": "press",
+                "on": "new issue",
+                "button": "Save"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "Status"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "Due date"
+            }
+        ]
+    },
+    {
+        "id": "new-issue/all-fields-reporter",
+        "task": "A reporter creates an issue with every field",
+        "role": "reporter",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "new issue",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Title",
+                "with": "The footer is missing"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Description",
+                "with": "It happens on every page."
+            },
+            {
+                "do": "choose",
+                "on": "new issue",
+                "field": "Status",
+                "option": "New"
+            },
+            {
+                "do": "choose",
+                "on": "new issue",
+                "field": "Priority",
+                "option": "High"
+            },
+            {
+                "do": "choose",
+                "on": "new issue",
+                "field": "Type",
+                "option": "Bug"
+            },
+            {
+                "do": "choose",
+                "on": "new issue",
+                "field": "Category",
+                "option": "Cart"
+            },
+            {
+                "do": "choose",
+                "on": "new issue",
+                "field": "Milestone",
+                "option": "1.2"
+            },
+            {
+                "do": "choose",
+                "on": "new issue",
+                "field": "Assigned to",
+                "option": "Eva Stone"
+            },
+            {
+                "do": "choose",
+                "on": "new issue",
+                "field": "Owned by",
+                "option": "Peter Lane"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Due date",
+                "with": {
+                    "days": 20
+                }
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Estimation",
+                "with": "4.5"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Percent complete",
+                "with": "10"
+            },
+            {
+                "do": "press",
+                "on": "new issue",
+                "button": "Save"
+            },
+            {
+                "do": "read mail",
+                "to": "eva.stone"
+            },
+            {
+                "do": "read mail",
+                "to": "peter.lane"
+            },
+            {
+                "do": "read",
+                "on": "issue history",
+                "list": "Changes"
+            }
+        ]
+    },
+    {
+        "id": "new-issue/defaults-reporter",
+        "task": "A reporter types only a title and keeps the project's defaults",
+        "role": "reporter",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "new issue",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Title",
+                "with": "Only a title"
+            },
+            {
+                "do": "read",
+                "on": "new issue",
+                "field": "Status"
+            },
+            {
+                "do": "read",
+                "on": "new issue",
+                "field": "Priority"
+            },
+            {
+                "do": "read",
+                "on": "new issue",
+                "field": "Type"
+            },
+            {
+                "do": "read",
+                "on": "new issue",
+                "field": "Assigned to"
+            },
+            {
+                "do": "read",
+                "on": "new issue",
+                "field": "Milestone"
+            },
+            {
+                "do": "read",
+                "on": "new issue",
+                "field": "Due date"
+            },
+            {
+                "do": "press",
+                "on": "new issue",
+                "button": "Save"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "Status"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "Due date"
+            }
+        ]
+    },
+    {
+        "id": "new-issue/all-fields-developer",
+        "task": "A developer creates an issue with every field",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "new issue",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Title",
+                "with": "The footer is missing"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Description",
+                "with": "It happens on every page."
+            },
+            {
+                "do": "choose",
+                "on": "new issue",
+                "field": "Status",
+                "option": "New"
+            },
+            {
+                "do": "choose",
+                "on": "new issue",
+                "field": "Priority",
+                "option": "High"
+            },
+            {
+                "do": "choose",
+                "on": "new issue",
+                "field": "Type",
+                "option": "Bug"
+            },
+            {
+                "do": "choose",
+                "on": "new issue",
+                "field": "Category",
+                "option": "Cart"
+            },
+            {
+                "do": "choose",
+                "on": "new issue",
+                "field": "Milestone",
+                "option": "1.2"
+            },
+            {
+                "do": "choose",
+                "on": "new issue",
+                "field": "Assigned to",
+                "option": "Eva Stone"
+            },
+            {
+                "do": "choose",
+                "on": "new issue",
+                "field": "Owned by",
+                "option": "Peter Lane"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Due date",
+                "with": {
+                    "days": 20
+                }
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Estimation",
+                "with": "4.5"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Percent complete",
+                "with": "10"
+            },
+            {
+                "do": "press",
+                "on": "new issue",
+                "button": "Save"
+            },
+            {
+                "do": "read mail",
+                "to": "eva.stone"
+            },
+            {
+                "do": "read mail",
+                "to": "peter.lane"
+            },
+            {
+                "do": "read",
+                "on": "issue history",
+                "list": "Changes"
+            }
+        ]
+    },
+    {
+        "id": "new-issue/defaults-developer",
+        "task": "A developer types only a title and keeps the project's defaults",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "new issue",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Title",
+                "with": "Only a title"
+            },
+            {
+                "do": "read",
+                "on": "new issue",
+                "field": "Status"
+            },
+            {
+                "do": "read",
+                "on": "new issue",
+                "field": "Priority"
+            },
+            {
+                "do": "read",
+                "on": "new issue",
+                "field": "Type"
+            },
+            {
+                "do": "read",
+                "on": "new issue",
+                "field": "Assigned to"
+            },
+            {
+                "do": "read",
+                "on": "new issue",
+                "field": "Milestone"
+            },
+            {
+                "do": "read",
+                "on": "new issue",
+                "field": "Due date"
+            },
+            {
+                "do": "press",
+                "on": "new issue",
+                "button": "Save"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "Status"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "Due date"
+            }
+        ]
+    },
+    {
+        "id": "new-issue/all-fields-quality-assurance",
+        "task": "A quality assurance creates an issue with every field",
+        "role": "quality assurance",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "new issue",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Title",
+                "with": "The footer is missing"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Description",
+                "with": "It happens on every page."
+            },
+            {
+                "do": "choose",
+                "on": "new issue",
+                "field": "Status",
+                "option": "New"
+            },
+            {
+                "do": "choose",
+                "on": "new issue",
+                "field": "Priority",
+                "option": "High"
+            },
+            {
+                "do": "choose",
+                "on": "new issue",
+                "field": "Type",
+                "option": "Bug"
+            },
+            {
+                "do": "choose",
+                "on": "new issue",
+                "field": "Category",
+                "option": "Cart"
+            },
+            {
+                "do": "choose",
+                "on": "new issue",
+                "field": "Milestone",
+                "option": "1.2"
+            },
+            {
+                "do": "choose",
+                "on": "new issue",
+                "field": "Assigned to",
+                "option": "Eva Stone"
+            },
+            {
+                "do": "choose",
+                "on": "new issue",
+                "field": "Owned by",
+                "option": "Peter Lane"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Due date",
+                "with": {
+                    "days": 20
+                }
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Estimation",
+                "with": "4.5"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Percent complete",
+                "with": "10"
+            },
+            {
+                "do": "press",
+                "on": "new issue",
+                "button": "Save"
+            },
+            {
+                "do": "read mail",
+                "to": "eva.stone"
+            },
+            {
+                "do": "read mail",
+                "to": "peter.lane"
+            },
+            {
+                "do": "read",
+                "on": "issue history",
+                "list": "Changes"
+            }
+        ]
+    },
+    {
+        "id": "new-issue/defaults-quality-assurance",
+        "task": "A quality assurance types only a title and keeps the project's defaults",
+        "role": "quality assurance",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "new issue",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Title",
+                "with": "Only a title"
+            },
+            {
+                "do": "read",
+                "on": "new issue",
+                "field": "Status"
+            },
+            {
+                "do": "read",
+                "on": "new issue",
+                "field": "Priority"
+            },
+            {
+                "do": "read",
+                "on": "new issue",
+                "field": "Type"
+            },
+            {
+                "do": "read",
+                "on": "new issue",
+                "field": "Assigned to"
+            },
+            {
+                "do": "read",
+                "on": "new issue",
+                "field": "Milestone"
+            },
+            {
+                "do": "read",
+                "on": "new issue",
+                "field": "Due date"
+            },
+            {
+                "do": "press",
+                "on": "new issue",
+                "button": "Save"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "Status"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "Due date"
+            }
+        ]
+    },
+    {
+        "id": "new-issue/reader",
+        "task": "A reader opens the new issue page",
+        "role": "read only",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "new issue",
+                "project": "Online Store"
+            }
+        ]
+    },
+    {
+        "id": "new-issue/visitor",
+        "task": "A visitor opens the new issue page",
+        "role": "visitor",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "new issue",
+                "project": "Online Store"
+            }
+        ]
+    },
+    {
+        "id": "new-issue/not-a-member",
+        "task": "A person opens the new issue page of a private project without them",
+        "role": "project administrator",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "new issue",
+                "project": "Warehouse"
+            }
+        ]
+    },
+    {
+        "id": "new-issue/missing-project",
+        "task": "The new issue page of a project that does not exist",
+        "role": "developer",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "new issue",
+                "project": {
+                    "missing": true
+                }
+            }
+        ]
+    },
+    {
+        "id": "new-issue/bad-project",
+        "task": "The new issue page with a word as the project number",
+        "role": "developer",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "new issue",
+                "project": {
+                    "badId": "abc"
+                }
+            }
+        ]
+    },
+    {
+        "id": "new-issue/empty-title",
+        "task": "No title on a new issue",
+        "role": "reporter",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "new issue",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Title",
+                "with": ""
+            },
+            {
+                "do": "press",
+                "on": "new issue",
+                "button": "Save"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "value": "Title"
+            }
+        ]
+    },
+    {
+        "id": "new-issue/blank-title",
+        "task": "A title of spaces on a new issue",
+        "role": "reporter",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "new issue",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Title",
+                "with": "   "
+            },
+            {
+                "do": "press",
+                "on": "new issue",
+                "button": "Save"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "value": "Title"
+            }
+        ]
+    },
+    {
+        "id": "new-issue/long-title",
+        "task": "A title of 600 characters on a new issue",
+        "role": "reporter",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "new issue",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Title",
+                "with": {
+                    "repeat": "x",
+                    "times": 600
+                }
+            },
+            {
+                "do": "press",
+                "on": "new issue",
+                "button": "Save"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "value": "Title"
+            }
+        ]
+    },
+    {
+        "id": "new-issue/title-255",
+        "task": "A title of 255 characters on a new issue",
+        "role": "reporter",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "new issue",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Title",
+                "with": {
+                    "repeat": "x",
+                    "times": 255
+                }
+            },
+            {
+                "do": "press",
+                "on": "new issue",
+                "button": "Save"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "value": "Title"
+            }
+        ]
+    },
+    {
+        "id": "new-issue/script-title",
+        "task": "A script as the title on a new issue",
+        "role": "reporter",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "new issue",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Title",
+                "with": "<script>window.scriptRan=true</script>"
+            },
+            {
+                "do": "press",
+                "on": "new issue",
+                "button": "Save"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "value": "Title"
+            }
+        ]
+    },
+    {
+        "id": "new-issue/symbols-title",
+        "task": "A title with symbols on a new issue",
+        "role": "reporter",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "new issue",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Title",
+                "with": "5 < 6 & \"7\" > 'é'"
+            },
+            {
+                "do": "press",
+                "on": "new issue",
+                "button": "Save"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "value": "Title"
+            }
+        ]
+    },
+    {
+        "id": "new-issue/same-title",
+        "task": "A title that another issue has on a new issue",
+        "role": "reporter",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "new issue",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Title",
+                "with": "Payment page times out"
+            },
+            {
+                "do": "press",
+                "on": "new issue",
+                "button": "Save"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "value": "Title"
+            }
+        ]
+    },
+    {
+        "id": "new-issue/script-description",
+        "task": "A script in the description on a new issue",
+        "role": "developer",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "new issue",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Title",
+                "with": "A new problem"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Description",
+                "with": "<script>window.scriptRan=true</script>"
+            },
+            {
+                "do": "press",
+                "on": "new issue",
+                "button": "Save"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "value": "Title"
+            }
+        ]
+    },
+    {
+        "id": "new-issue/image-description",
+        "task": "An image with an error handler in the description on a new issue",
+        "role": "developer",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "new issue",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Title",
+                "with": "A new problem"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Description",
+                "with": "<img src=x onerror=\"window.scriptRan=true\">"
+            },
+            {
+                "do": "press",
+                "on": "new issue",
+                "button": "Save"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "value": "Title"
+            }
+        ]
+    },
+    {
+        "id": "new-issue/word-date",
+        "task": "A word as the due date on a new issue",
+        "role": "developer",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "new issue",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Title",
+                "with": "A new problem"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Due date",
+                "with": "tomorrow"
+            },
+            {
+                "do": "press",
+                "on": "new issue",
+                "button": "Save"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "value": "Title"
+            }
+        ]
+    },
+    {
+        "id": "new-issue/impossible-date",
+        "task": "February 30 as the due date on a new issue",
+        "role": "developer",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "new issue",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Title",
+                "with": "A new problem"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Due date",
+                "with": "2/30/2030"
+            },
+            {
+                "do": "press",
+                "on": "new issue",
+                "button": "Save"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "value": "Title"
+            }
+        ]
+    },
+    {
+        "id": "new-issue/past-date",
+        "task": "A due date in the past on a new issue",
+        "role": "developer",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "new issue",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Title",
+                "with": "A new problem"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Due date",
+                "with": {
+                    "days": -30
+                }
+            },
+            {
+                "do": "press",
+                "on": "new issue",
+                "button": "Save"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "value": "Title"
+            }
+        ]
+    },
+    {
+        "id": "new-issue/word-estimation",
+        "task": "A word as the estimation on a new issue",
+        "role": "developer",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "new issue",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Title",
+                "with": "A new problem"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Estimation",
+                "with": "two hours"
+            },
+            {
+                "do": "press",
+                "on": "new issue",
+                "button": "Save"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "value": "Title"
+            }
+        ]
+    },
+    {
+        "id": "new-issue/negative-estimation",
+        "task": "A negative estimation on a new issue",
+        "role": "developer",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "new issue",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Title",
+                "with": "A new problem"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Estimation",
+                "with": "-3"
+            },
+            {
+                "do": "press",
+                "on": "new issue",
+                "button": "Save"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "value": "Title"
+            }
+        ]
+    },
+    {
+        "id": "new-issue/large-estimation",
+        "task": "An estimation of 100000 hours on a new issue",
+        "role": "developer",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "new issue",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Title",
+                "with": "A new problem"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Estimation",
+                "with": "100000"
+            },
+            {
+                "do": "press",
+                "on": "new issue",
+                "button": "Save"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "value": "Title"
+            }
+        ]
+    },
+    {
+        "id": "new-issue/percent-150",
+        "task": "150 percent complete on a new issue",
+        "role": "developer",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "new issue",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Title",
+                "with": "A new problem"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Percent complete",
+                "with": "150"
+            },
+            {
+                "do": "press",
+                "on": "new issue",
+                "button": "Save"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "value": "Title"
+            }
+        ]
+    },
+    {
+        "id": "new-issue/percent-word",
+        "task": "A word as the percent complete on a new issue",
+        "role": "developer",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "new issue",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Title",
+                "with": "A new problem"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Percent complete",
+                "with": "half"
+            },
+            {
+                "do": "press",
+                "on": "new issue",
+                "button": "Save"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "value": "Title"
+            }
+        ]
+    },
+    {
+        "id": "new-issue/private",
+        "task": "A reporter creates a private issue and still sees it",
+        "role": "reporter",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "new issue",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Title",
+                "with": "The admin password is on a sticky note"
+            },
+            {
+                "do": "tick",
+                "on": "new issue",
+                "field": "Private",
+                "to": true
+            },
+            {
+                "do": "press",
+                "on": "new issue",
+                "button": "Save"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "Private"
+            }
+        ]
+    },
+    {
+        "id": "new-issue/custom-fields",
+        "task": "A tester fills every kind of custom field",
+        "role": "quality assurance",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "new issue",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Title",
+                "with": "Odd colors"
+            },
+            {
+                "do": "choose",
+                "on": "new issue",
+                "field": "custom: Browser",
+                "option": "Firefox"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "custom: Order number",
+                "with": "10999"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "custom: First seen",
+                "with": {
+                    "days": -1
+                }
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "custom: Steps",
+                "with": "Open the page."
+            },
+            {
+                "do": "tick",
+                "on": "new issue",
+                "field": "custom: Can repeat",
+                "to": true
+            },
+            {
+                "do": "choose",
+                "on": "new issue",
+                "field": "custom: Tester",
+                "option": "Quinn Fox"
+            },
+            {
+                "do": "press",
+                "on": "new issue",
+                "button": "Save"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "custom: Browser"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "custom: First seen"
+            }
+        ]
+    },
+    {
+        "id": "new-issue/custom-number-word",
+        "task": "A word in a custom number field",
+        "role": "quality assurance",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "new issue",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Title",
+                "with": "Odd numbers"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "custom: Order number",
+                "with": "twelve"
+            },
+            {
+                "do": "press",
+                "on": "new issue",
+                "button": "Save"
+            }
+        ]
+    },
+    {
+        "id": "new-issue/custom-date-word",
+        "task": "A word in a custom date field",
+        "role": "quality assurance",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "new issue",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Title",
+                "with": "Odd dates"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "custom: First seen",
+                "with": "last week"
+            },
+            {
+                "do": "press",
+                "on": "new issue",
+                "button": "Save"
+            }
+        ]
+    },
+    {
+        "id": "new-issue/required-custom-empty",
+        "task": "A required custom field stays empty",
+        "role": "developer",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "new issue",
+                "project": "Warehouse"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Title",
+                "with": "The scale is broken"
+            },
+            {
+                "do": "press",
+                "on": "new issue",
+                "button": "Save"
+            }
+        ]
+    },
+    {
+        "id": "new-issue/choices",
+        "task": "A reporter reads the choices on the new issue page",
+        "role": "reporter",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "new issue",
+                "project": "Online Store"
+            },
+            {
+                "do": "read options",
+                "on": "new issue",
+                "field": "Status"
+            },
+            {
+                "do": "read options",
+                "on": "new issue",
+                "field": "Priority"
+            },
+            {
+                "do": "read options",
+                "on": "new issue",
+                "field": "Type"
+            },
+            {
+                "do": "read options",
+                "on": "new issue",
+                "field": "Category"
+            },
+            {
+                "do": "read options",
+                "on": "new issue",
+                "field": "Milestone"
+            },
+            {
+                "do": "read options",
+                "on": "new issue",
+                "field": "Assigned to"
+            },
+            {
+                "do": "read options",
+                "on": "new issue",
+                "field": "Resolution"
+            }
+        ]
+    },
+    {
+        "id": "new-issue/unassigned-only-title",
+        "task": "A reporter clears every default",
+        "role": "reporter",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "new issue",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Title",
+                "with": "Nothing chosen"
+            },
+            {
+                "do": "choose",
+                "on": "new issue",
+                "field": "Status",
+                "option": ""
+            },
+            {
+                "do": "choose",
+                "on": "new issue",
+                "field": "Priority",
+                "option": ""
+            },
+            {
+                "do": "choose",
+                "on": "new issue",
+                "field": "Type",
+                "option": ""
+            },
+            {
+                "do": "choose",
+                "on": "new issue",
+                "field": "Assigned to",
+                "option": ""
+            },
+            {
+                "do": "choose",
+                "on": "new issue",
+                "field": "Milestone",
+                "option": ""
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Due date",
+                "with": ""
+            },
+            {
+                "do": "press",
+                "on": "new issue",
+                "button": "Save"
+            }
+        ]
+    }
+]

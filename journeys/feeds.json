@@ -1,0 +1,244 @@
+[
+    {
+        "id": "feeds/by-category",
+        "task": "A developer reads the feed \"by category\"",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "fetch feed",
+                "feed": "by category",
+                "format": "RSS",
+                "project": "Online Store"
+            }
+        ]
+    },
+    {
+        "id": "feeds/by-status",
+        "task": "A developer reads the feed \"by status\"",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "fetch feed",
+                "feed": "by status",
+                "format": "RSS",
+                "project": "Online Store"
+            }
+        ]
+    },
+    {
+        "id": "feeds/by-priority",
+        "task": "A developer reads the feed \"by priority\"",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "fetch feed",
+                "feed": "by priority",
+                "format": "RSS",
+                "project": "Online Store"
+            }
+        ]
+    },
+    {
+        "id": "feeds/by-assignee",
+        "task": "A developer reads the feed \"by assignee\"",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "fetch feed",
+                "feed": "by assignee",
+                "format": "RSS",
+                "project": "Online Store"
+            }
+        ]
+    },
+    {
+        "id": "feeds/assigned",
+        "task": "A developer reads the feed \"assigned\"",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "fetch feed",
+                "feed": "assigned",
+                "format": "RSS",
+                "project": "Online Store"
+            }
+        ]
+    },
+    {
+        "id": "feeds/created",
+        "task": "A developer reads the feed \"created\"",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "fetch feed",
+                "feed": "created",
+                "format": "RSS",
+                "project": "Online Store"
+            }
+        ]
+    },
+    {
+        "id": "feeds/open",
+        "task": "A developer reads the feed \"open\"",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "fetch feed",
+                "feed": "open",
+                "format": "RSS",
+                "project": "Online Store"
+            }
+        ]
+    },
+    {
+        "id": "feeds/closed",
+        "task": "A developer reads the feed \"closed\"",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "fetch feed",
+                "feed": "closed",
+                "format": "RSS",
+                "project": "Online Store"
+            }
+        ]
+    },
+    {
+        "id": "feeds/monitored",
+        "task": "A reporter reads the feed of the issues they watch",
+        "role": "reporter",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "fetch feed",
+                "feed": "monitored",
+                "format": "RSS"
+            }
+        ]
+    },
+    {
+        "id": "feeds/atom",
+        "task": "A reader reads a feed as Atom",
+        "role": "read only",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "fetch feed",
+                "feed": "open",
+                "format": "Atom",
+                "project": "Online Store"
+            }
+        ]
+    },
+    {
+        "id": "feeds/query",
+        "task": "A tester reads the feed of a saved query",
+        "role": "quality assurance",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "fetch feed",
+                "feed": "query",
+                "format": "RSS",
+                "project": "Online Store",
+                "query": "Safari problems"
+            }
+        ]
+    },
+    {
+        "id": "feeds/filtered",
+        "task": "A developer reads the filtered feed without a filter",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "fetch feed",
+                "feed": "filtered",
+                "format": "RSS",
+                "project": "Online Store"
+            }
+        ]
+    },
+    {
+        "id": "feeds/visitor",
+        "task": "A visitor reads the feed of a project",
+        "role": "visitor",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "fetch feed",
+                "feed": "open",
+                "format": "RSS",
+                "project": "Online Store"
+            }
+        ]
+    },
+    {
+        "id": "feeds/private-visitor",
+        "task": "A visitor reads the feed of a private project",
+        "role": "visitor",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "fetch feed",
+                "feed": "open",
+                "format": "RSS",
+                "project": "Warehouse"
+            }
+        ]
+    },
+    {
+        "id": "feeds/private-tester",
+        "task": "A tester reads the feed of a private project without them",
+        "role": "quality assurance",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "fetch feed",
+                "feed": "open",
+                "format": "RSS",
+                "project": "Warehouse"
+            }
+        ]
+    },
+    {
+        "id": "feeds/missing-project",
+        "task": "The feed of a project that does not exist",
+        "role": "developer",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "fetch feed",
+                "feed": "open",
+                "format": "RSS",
+                "project": {
+                    "missing": true
+                }
+            }
+        ]
+    },
+    {
+        "id": "feeds/bad-project",
+        "task": "The feed with a word as the project number",
+        "role": "developer",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "fetch feed",
+                "feed": "open",
+                "format": "RSS",
+                "project": {
+                    "badId": "abc"
+                }
+            }
+        ]
+    }
+]

@@ -1,0 +1,1242 @@
+[
+    {
+        "id": "links/menu-account",
+        "task": "A developer follows the account menu",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "navigation",
+                "button": "View profile"
+            },
+            {
+                "do": "press",
+                "on": "my profile",
+                "button": "Return"
+            },
+            {
+                "do": "press",
+                "on": "navigation",
+                "button": "Manage account"
+            },
+            {
+                "do": "press",
+                "on": "navigation",
+                "button": "Home"
+            },
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "navigation",
+                "button": "Project summary"
+            }
+        ]
+    },
+    {
+        "id": "links/home-queries",
+        "task": "A project administrator follows \"Queries\" on the home page",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "home"
+            },
+            {
+                "do": "press",
+                "on": "home",
+                "list": "Projects",
+                "row": {
+                    "Name": "Online Store"
+                },
+                "button": "Queries"
+            }
+        ]
+    },
+    {
+        "id": "links/home-change-log",
+        "task": "A project administrator follows \"Change log\" on the home page",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "home"
+            },
+            {
+                "do": "press",
+                "on": "home",
+                "list": "Projects",
+                "row": {
+                    "Name": "Online Store"
+                },
+                "button": "Change log"
+            }
+        ]
+    },
+    {
+        "id": "links/home-calendar",
+        "task": "A project administrator follows \"Calendar\" on the home page",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "home"
+            },
+            {
+                "do": "press",
+                "on": "home",
+                "list": "Projects",
+                "row": {
+                    "Name": "Online Store"
+                },
+                "button": "Calendar"
+            }
+        ]
+    },
+    {
+        "id": "links/home-new-issue",
+        "task": "A project administrator follows \"New issue\" on the home page",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "home"
+            },
+            {
+                "do": "press",
+                "on": "home",
+                "list": "Projects",
+                "row": {
+                    "Name": "Online Store"
+                },
+                "button": "New issue"
+            }
+        ]
+    },
+    {
+        "id": "links/home-edit-project",
+        "task": "A project administrator follows \"Edit project\" on the home page",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "home"
+            },
+            {
+                "do": "press",
+                "on": "home",
+                "list": "Projects",
+                "row": {
+                    "Name": "Online Store"
+                },
+                "button": "Edit project"
+            }
+        ]
+    },
+    {
+        "id": "links/home-all",
+        "task": "A project administrator follows \"All\" on the home page",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "home"
+            },
+            {
+                "do": "press",
+                "on": "home",
+                "list": "Projects",
+                "row": {
+                    "Name": "Online Store"
+                },
+                "button": "All"
+            }
+        ]
+    },
+    {
+        "id": "links/home-created-recently",
+        "task": "A project administrator follows \"Created recently\" on the home page",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "home"
+            },
+            {
+                "do": "press",
+                "on": "home",
+                "list": "Projects",
+                "row": {
+                    "Name": "Online Store"
+                },
+                "button": "Created recently"
+            }
+        ]
+    },
+    {
+        "id": "links/home-updated-recently",
+        "task": "A project administrator follows \"Updated recently\" on the home page",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "home"
+            },
+            {
+                "do": "press",
+                "on": "home",
+                "list": "Projects",
+                "row": {
+                    "Name": "Online Store"
+                },
+                "button": "Updated recently"
+            }
+        ]
+    },
+    {
+        "id": "links/home-assigned-to-me",
+        "task": "A project administrator follows \"Assigned to me\" on the home page",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "home"
+            },
+            {
+                "do": "press",
+                "on": "home",
+                "list": "Projects",
+                "row": {
+                    "Name": "Online Store"
+                },
+                "button": "Assigned to me"
+            }
+        ]
+    },
+    {
+        "id": "links/parent-issues",
+        "task": "A reader opens an issue from the list \"Parent issues\"",
+        "role": "read only",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue parent issues",
+                "issue": "Add a save button to the cart page"
+            },
+            {
+                "do": "press",
+                "on": "issue parent issues",
+                "list": "Parent issues",
+                "row": {
+                    "Title": "Let customers save a cart"
+                },
+                "button": "Title"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "value": "Title"
+            }
+        ]
+    },
+    {
+        "id": "links/comment",
+        "task": "A reader follows the link of one comment",
+        "role": "read only",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue comments",
+                "issue": "Cart total is wrong after a coupon"
+            },
+            {
+                "do": "press",
+                "on": "issue comments",
+                "list": "Comments",
+                "row": {
+                    "Comment": "A customer called about this again today."
+                },
+                "button": "Permalink"
+            },
+            {
+                "do": "read",
+                "on": "issue comments",
+                "list": "Comments"
+            }
+        ]
+    },
+    {
+        "id": "links/issue-list-id",
+        "task": "A reader opens an issue by its number in the list",
+        "role": "read only",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "issue results",
+                "field": "Rows per page",
+                "option": "25"
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "list": "Issues",
+                "row": {
+                    "Title": "Product photos load slowly"
+                },
+                "button": "Id"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "value": "Title"
+            }
+        ]
+    },
+    {
+        "id": "links/found-id",
+        "task": "A reporter opens a found issue by its id",
+        "role": "reporter",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue search"
+            },
+            {
+                "do": "fill",
+                "on": "issue search",
+                "field": "Search",
+                "with": "cart"
+            },
+            {
+                "do": "press",
+                "on": "issue search",
+                "button": "Search"
+            },
+            {
+                "do": "press",
+                "on": "issue search",
+                "list": "Issues found",
+                "row": {
+                    "Title": "Cart total is wrong after a coupon"
+                },
+                "button": "Id"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "value": "Title"
+            }
+        ]
+    },
+    {
+        "id": "links/found-title",
+        "task": "A reporter opens a found issue by its title",
+        "role": "reporter",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue search"
+            },
+            {
+                "do": "fill",
+                "on": "issue search",
+                "field": "Search",
+                "with": "cart"
+            },
+            {
+                "do": "press",
+                "on": "issue search",
+                "button": "Search"
+            },
+            {
+                "do": "press",
+                "on": "issue search",
+                "list": "Issues found",
+                "row": {
+                    "Title": "Cart total is wrong after a coupon"
+                },
+                "button": "Title"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "value": "Title"
+            }
+        ]
+    },
+    {
+        "id": "links/found-project-project",
+        "task": "A reporter follows \"Project\" of a found project",
+        "role": "reporter",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue search"
+            },
+            {
+                "do": "fill",
+                "on": "issue search",
+                "field": "Search",
+                "with": "cart"
+            },
+            {
+                "do": "press",
+                "on": "issue search",
+                "button": "Search"
+            },
+            {
+                "do": "press",
+                "on": "issue search",
+                "list": "Projects found",
+                "row": {
+                    "Project": "Online Store"
+                },
+                "button": "Project"
+            }
+        ]
+    },
+    {
+        "id": "links/found-project-issue-count",
+        "task": "A reporter follows \"Issue count\" of a found project",
+        "role": "reporter",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue search"
+            },
+            {
+                "do": "fill",
+                "on": "issue search",
+                "field": "Search",
+                "with": "cart"
+            },
+            {
+                "do": "press",
+                "on": "issue search",
+                "button": "Search"
+            },
+            {
+                "do": "press",
+                "on": "issue search",
+                "list": "Projects found",
+                "row": {
+                    "Project": "Online Store"
+                },
+                "button": "Issue count"
+            }
+        ]
+    },
+    {
+        "id": "links/summary-rss-category",
+        "task": "A reader opens the feed by category from the summary",
+        "role": "read only",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project summary",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "project summary",
+                "value": "Project code"
+            },
+            {
+                "do": "press",
+                "on": "project summary",
+                "button": "RSS by category"
+            }
+        ]
+    },
+    {
+        "id": "links/summary-rss-assignee",
+        "task": "A reader opens the feed by assignee from the summary",
+        "role": "read only",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project summary",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "project summary",
+                "value": "Project code"
+            },
+            {
+                "do": "press",
+                "on": "project summary",
+                "button": "RSS by assignee"
+            }
+        ]
+    },
+    {
+        "id": "links/summary-rss-status",
+        "task": "A reader opens the feed by status from the summary",
+        "role": "read only",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project summary",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "project summary",
+                "value": "Project code"
+            },
+            {
+                "do": "press",
+                "on": "project summary",
+                "button": "RSS by status"
+            }
+        ]
+    },
+    {
+        "id": "links/summary-rss-milestone",
+        "task": "A reader opens the feed by milestone from the summary",
+        "role": "read only",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project summary",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "project summary",
+                "value": "Project code"
+            },
+            {
+                "do": "press",
+                "on": "project summary",
+                "button": "RSS by milestone"
+            }
+        ]
+    },
+    {
+        "id": "links/summary-rss-priority",
+        "task": "A reader opens the feed by priority from the summary",
+        "role": "read only",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project summary",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "project summary",
+                "value": "Project code"
+            },
+            {
+                "do": "press",
+                "on": "project summary",
+                "button": "RSS by priority"
+            }
+        ]
+    },
+    {
+        "id": "links/summary-rss-type",
+        "task": "A reader opens the feed by type from the summary",
+        "role": "read only",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project summary",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "project summary",
+                "value": "Project code"
+            },
+            {
+                "do": "press",
+                "on": "project summary",
+                "button": "RSS by type"
+            }
+        ]
+    },
+    {
+        "id": "links/roadmap-title",
+        "task": "A reader opens an issue by its title from the roadmap",
+        "role": "read only",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "roadmap",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "roadmap",
+                "value": "Project code"
+            },
+            {
+                "do": "press",
+                "on": "roadmap",
+                "list": "Issues",
+                "row": {
+                    "Title": "Payment page times out"
+                },
+                "button": "Title"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "value": "Title"
+            }
+        ]
+    },
+    {
+        "id": "links/roadmap-milestone",
+        "task": "A reader opens a milestone from the roadmap",
+        "role": "read only",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "roadmap",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "roadmap",
+                "list": "Milestones",
+                "row": {
+                    "Milestone": "1.1"
+                },
+                "button": "Milestone"
+            }
+        ]
+    },
+    {
+        "id": "links/change-log-id",
+        "task": "A reader opens an issue by its id from the change log",
+        "role": "read only",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "change log",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "change log",
+                "value": "Project code"
+            },
+            {
+                "do": "press",
+                "on": "change log",
+                "list": "Issues",
+                "row": {
+                    "Title": "Shipping cost shows twice"
+                },
+                "button": "Id"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "value": "Title"
+            }
+        ]
+    },
+    {
+        "id": "links/change-log-milestone",
+        "task": "A reader opens a milestone from the change log",
+        "role": "read only",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "change log",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "change log",
+                "list": "Milestones",
+                "row": {
+                    "Milestone": "1.0"
+                },
+                "button": "Milestone"
+            }
+        ]
+    },
+    {
+        "id": "links/change-log-count",
+        "task": "A reader follows the issue count in the change log",
+        "role": "read only",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "change log",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "change log",
+                "list": "Milestones",
+                "row": {
+                    "Milestone": "1.0"
+                },
+                "button": "Issue count"
+            }
+        ]
+    },
+    {
+        "id": "links/change-log-back",
+        "task": "A reader goes back to the newest milestones",
+        "role": "read only",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "change log",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "change log",
+                "button": "All milestones"
+            },
+            {
+                "do": "press",
+                "on": "change log",
+                "button": "First to last"
+            },
+            {
+                "do": "press",
+                "on": "change log",
+                "button": "Most recent"
+            },
+            {
+                "do": "press",
+                "on": "change log",
+                "button": "Top 5 milestones"
+            },
+            {
+                "do": "read",
+                "on": "change log",
+                "list": "Milestones"
+            }
+        ]
+    },
+    {
+        "id": "links/release-notes-names",
+        "task": "A reader reads the headings of the release notes",
+        "role": "read only",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "release notes",
+                "project": "Online Store",
+                "milestone": "1.0"
+            },
+            {
+                "do": "read",
+                "on": "release notes",
+                "value": "Project name"
+            },
+            {
+                "do": "read",
+                "on": "release notes",
+                "value": "Milestone name"
+            }
+        ]
+    },
+    {
+        "id": "links/calendar-entry",
+        "task": "A developer opens an issue from the calendar",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "calendar",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "calendar",
+                "value": "Project name"
+            },
+            {
+                "do": "read",
+                "on": "calendar",
+                "value": "Project code"
+            },
+            {
+                "do": "fill",
+                "on": "calendar",
+                "field": "Go to date",
+                "with": {
+                    "days": -3
+                }
+            },
+            {
+                "do": "press",
+                "on": "calendar",
+                "button": "Go"
+            },
+            {
+                "do": "press",
+                "on": "calendar",
+                "list": "Entries",
+                "row": {
+                    "Text": "Payment page times out"
+                },
+                "button": "Text"
+            }
+        ]
+    },
+    {
+        "id": "links/query-back",
+        "task": "A developer leaves a new query",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "query",
+                "project": "Online Store"
+            },
+            {
+                "do": "read",
+                "on": "query",
+                "value": "Project name"
+            },
+            {
+                "do": "read",
+                "on": "query",
+                "value": "Project code"
+            },
+            {
+                "do": "press",
+                "on": "query",
+                "button": "Back to query list"
+            },
+            {
+                "do": "read",
+                "on": "queries",
+                "value": "Project name"
+            },
+            {
+                "do": "read",
+                "on": "queries",
+                "value": "Project code"
+            }
+        ]
+    },
+    {
+        "id": "links/project-list",
+        "task": "A super user opens a project from the project list",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project list"
+            },
+            {
+                "do": "press",
+                "on": "project list",
+                "list": "Projects",
+                "row": {
+                    "Project": "Warehouse"
+                },
+                "button": "Project"
+            },
+            {
+                "do": "read",
+                "on": "project details",
+                "field": "Name"
+            }
+        ]
+    },
+    {
+        "id": "links/project-list-new",
+        "task": "A super user goes from the project list to a new project and skips the introduction",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project list"
+            },
+            {
+                "do": "press",
+                "on": "project list",
+                "button": "Create new project"
+            },
+            {
+                "do": "tick",
+                "on": "new project",
+                "field": "Skip the introduction next time",
+                "to": true
+            },
+            {
+                "do": "press",
+                "on": "new project",
+                "button": "Next"
+            },
+            {
+                "do": "open",
+                "on": "new project"
+            },
+            {
+                "do": "read",
+                "on": "new project",
+                "value": "Step title"
+            }
+        ]
+    },
+    {
+        "id": "links/project-list-copy",
+        "task": "A super user goes from the project list to the copy page and cancels",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project list"
+            },
+            {
+                "do": "press",
+                "on": "project list",
+                "button": "Clone project"
+            },
+            {
+                "do": "press",
+                "on": "clone project",
+                "button": "Cancel"
+            }
+        ]
+    },
+    {
+        "id": "links/settings-copy-cancel",
+        "task": "A super user cancels a copy on the settings page",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project details",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "project details",
+                "button": "Clone project"
+            },
+            {
+                "do": "fill",
+                "on": "project details",
+                "field": "Name of the clone",
+                "with": "Third Store"
+            },
+            {
+                "do": "press",
+                "on": "project details",
+                "button": "Cancel clone"
+            },
+            {
+                "do": "open",
+                "on": "project list"
+            },
+            {
+                "do": "read",
+                "on": "project list",
+                "list": "Projects"
+            }
+        ]
+    },
+    {
+        "id": "links/user-list-new",
+        "task": "A super user goes from the user list to a new user and back",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "user list"
+            },
+            {
+                "do": "press",
+                "on": "user list",
+                "button": "Create new user"
+            },
+            {
+                "do": "press",
+                "on": "new user",
+                "button": "Back to user list"
+            }
+        ]
+    },
+    {
+        "id": "links/user-list-edit",
+        "task": "A super user follows \"Edit\" in the user list",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "user list"
+            },
+            {
+                "do": "press",
+                "on": "user list",
+                "list": "Users",
+                "row": {
+                    "Username": "dan.wood"
+                },
+                "button": "Edit"
+            }
+        ]
+    },
+    {
+        "id": "links/user-list-delete",
+        "task": "A super user follows \"Delete\" in the user list",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "user list"
+            },
+            {
+                "do": "press",
+                "on": "user list",
+                "list": "Users",
+                "row": {
+                    "Username": "dan.wood"
+                },
+                "button": "Delete"
+            }
+        ]
+    },
+    {
+        "id": "links/user-list-pages",
+        "task": "A super user goes to a page of the user list by its number",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "user list"
+            },
+            {
+                "do": "choose",
+                "on": "user list",
+                "field": "Rows per page",
+                "option": "5"
+            },
+            {
+                "do": "press",
+                "on": "user list",
+                "button": "Go to page",
+                "value": "2"
+            },
+            {
+                "do": "read",
+                "on": "user list",
+                "list": "Users"
+            },
+            {
+                "do": "press",
+                "on": "user list",
+                "button": "Previous page"
+            },
+            {
+                "do": "read",
+                "on": "user list",
+                "list": "Users"
+            }
+        ]
+    },
+    {
+        "id": "links/user-details-back",
+        "task": "A super user goes back from \"user details\" to the user list",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "user details",
+                "user": "dan.wood"
+            },
+            {
+                "do": "press",
+                "on": "user details",
+                "button": "Back to user list"
+            },
+            {
+                "do": "read",
+                "on": "user list",
+                "list": "Users"
+            }
+        ]
+    },
+    {
+        "id": "links/user-roles-back",
+        "task": "A super user goes back from \"user roles\" to the user list",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "user roles",
+                "user": "dan.wood"
+            },
+            {
+                "do": "press",
+                "on": "user roles",
+                "button": "Back to user list"
+            },
+            {
+                "do": "read",
+                "on": "user list",
+                "list": "Users"
+            }
+        ]
+    },
+    {
+        "id": "links/user-password-back",
+        "task": "A super user goes back from \"user password\" to the user list",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "user password",
+                "user": "dan.wood"
+            },
+            {
+                "do": "press",
+                "on": "user password",
+                "button": "Back to user list"
+            },
+            {
+                "do": "read",
+                "on": "user list",
+                "list": "Users"
+            }
+        ]
+    },
+    {
+        "id": "links/user-profile-back",
+        "task": "A super user goes back from \"user profile\" to the user list",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "user profile",
+                "user": "dan.wood"
+            },
+            {
+                "do": "press",
+                "on": "user profile",
+                "button": "Back to user list"
+            },
+            {
+                "do": "read",
+                "on": "user list",
+                "list": "Users"
+            }
+        ]
+    },
+    {
+        "id": "links/user-delete-back",
+        "task": "A super user goes back from \"user delete\" to the user list",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "user delete",
+                "user": "dan.wood"
+            },
+            {
+                "do": "press",
+                "on": "user delete",
+                "button": "Back to user list"
+            },
+            {
+                "do": "read",
+                "on": "user list",
+                "list": "Users"
+            }
+        ]
+    },
+    {
+        "id": "links/user-delete-unauthorize",
+        "task": "A super user withdraws the approval on the delete page",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "user delete",
+                "user": "nina.cole"
+            },
+            {
+                "do": "press",
+                "on": "user delete",
+                "button": "Unauthorize this account",
+                "answer": "accept"
+            },
+            {
+                "do": "open",
+                "on": "user details",
+                "user": "nina.cole"
+            },
+            {
+                "do": "read",
+                "on": "user details",
+                "field": "Authorized"
+            }
+        ]
+    }
+]

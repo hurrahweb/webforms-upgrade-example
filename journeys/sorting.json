@@ -1,0 +1,430 @@
+[
+    {
+        "id": "sorting/issue-numbers",
+        "task": "A developer shows and sorts the columns with numbers",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "issue list",
+                "field": "View",
+                "option": "All issues"
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "button": "Select columns"
+            },
+            {
+                "do": "choose",
+                "on": "issue results",
+                "field": "Shown columns",
+                "option": [
+                    "Votes",
+                    "Estimation",
+                    "Progress",
+                    "Time logged"
+                ]
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "button": "Save columns"
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "list": "Issues",
+                "button": "Sort by Id"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "list": "Issues",
+                "button": "Sort by Votes"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "list": "Issues",
+                "button": "Sort by Estimation"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "list": "Issues",
+                "button": "Sort by Progress"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "list": "Issues",
+                "button": "Sort by Time logged"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            }
+        ]
+    },
+    {
+        "id": "sorting/issue-people",
+        "task": "A developer shows and sorts the columns with people",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "issue list",
+                "field": "View",
+                "option": "All issues"
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "button": "Select columns"
+            },
+            {
+                "do": "choose",
+                "on": "issue results",
+                "field": "Shown columns",
+                "option": [
+                    "Creator",
+                    "Owner",
+                    "Last update user",
+                    "Last update"
+                ]
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "button": "Save columns"
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "list": "Issues",
+                "button": "Sort by Creator"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "list": "Issues",
+                "button": "Sort by Owner"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "list": "Issues",
+                "button": "Sort by Last update user"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "list": "Issues",
+                "button": "Sort by Last update"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            }
+        ]
+    },
+    {
+        "id": "sorting/my-issues",
+        "task": "A developer sorts their own issues by project",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "my issues"
+            },
+            {
+                "do": "press",
+                "on": "issue results",
+                "list": "Issues",
+                "button": "Sort by Project"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            }
+        ]
+    },
+    {
+        "id": "sorting/no-issues",
+        "task": "A view without issues says so",
+        "role": "reporter",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Staff Handbook"
+            },
+            {
+                "do": "choose",
+                "on": "issue list",
+                "field": "View",
+                "option": "Created by you"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "value": "No results text"
+            }
+        ]
+    },
+    {
+        "id": "sorting/roadmap",
+        "task": "A reader sorts every column of the roadmap",
+        "role": "read only",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "roadmap",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "roadmap",
+                "list": "Issues",
+                "button": "Sort by Id"
+            },
+            {
+                "do": "read",
+                "on": "roadmap",
+                "list": "Issues"
+            },
+            {
+                "do": "press",
+                "on": "roadmap",
+                "list": "Issues",
+                "button": "Sort by Title"
+            },
+            {
+                "do": "read",
+                "on": "roadmap",
+                "list": "Issues"
+            },
+            {
+                "do": "press",
+                "on": "roadmap",
+                "list": "Issues",
+                "button": "Sort by Category"
+            },
+            {
+                "do": "read",
+                "on": "roadmap",
+                "list": "Issues"
+            },
+            {
+                "do": "press",
+                "on": "roadmap",
+                "list": "Issues",
+                "button": "Sort by Assigned to"
+            },
+            {
+                "do": "read",
+                "on": "roadmap",
+                "list": "Issues"
+            },
+            {
+                "do": "press",
+                "on": "roadmap",
+                "list": "Issues",
+                "button": "Sort by Type"
+            },
+            {
+                "do": "read",
+                "on": "roadmap",
+                "list": "Issues"
+            },
+            {
+                "do": "press",
+                "on": "roadmap",
+                "list": "Issues",
+                "button": "Sort by Status"
+            },
+            {
+                "do": "read",
+                "on": "roadmap",
+                "list": "Issues"
+            },
+            {
+                "do": "press",
+                "on": "roadmap",
+                "list": "Issues",
+                "button": "Sort by Priority"
+            },
+            {
+                "do": "read",
+                "on": "roadmap",
+                "list": "Issues"
+            },
+            {
+                "do": "press",
+                "on": "roadmap",
+                "list": "Issues",
+                "button": "Sort by Due date"
+            },
+            {
+                "do": "read",
+                "on": "roadmap",
+                "list": "Issues"
+            }
+        ]
+    },
+    {
+        "id": "sorting/projects",
+        "task": "A super user sorts every column of the project list",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project list"
+            },
+            {
+                "do": "press",
+                "on": "project list",
+                "list": "Projects",
+                "button": "Sort by Description"
+            },
+            {
+                "do": "read",
+                "on": "project list",
+                "list": "Projects"
+            },
+            {
+                "do": "press",
+                "on": "project list",
+                "list": "Projects",
+                "button": "Sort by Project manager"
+            },
+            {
+                "do": "read",
+                "on": "project list",
+                "list": "Projects"
+            },
+            {
+                "do": "press",
+                "on": "project list",
+                "list": "Projects",
+                "button": "Sort by Created"
+            },
+            {
+                "do": "read",
+                "on": "project list",
+                "list": "Projects"
+            },
+            {
+                "do": "press",
+                "on": "project list",
+                "list": "Projects",
+                "button": "Sort by Created by"
+            },
+            {
+                "do": "read",
+                "on": "project list",
+                "list": "Projects"
+            },
+            {
+                "do": "press",
+                "on": "project list",
+                "list": "Projects",
+                "button": "Sort by Disabled"
+            },
+            {
+                "do": "read",
+                "on": "project list",
+                "list": "Projects"
+            }
+        ]
+    },
+    {
+        "id": "sorting/users",
+        "task": "A super user sorts users by name and approval",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "user list"
+            },
+            {
+                "do": "press",
+                "on": "user list",
+                "list": "Users",
+                "button": "Sort by Name"
+            },
+            {
+                "do": "read",
+                "on": "user list",
+                "list": "Users"
+            },
+            {
+                "do": "press",
+                "on": "user list",
+                "list": "Users",
+                "button": "Sort by Authorized"
+            },
+            {
+                "do": "read",
+                "on": "user list",
+                "list": "Users"
+            }
+        ]
+    }
+]

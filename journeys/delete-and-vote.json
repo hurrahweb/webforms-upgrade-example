@@ -1,0 +1,30 @@
+[
+    {
+        "id": "delete-and-vote/vote-again",
+        "task": "A reporter who voted cannot vote again",
+        "role": "reporter",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Cart total is wrong after a coupon"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "value": "Votes"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "value": "Voted"
+            },
+            {
+                "do": "read button",
+                "on": "issue",
+                "button": "Vote"
+            }
+        ]
+    }
+]

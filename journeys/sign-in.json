@@ -1,0 +1,521 @@
+[
+    {
+        "id": "sign-in/developer",
+        "task": "A person signs in and out",
+        "role": "visitor",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "log in"
+            },
+            {
+                "do": "fill",
+                "on": "log in",
+                "field": "Username",
+                "with": "dan.wood"
+            },
+            {
+                "do": "fill",
+                "on": "log in",
+                "field": "Password",
+                "with": "password"
+            },
+            {
+                "do": "press",
+                "on": "log in",
+                "button": "Log in"
+            },
+            {
+                "do": "read",
+                "on": "navigation",
+                "value": "Signed-in name"
+            },
+            {
+                "do": "press",
+                "on": "navigation",
+                "button": "Log out"
+            },
+            {
+                "do": "open",
+                "on": "my issues"
+            }
+        ]
+    },
+    {
+        "id": "sign-in/upper-case-name",
+        "task": "A person types their username in capitals",
+        "role": "visitor",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "log in"
+            },
+            {
+                "do": "fill",
+                "on": "log in",
+                "field": "Username",
+                "with": "DAN.WOOD"
+            },
+            {
+                "do": "fill",
+                "on": "log in",
+                "field": "Password",
+                "with": "password"
+            },
+            {
+                "do": "press",
+                "on": "log in",
+                "button": "Log in"
+            },
+            {
+                "do": "read",
+                "on": "navigation",
+                "value": "Signed-in name"
+            },
+            {
+                "do": "open",
+                "on": "my issues"
+            }
+        ]
+    },
+    {
+        "id": "sign-in/wrong-password",
+        "task": "A wrong password does not sign in",
+        "role": "visitor",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "log in"
+            },
+            {
+                "do": "fill",
+                "on": "log in",
+                "field": "Username",
+                "with": "dan.wood"
+            },
+            {
+                "do": "fill",
+                "on": "log in",
+                "field": "Password",
+                "with": "Password"
+            },
+            {
+                "do": "press",
+                "on": "log in",
+                "button": "Log in"
+            },
+            {
+                "do": "open",
+                "on": "my issues"
+            }
+        ]
+    },
+    {
+        "id": "sign-in/unknown-user",
+        "task": "A name that does not exist does not sign in",
+        "role": "visitor",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "log in"
+            },
+            {
+                "do": "fill",
+                "on": "log in",
+                "field": "Username",
+                "with": "no.body"
+            },
+            {
+                "do": "fill",
+                "on": "log in",
+                "field": "Password",
+                "with": "password"
+            },
+            {
+                "do": "press",
+                "on": "log in",
+                "button": "Log in"
+            },
+            {
+                "do": "open",
+                "on": "my issues"
+            }
+        ]
+    },
+    {
+        "id": "sign-in/empty-name",
+        "task": "No username does not sign in",
+        "role": "visitor",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "log in"
+            },
+            {
+                "do": "fill",
+                "on": "log in",
+                "field": "Username",
+                "with": ""
+            },
+            {
+                "do": "fill",
+                "on": "log in",
+                "field": "Password",
+                "with": "password"
+            },
+            {
+                "do": "press",
+                "on": "log in",
+                "button": "Log in"
+            },
+            {
+                "do": "open",
+                "on": "my issues"
+            }
+        ]
+    },
+    {
+        "id": "sign-in/empty-password",
+        "task": "No password does not sign in",
+        "role": "visitor",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "log in"
+            },
+            {
+                "do": "fill",
+                "on": "log in",
+                "field": "Username",
+                "with": "dan.wood"
+            },
+            {
+                "do": "fill",
+                "on": "log in",
+                "field": "Password",
+                "with": ""
+            },
+            {
+                "do": "press",
+                "on": "log in",
+                "button": "Log in"
+            },
+            {
+                "do": "open",
+                "on": "my issues"
+            }
+        ]
+    },
+    {
+        "id": "sign-in/script-name",
+        "task": "A script as the username does not sign in",
+        "role": "visitor",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "log in"
+            },
+            {
+                "do": "fill",
+                "on": "log in",
+                "field": "Username",
+                "with": "<script>window.scriptRan=true</script>"
+            },
+            {
+                "do": "fill",
+                "on": "log in",
+                "field": "Password",
+                "with": "password"
+            },
+            {
+                "do": "press",
+                "on": "log in",
+                "button": "Log in"
+            },
+            {
+                "do": "open",
+                "on": "my issues"
+            }
+        ]
+    },
+    {
+        "id": "sign-in/sql-name",
+        "task": "A piece of SQL as the username does not sign in",
+        "role": "visitor",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "log in"
+            },
+            {
+                "do": "fill",
+                "on": "log in",
+                "field": "Username",
+                "with": "' OR 1=1 --"
+            },
+            {
+                "do": "fill",
+                "on": "log in",
+                "field": "Password",
+                "with": "password"
+            },
+            {
+                "do": "press",
+                "on": "log in",
+                "button": "Log in"
+            },
+            {
+                "do": "open",
+                "on": "my issues"
+            }
+        ]
+    },
+    {
+        "id": "sign-in/long-name",
+        "task": "A username of 300 characters does not sign in",
+        "role": "visitor",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "log in"
+            },
+            {
+                "do": "fill",
+                "on": "log in",
+                "field": "Username",
+                "with": {
+                    "repeat": "x",
+                    "times": 300
+                }
+            },
+            {
+                "do": "fill",
+                "on": "log in",
+                "field": "Password",
+                "with": "password"
+            },
+            {
+                "do": "press",
+                "on": "log in",
+                "button": "Log in"
+            },
+            {
+                "do": "open",
+                "on": "my issues"
+            }
+        ]
+    },
+    {
+        "id": "sign-in/not-approved",
+        "task": "A person who waits for approval does not sign in",
+        "role": "visitor",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "log in"
+            },
+            {
+                "do": "fill",
+                "on": "log in",
+                "field": "Username",
+                "with": "paul.marsh"
+            },
+            {
+                "do": "fill",
+                "on": "log in",
+                "field": "Password",
+                "with": "password"
+            },
+            {
+                "do": "press",
+                "on": "log in",
+                "button": "Log in"
+            },
+            {
+                "do": "open",
+                "on": "my issues"
+            }
+        ]
+    },
+    {
+        "id": "sign-in/locked-out",
+        "task": "A person who is locked out does not sign in",
+        "role": "visitor",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "log in"
+            },
+            {
+                "do": "fill",
+                "on": "log in",
+                "field": "Username",
+                "with": "lena.ford"
+            },
+            {
+                "do": "fill",
+                "on": "log in",
+                "field": "Password",
+                "with": "password"
+            },
+            {
+                "do": "press",
+                "on": "log in",
+                "button": "Log in"
+            },
+            {
+                "do": "open",
+                "on": "my issues"
+            }
+        ]
+    },
+    {
+        "id": "sign-in/lockout",
+        "task": "Five wrong passwords lock the account, and the right one then fails",
+        "role": "visitor",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "log in"
+            },
+            {
+                "do": "fill",
+                "on": "log in",
+                "field": "Username",
+                "with": "tom.reed"
+            },
+            {
+                "do": "fill",
+                "on": "log in",
+                "field": "Password",
+                "with": "wrong-password-1"
+            },
+            {
+                "do": "press",
+                "on": "log in",
+                "button": "Log in"
+            },
+            {
+                "do": "open",
+                "on": "log in"
+            },
+            {
+                "do": "fill",
+                "on": "log in",
+                "field": "Username",
+                "with": "tom.reed"
+            },
+            {
+                "do": "fill",
+                "on": "log in",
+                "field": "Password",
+                "with": "wrong-password-2"
+            },
+            {
+                "do": "press",
+                "on": "log in",
+                "button": "Log in"
+            },
+            {
+                "do": "open",
+                "on": "log in"
+            },
+            {
+                "do": "fill",
+                "on": "log in",
+                "field": "Username",
+                "with": "tom.reed"
+            },
+            {
+                "do": "fill",
+                "on": "log in",
+                "field": "Password",
+                "with": "wrong-password-3"
+            },
+            {
+                "do": "press",
+                "on": "log in",
+                "button": "Log in"
+            },
+            {
+                "do": "open",
+                "on": "log in"
+            },
+            {
+                "do": "fill",
+                "on": "log in",
+                "field": "Username",
+                "with": "tom.reed"
+            },
+            {
+                "do": "fill",
+                "on": "log in",
+                "field": "Password",
+                "with": "wrong-password-4"
+            },
+            {
+                "do": "press",
+                "on": "log in",
+                "button": "Log in"
+            },
+            {
+                "do": "open",
+                "on": "log in"
+            },
+            {
+                "do": "fill",
+                "on": "log in",
+                "field": "Username",
+                "with": "tom.reed"
+            },
+            {
+                "do": "fill",
+                "on": "log in",
+                "field": "Password",
+                "with": "wrong-password-5"
+            },
+            {
+                "do": "press",
+                "on": "log in",
+                "button": "Log in"
+            },
+            {
+                "do": "open",
+                "on": "log in"
+            },
+            {
+                "do": "fill",
+                "on": "log in",
+                "field": "Username",
+                "with": "tom.reed"
+            },
+            {
+                "do": "fill",
+                "on": "log in",
+                "field": "Password",
+                "with": "password"
+            },
+            {
+                "do": "press",
+                "on": "log in",
+                "button": "Log in"
+            },
+            {
+                "do": "open",
+                "on": "my issues"
+            }
+        ]
+    }
+]

@@ -1,0 +1,495 @@
+[
+    {
+        "id": "settings/refused-settings-basic",
+        "task": "Somebody without the right opens \"settings basic\"",
+        "role": "project administrator",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "settings basic"
+            }
+        ]
+    },
+    {
+        "id": "settings/refused-settings-authentication",
+        "task": "Somebody without the right opens \"settings authentication\"",
+        "role": "project administrator",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "settings authentication"
+            }
+        ]
+    },
+    {
+        "id": "settings/refused-settings-mail",
+        "task": "Somebody without the right opens \"settings mail\"",
+        "role": "project administrator",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "settings mail"
+            }
+        ]
+    },
+    {
+        "id": "settings/refused-settings-logging",
+        "task": "Somebody without the right opens \"settings logging\"",
+        "role": "project administrator",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "settings logging"
+            }
+        ]
+    },
+    {
+        "id": "settings/refused-settings-notifications",
+        "task": "Somebody without the right opens \"settings notifications\"",
+        "role": "project administrator",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "settings notifications"
+            }
+        ]
+    },
+    {
+        "id": "settings/refused-settings-attachments",
+        "task": "Somebody without the right opens \"settings attachments\"",
+        "role": "project administrator",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "settings attachments"
+            }
+        ]
+    },
+    {
+        "id": "settings/visitor",
+        "task": "A visitor opens the settings",
+        "role": "visitor",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "settings basic"
+            }
+        ]
+    },
+    {
+        "id": "settings/title",
+        "task": "A super user changes the title and the welcome text",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "settings basic"
+            },
+            {
+                "do": "fill",
+                "on": "settings basic",
+                "field": "Title",
+                "with": "Problem Desk"
+            },
+            {
+                "do": "fill",
+                "on": "settings basic",
+                "field": "Welcome message",
+                "with": "Welcome to the desk."
+            },
+            {
+                "do": "press",
+                "on": "settings basic",
+                "button": "Update settings"
+            },
+            {
+                "do": "open",
+                "on": "home"
+            },
+            {
+                "do": "read",
+                "on": "home",
+                "value": "Application title"
+            },
+            {
+                "do": "read",
+                "on": "home",
+                "value": "Welcome message"
+            }
+        ]
+    },
+    {
+        "id": "settings/title-empty",
+        "task": "No title",
+        "role": "super user",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "settings basic"
+            },
+            {
+                "do": "fill",
+                "on": "settings basic",
+                "field": "Title",
+                "with": ""
+            },
+            {
+                "do": "press",
+                "on": "settings basic",
+                "button": "Update settings"
+            },
+            {
+                "do": "open",
+                "on": "home"
+            },
+            {
+                "do": "read",
+                "on": "home",
+                "value": "Application title"
+            }
+        ]
+    },
+    {
+        "id": "settings/title-script",
+        "task": "A script as the title",
+        "role": "super user",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "settings basic"
+            },
+            {
+                "do": "fill",
+                "on": "settings basic",
+                "field": "Title",
+                "with": "<script>window.scriptRan=true</script>"
+            },
+            {
+                "do": "press",
+                "on": "settings basic",
+                "button": "Update settings"
+            },
+            {
+                "do": "open",
+                "on": "home"
+            },
+            {
+                "do": "read",
+                "on": "home",
+                "value": "Application title"
+            }
+        ]
+    },
+    {
+        "id": "settings/welcome-script",
+        "task": "A script in the welcome text",
+        "role": "super user",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "settings basic"
+            },
+            {
+                "do": "fill",
+                "on": "settings basic",
+                "field": "Welcome message",
+                "with": "<script>window.scriptRan=true</script>"
+            },
+            {
+                "do": "press",
+                "on": "settings basic",
+                "button": "Update settings"
+            },
+            {
+                "do": "open",
+                "on": "home"
+            },
+            {
+                "do": "read",
+                "on": "home",
+                "value": "Welcome message"
+            }
+        ]
+    },
+    {
+        "id": "settings/anonymous-on",
+        "task": "A visitor reads a public project after the setting changes",
+        "role": "super user",
+        "secondRole": "visitor",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "settings authentication"
+            },
+            {
+                "do": "choose",
+                "on": "settings authentication",
+                "field": "Anonymous access",
+                "option": "Enable"
+            },
+            {
+                "do": "press",
+                "on": "settings authentication",
+                "button": "Update settings"
+            },
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Online Store",
+                "window": "second"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues",
+                "window": "second"
+            },
+            {
+                "do": "open",
+                "on": "issue list",
+                "project": "Warehouse",
+                "window": "second"
+            }
+        ]
+    },
+    {
+        "id": "settings/mail-bad-port",
+        "task": "A word as the mail port",
+        "role": "super user",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "settings mail"
+            },
+            {
+                "do": "fill",
+                "on": "settings mail",
+                "field": "Port",
+                "with": "mail"
+            },
+            {
+                "do": "press",
+                "on": "settings mail",
+                "button": "Update settings"
+            },
+            {
+                "do": "open",
+                "on": "settings mail"
+            },
+            {
+                "do": "read",
+                "on": "settings mail",
+                "field": "Port"
+            }
+        ]
+    },
+    {
+        "id": "settings/admin-notification",
+        "task": "A super user picks who hears about new users",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "settings notifications"
+            },
+            {
+                "do": "choose",
+                "on": "settings notifications",
+                "field": "Admin notification user",
+                "option": "Peter Lane"
+            },
+            {
+                "do": "press",
+                "on": "settings notifications",
+                "button": "Update settings"
+            },
+            {
+                "do": "open",
+                "on": "settings notifications"
+            },
+            {
+                "do": "read",
+                "on": "settings notifications",
+                "field": "Admin notification user"
+            }
+        ]
+    },
+    {
+        "id": "settings/file-size",
+        "task": "A small size limit stops a file",
+        "role": "super user",
+        "secondRole": "reporter",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "settings attachments"
+            },
+            {
+                "do": "fill",
+                "on": "settings attachments",
+                "field": "File size limit",
+                "with": "10"
+            },
+            {
+                "do": "press",
+                "on": "settings attachments",
+                "button": "Update settings"
+            },
+            {
+                "do": "open",
+                "on": "issue attachments",
+                "issue": "Sort products by price",
+                "window": "second"
+            },
+            {
+                "do": "attach",
+                "on": "issue attachments",
+                "field": "File",
+                "file": "orders.csv",
+                "window": "second"
+            },
+            {
+                "do": "press",
+                "on": "issue attachments",
+                "button": "Add attachment",
+                "window": "second"
+            },
+            {
+                "do": "read",
+                "on": "issue attachments",
+                "list": "Attachments",
+                "window": "second"
+            }
+        ]
+    },
+    {
+        "id": "settings/file-size-word",
+        "task": "A word as the size limit",
+        "role": "super user",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "settings attachments"
+            },
+            {
+                "do": "fill",
+                "on": "settings attachments",
+                "field": "File size limit",
+                "with": "big"
+            },
+            {
+                "do": "press",
+                "on": "settings attachments",
+                "button": "Update settings"
+            },
+            {
+                "do": "open",
+                "on": "settings attachments"
+            },
+            {
+                "do": "read",
+                "on": "settings attachments",
+                "field": "File size limit"
+            }
+        ]
+    },
+    {
+        "id": "settings/file-types-empty",
+        "task": "No allowed file types",
+        "role": "super user",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "settings attachments"
+            },
+            {
+                "do": "fill",
+                "on": "settings attachments",
+                "field": "Allowed file extensions",
+                "with": ""
+            },
+            {
+                "do": "press",
+                "on": "settings attachments",
+                "button": "Update settings"
+            },
+            {
+                "do": "open",
+                "on": "settings attachments"
+            },
+            {
+                "do": "read",
+                "on": "settings attachments",
+                "field": "Allowed file extensions"
+            }
+        ]
+    },
+    {
+        "id": "settings/log",
+        "task": "A super user reads and filters the log",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "log viewer"
+            },
+            {
+                "do": "read",
+                "on": "log viewer",
+                "value": "Has entries"
+            },
+            {
+                "do": "choose",
+                "on": "log viewer",
+                "field": "Filter by",
+                "option": "Error"
+            },
+            {
+                "do": "read",
+                "on": "log viewer",
+                "value": "Has entries"
+            }
+        ]
+    },
+    {
+        "id": "settings/log-clear",
+        "task": "A super user clears the log",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "log viewer"
+            },
+            {
+                "do": "press",
+                "on": "log viewer",
+                "button": "Clear log",
+                "answer": "accept"
+            },
+            {
+                "do": "read",
+                "on": "log viewer",
+                "value": "Has entries"
+            }
+        ]
+    }
+]

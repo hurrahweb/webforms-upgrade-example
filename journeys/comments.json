@@ -1,0 +1,321 @@
+[
+    {
+        "id": "comments/edit-own",
+        "task": "A developer edits their own comment",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue comments",
+                "issue": "Cart total is wrong after a coupon"
+            },
+            {
+                "do": "press",
+                "on": "issue comments",
+                "list": "Comments",
+                "row": {
+                    "Comment": "Found it. The total is cached before the coupon applies."
+                },
+                "button": "Edit"
+            },
+            {
+                "do": "fill",
+                "on": "issue comments",
+                "field": "Edited comment",
+                "with": "The total is cached too early."
+            },
+            {
+                "do": "press",
+                "on": "issue comments",
+                "button": "Save edited comment"
+            },
+            {
+                "do": "read",
+                "on": "issue comments",
+                "list": "Comments"
+            }
+        ]
+    },
+    {
+        "id": "comments/edit-other",
+        "task": "A project administrator edits the comment of another person",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue comments",
+                "issue": "Cart total is wrong after a coupon"
+            },
+            {
+                "do": "press",
+                "on": "issue comments",
+                "list": "Comments",
+                "row": {
+                    "Comment": "Found it. The total is cached before the coupon applies."
+                },
+                "button": "Edit"
+            },
+            {
+                "do": "fill",
+                "on": "issue comments",
+                "field": "Edited comment",
+                "with": "Edited by the administrator."
+            },
+            {
+                "do": "press",
+                "on": "issue comments",
+                "button": "Save edited comment"
+            },
+            {
+                "do": "read",
+                "on": "issue comments",
+                "list": "Comments"
+            }
+        ]
+    },
+    {
+        "id": "comments/edit-other-refused",
+        "task": "A developer cannot edit the comment of another person",
+        "role": "developer",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue comments",
+                "issue": "Cart total is wrong after a coupon"
+            },
+            {
+                "do": "read button",
+                "on": "issue comments",
+                "list": "Comments",
+                "row": {
+                    "Comment": "A customer called about this again today."
+                },
+                "button": "Edit"
+            }
+        ]
+    },
+    {
+        "id": "comments/edit-empty",
+        "task": "A developer removes the text of a comment",
+        "role": "developer",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue comments",
+                "issue": "Cart total is wrong after a coupon"
+            },
+            {
+                "do": "press",
+                "on": "issue comments",
+                "list": "Comments",
+                "row": {
+                    "Comment": "Found it. The total is cached before the coupon applies."
+                },
+                "button": "Edit"
+            },
+            {
+                "do": "fill",
+                "on": "issue comments",
+                "field": "Edited comment",
+                "with": ""
+            },
+            {
+                "do": "press",
+                "on": "issue comments",
+                "button": "Save edited comment"
+            },
+            {
+                "do": "read",
+                "on": "issue comments",
+                "list": "Comments"
+            }
+        ]
+    },
+    {
+        "id": "comments/edit-script",
+        "task": "A reporter edits a script into a comment",
+        "role": "reporter",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue comments",
+                "issue": "Cart total is wrong after a coupon"
+            },
+            {
+                "do": "press",
+                "on": "issue comments",
+                "list": "Comments",
+                "row": {
+                    "Comment": "A customer called about this again today."
+                },
+                "button": "Edit"
+            },
+            {
+                "do": "fill",
+                "on": "issue comments",
+                "field": "Edited comment",
+                "with": "<script>window.scriptRan=true</script>"
+            },
+            {
+                "do": "press",
+                "on": "issue comments",
+                "button": "Save edited comment"
+            },
+            {
+                "do": "read",
+                "on": "issue comments",
+                "list": "Comments"
+            }
+        ]
+    },
+    {
+        "id": "comments/delete-super-user",
+        "task": "A super user deletes a comment",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue comments",
+                "issue": "Cart total is wrong after a coupon"
+            },
+            {
+                "do": "press",
+                "on": "issue comments",
+                "list": "Comments",
+                "row": {
+                    "Comment": "A customer called about this again today."
+                },
+                "button": "Delete",
+                "answer": "accept"
+            },
+            {
+                "do": "read",
+                "on": "issue comments",
+                "list": "Comments"
+            }
+        ]
+    },
+    {
+        "id": "comments/delete-project-administrator",
+        "task": "A project administrator deletes a comment",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue comments",
+                "issue": "Cart total is wrong after a coupon"
+            },
+            {
+                "do": "press",
+                "on": "issue comments",
+                "list": "Comments",
+                "row": {
+                    "Comment": "A customer called about this again today."
+                },
+                "button": "Delete",
+                "answer": "accept"
+            },
+            {
+                "do": "read",
+                "on": "issue comments",
+                "list": "Comments"
+            }
+        ]
+    },
+    {
+        "id": "comments/delete-decline",
+        "task": "A project administrator decides not to delete a comment",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue comments",
+                "issue": "Cart total is wrong after a coupon"
+            },
+            {
+                "do": "press",
+                "on": "issue comments",
+                "list": "Comments",
+                "row": {
+                    "Comment": "A customer called about this again today."
+                },
+                "button": "Delete",
+                "answer": "decline"
+            },
+            {
+                "do": "read",
+                "on": "issue comments",
+                "list": "Comments"
+            }
+        ]
+    },
+    {
+        "id": "comments/deleted-while-editing",
+        "task": "A developer saves a comment that somebody deleted",
+        "role": "developer",
+        "secondRole": "project administrator",
+        "kind": "stale",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue comments",
+                "issue": "Cart total is wrong after a coupon"
+            },
+            {
+                "do": "press",
+                "on": "issue comments",
+                "list": "Comments",
+                "row": {
+                    "Comment": "Found it. The total is cached before the coupon applies."
+                },
+                "button": "Edit"
+            },
+            {
+                "do": "fill",
+                "on": "issue comments",
+                "field": "Edited comment",
+                "with": "Too late"
+            },
+            {
+                "do": "open",
+                "on": "issue comments",
+                "issue": "Cart total is wrong after a coupon",
+                "window": "second"
+            },
+            {
+                "do": "press",
+                "on": "issue comments",
+                "list": "Comments",
+                "row": {
+                    "Comment": "Found it. The total is cached before the coupon applies."
+                },
+                "button": "Delete",
+                "answer": "accept",
+                "window": "second"
+            },
+            {
+                "do": "press",
+                "on": "issue comments",
+                "button": "Save edited comment"
+            },
+            {
+                "do": "open",
+                "on": "issue comments",
+                "issue": "Cart total is wrong after a coupon"
+            },
+            {
+                "do": "read",
+                "on": "issue comments",
+                "list": "Comments"
+            }
+        ]
+    }
+]

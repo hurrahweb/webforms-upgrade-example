@@ -1,0 +1,511 @@
+[
+    {
+        "id": "view-issue/all-values",
+        "task": "A reader reads every value of an issue",
+        "role": "read only",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Cart total is wrong after a coupon"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "value": "Id"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "value": "Title"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "value": "Description"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "value": "Votes"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "value": "Created by"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "value": "Created on"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "value": "Updated by"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "value": "Updated on"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "value": "Time logged"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "Status"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "Priority"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "Due date"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "Estimation"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "Percent complete"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "custom: Browser"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "custom: Tester"
+            }
+        ]
+    },
+    {
+        "id": "view-issue/private-super-user",
+        "task": "A super user opens a private issue",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Customer list is visible in the page source"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "value": "Title"
+            }
+        ]
+    },
+    {
+        "id": "view-issue/private-project-administrator",
+        "task": "A project administrator opens a private issue",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Customer list is visible in the page source"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "value": "Title"
+            }
+        ]
+    },
+    {
+        "id": "view-issue/private-read-only",
+        "task": "A read only opens a private issue of other people",
+        "role": "read only",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Customer list is visible in the page source"
+            }
+        ]
+    },
+    {
+        "id": "view-issue/private-reporter",
+        "task": "A reporter opens a private issue of other people",
+        "role": "reporter",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Customer list is visible in the page source"
+            }
+        ]
+    },
+    {
+        "id": "view-issue/private-developer",
+        "task": "A developer opens a private issue of other people",
+        "role": "developer",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Customer list is visible in the page source"
+            }
+        ]
+    },
+    {
+        "id": "view-issue/private-visitor",
+        "task": "A visitor opens a private issue of other people",
+        "role": "visitor",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Customer list is visible in the page source"
+            }
+        ]
+    },
+    {
+        "id": "view-issue/private-creator",
+        "task": "The creator opens their private issue",
+        "role": "quality assurance",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Customer list is visible in the page source"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "value": "Title"
+            }
+        ]
+    },
+    {
+        "id": "view-issue/private-project-super-user",
+        "task": "A super user opens an issue in a private project",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Stock count is off by one box"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "value": "Title"
+            }
+        ]
+    },
+    {
+        "id": "view-issue/private-project-project-administrator",
+        "task": "A project administrator opens an issue in a private project without them",
+        "role": "project administrator",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Stock count is off by one box"
+            }
+        ]
+    },
+    {
+        "id": "view-issue/private-project-read-only",
+        "task": "A read only opens an issue in a private project without them",
+        "role": "read only",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Stock count is off by one box"
+            }
+        ]
+    },
+    {
+        "id": "view-issue/private-project-quality-assurance",
+        "task": "A quality assurance opens an issue in a private project without them",
+        "role": "quality assurance",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Stock count is off by one box"
+            }
+        ]
+    },
+    {
+        "id": "view-issue/private-project-visitor",
+        "task": "A visitor opens an issue in a private project without them",
+        "role": "visitor",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Stock count is off by one box"
+            }
+        ]
+    },
+    {
+        "id": "view-issue/deleted",
+        "task": "A project administrator opens a deleted issue",
+        "role": "project administrator",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Test order from the training day"
+            }
+        ]
+    },
+    {
+        "id": "view-issue/missing",
+        "task": "An issue that does not exist",
+        "role": "developer",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": {
+                    "missing": true
+                }
+            }
+        ]
+    },
+    {
+        "id": "view-issue/bad-id-word",
+        "task": "The issue page with \"abc\" as the number",
+        "role": "developer",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": {
+                    "badId": "abc"
+                }
+            }
+        ]
+    },
+    {
+        "id": "view-issue/bad-id-negative",
+        "task": "The issue page with \"-1\" as the number",
+        "role": "developer",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": {
+                    "badId": "-1"
+                }
+            }
+        ]
+    },
+    {
+        "id": "view-issue/bad-id-large",
+        "task": "The issue page with \"99999999999\" as the number",
+        "role": "developer",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": {
+                    "badId": "99999999999"
+                }
+            }
+        ]
+    },
+    {
+        "id": "view-issue/bad-id-sql",
+        "task": "The issue page with \"1 OR 1=1\" as the number",
+        "role": "developer",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": {
+                    "badId": "1 OR 1=1"
+                }
+            }
+        ]
+    },
+    {
+        "id": "view-issue/symbols",
+        "task": "A title with accents and quotation marks shows correctly",
+        "role": "reporter",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Search ignores accents in \"café\" & \"crème\""
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "value": "Title"
+            }
+        ]
+    },
+    {
+        "id": "view-issue/almost-empty",
+        "task": "An issue with no values shows correctly",
+        "role": "quality assurance",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "No details yet"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "Status"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "Priority"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "Assigned to"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "Due date"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "value": "Description"
+            }
+        ]
+    },
+    {
+        "id": "view-issue/visitor-anonymous-access",
+        "task": "A visitor reads an issue while anonymous access is on",
+        "role": "visitor",
+        "secondRole": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "settings authentication",
+                "window": "second"
+            },
+            {
+                "do": "choose",
+                "on": "settings authentication",
+                "field": "Anonymous access",
+                "option": "Enable",
+                "window": "second"
+            },
+            {
+                "do": "press",
+                "on": "settings authentication",
+                "button": "Update settings",
+                "window": "second"
+            },
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Product photos load slowly"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "value": "Title"
+            },
+            {
+                "do": "read button",
+                "on": "issue",
+                "button": "Save"
+            }
+        ]
+    },
+    {
+        "id": "view-issue/no-history",
+        "task": "A tester reads an empty history",
+        "role": "quality assurance",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue history",
+                "issue": "Show stock on the product page"
+            },
+            {
+                "do": "read",
+                "on": "issue history",
+                "value": "Empty text"
+            }
+        ]
+    },
+    {
+        "id": "view-issue/revisions",
+        "task": "A developer reads the revisions of an issue",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue revisions",
+                "issue": "Cart total is wrong after a coupon"
+            },
+            {
+                "do": "read",
+                "on": "issue revisions",
+                "list": "Revisions"
+            }
+        ]
+    },
+    {
+        "id": "view-issue/no-revisions",
+        "task": "A reporter reads an empty revision list",
+        "role": "reporter",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue revisions",
+                "issue": "Payment page times out"
+            },
+            {
+                "do": "read",
+                "on": "issue revisions",
+                "value": "Empty text"
+            }
+        ]
+    }
+]

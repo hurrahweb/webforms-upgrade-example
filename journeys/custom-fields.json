@@ -1,0 +1,745 @@
+[
+    {
+        "id": "custom-fields/add-text-string",
+        "task": "A project administrator adds a custom field: Text, String",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project custom fields",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "project custom fields",
+                "field": "Name",
+                "with": "Extra"
+            },
+            {
+                "do": "choose",
+                "on": "project custom fields",
+                "field": "Field type",
+                "option": "Text"
+            },
+            {
+                "do": "choose",
+                "on": "project custom fields",
+                "field": "Data type",
+                "option": "String"
+            },
+            {
+                "do": "press",
+                "on": "project custom fields",
+                "button": "Add custom field"
+            },
+            {
+                "do": "read",
+                "on": "project custom fields",
+                "list": "Custom fields"
+            }
+        ]
+    },
+    {
+        "id": "custom-fields/add-text-currency",
+        "task": "A project administrator adds a custom field: Text, Currency",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project custom fields",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "project custom fields",
+                "field": "Name",
+                "with": "Extra"
+            },
+            {
+                "do": "choose",
+                "on": "project custom fields",
+                "field": "Field type",
+                "option": "Text"
+            },
+            {
+                "do": "choose",
+                "on": "project custom fields",
+                "field": "Data type",
+                "option": "Currency"
+            },
+            {
+                "do": "press",
+                "on": "project custom fields",
+                "button": "Add custom field"
+            },
+            {
+                "do": "read",
+                "on": "project custom fields",
+                "list": "Custom fields"
+            }
+        ]
+    },
+    {
+        "id": "custom-fields/add-text-double",
+        "task": "A project administrator adds a custom field: Text, Double",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project custom fields",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "project custom fields",
+                "field": "Name",
+                "with": "Extra"
+            },
+            {
+                "do": "choose",
+                "on": "project custom fields",
+                "field": "Field type",
+                "option": "Text"
+            },
+            {
+                "do": "choose",
+                "on": "project custom fields",
+                "field": "Data type",
+                "option": "Double"
+            },
+            {
+                "do": "press",
+                "on": "project custom fields",
+                "button": "Add custom field"
+            },
+            {
+                "do": "read",
+                "on": "project custom fields",
+                "list": "Custom fields"
+            }
+        ]
+    },
+    {
+        "id": "custom-fields/add-drop-down-list-string",
+        "task": "A project administrator adds a custom field: Drop Down List, String",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project custom fields",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "project custom fields",
+                "field": "Name",
+                "with": "Extra"
+            },
+            {
+                "do": "choose",
+                "on": "project custom fields",
+                "field": "Field type",
+                "option": "Drop Down List"
+            },
+            {
+                "do": "choose",
+                "on": "project custom fields",
+                "field": "Data type",
+                "option": "String"
+            },
+            {
+                "do": "press",
+                "on": "project custom fields",
+                "button": "Add custom field"
+            },
+            {
+                "do": "read",
+                "on": "project custom fields",
+                "list": "Custom fields"
+            }
+        ]
+    },
+    {
+        "id": "custom-fields/add-date-date",
+        "task": "A project administrator adds a custom field: Date, Date",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project custom fields",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "project custom fields",
+                "field": "Name",
+                "with": "Extra"
+            },
+            {
+                "do": "choose",
+                "on": "project custom fields",
+                "field": "Field type",
+                "option": "Date"
+            },
+            {
+                "do": "choose",
+                "on": "project custom fields",
+                "field": "Data type",
+                "option": "Date"
+            },
+            {
+                "do": "press",
+                "on": "project custom fields",
+                "button": "Add custom field"
+            },
+            {
+                "do": "read",
+                "on": "project custom fields",
+                "list": "Custom fields"
+            }
+        ]
+    },
+    {
+        "id": "custom-fields/add-rich-text-string",
+        "task": "A project administrator adds a custom field: Rich Text, String",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project custom fields",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "project custom fields",
+                "field": "Name",
+                "with": "Extra"
+            },
+            {
+                "do": "choose",
+                "on": "project custom fields",
+                "field": "Field type",
+                "option": "Rich Text"
+            },
+            {
+                "do": "choose",
+                "on": "project custom fields",
+                "field": "Data type",
+                "option": "String"
+            },
+            {
+                "do": "press",
+                "on": "project custom fields",
+                "button": "Add custom field"
+            },
+            {
+                "do": "read",
+                "on": "project custom fields",
+                "list": "Custom fields"
+            }
+        ]
+    },
+    {
+        "id": "custom-fields/add-yes-no-string",
+        "task": "A project administrator adds a custom field: Yes / No, String",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project custom fields",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "project custom fields",
+                "field": "Name",
+                "with": "Extra"
+            },
+            {
+                "do": "choose",
+                "on": "project custom fields",
+                "field": "Field type",
+                "option": "Yes / No"
+            },
+            {
+                "do": "choose",
+                "on": "project custom fields",
+                "field": "Data type",
+                "option": "String"
+            },
+            {
+                "do": "press",
+                "on": "project custom fields",
+                "button": "Add custom field"
+            },
+            {
+                "do": "read",
+                "on": "project custom fields",
+                "list": "Custom fields"
+            }
+        ]
+    },
+    {
+        "id": "custom-fields/add-user-list-string",
+        "task": "A project administrator adds a custom field: User List, String",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project custom fields",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "project custom fields",
+                "field": "Name",
+                "with": "Extra"
+            },
+            {
+                "do": "choose",
+                "on": "project custom fields",
+                "field": "Field type",
+                "option": "User List"
+            },
+            {
+                "do": "choose",
+                "on": "project custom fields",
+                "field": "Data type",
+                "option": "String"
+            },
+            {
+                "do": "press",
+                "on": "project custom fields",
+                "button": "Add custom field"
+            },
+            {
+                "do": "read",
+                "on": "project custom fields",
+                "list": "Custom fields"
+            }
+        ]
+    },
+    {
+        "id": "custom-fields/add-required",
+        "task": "A new required field stops an issue without it",
+        "role": "project administrator",
+        "secondRole": "reporter",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project custom fields",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "project custom fields",
+                "field": "Name",
+                "with": "Region"
+            },
+            {
+                "do": "choose",
+                "on": "project custom fields",
+                "field": "Field type",
+                "option": "Text"
+            },
+            {
+                "do": "choose",
+                "on": "project custom fields",
+                "field": "Data type",
+                "option": "String"
+            },
+            {
+                "do": "tick",
+                "on": "project custom fields",
+                "field": "Required",
+                "to": true
+            },
+            {
+                "do": "press",
+                "on": "project custom fields",
+                "button": "Add custom field"
+            },
+            {
+                "do": "open",
+                "on": "new issue",
+                "project": "Online Store",
+                "window": "second"
+            },
+            {
+                "do": "fill",
+                "on": "new issue",
+                "field": "Title",
+                "with": "No region",
+                "window": "second"
+            },
+            {
+                "do": "press",
+                "on": "new issue",
+                "button": "Save",
+                "window": "second"
+            }
+        ]
+    },
+    {
+        "id": "custom-fields/no-name",
+        "task": "No name for a custom field",
+        "role": "project administrator",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project custom fields",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "project custom fields",
+                "field": "Name",
+                "with": ""
+            },
+            {
+                "do": "choose",
+                "on": "project custom fields",
+                "field": "Field type",
+                "option": "Text"
+            },
+            {
+                "do": "choose",
+                "on": "project custom fields",
+                "field": "Data type",
+                "option": "String"
+            },
+            {
+                "do": "press",
+                "on": "project custom fields",
+                "button": "Add custom field"
+            },
+            {
+                "do": "read",
+                "on": "project custom fields",
+                "list": "Custom fields"
+            }
+        ]
+    },
+    {
+        "id": "custom-fields/same-name",
+        "task": "A name that is in use for a custom field",
+        "role": "project administrator",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project custom fields",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "project custom fields",
+                "field": "Name",
+                "with": "Browser"
+            },
+            {
+                "do": "choose",
+                "on": "project custom fields",
+                "field": "Field type",
+                "option": "Text"
+            },
+            {
+                "do": "choose",
+                "on": "project custom fields",
+                "field": "Data type",
+                "option": "String"
+            },
+            {
+                "do": "press",
+                "on": "project custom fields",
+                "button": "Add custom field"
+            },
+            {
+                "do": "read",
+                "on": "project custom fields",
+                "list": "Custom fields"
+            }
+        ]
+    },
+    {
+        "id": "custom-fields/script-name",
+        "task": "A script as the name for a custom field",
+        "role": "project administrator",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project custom fields",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "project custom fields",
+                "field": "Name",
+                "with": "<script>window.scriptRan=true</script>"
+            },
+            {
+                "do": "choose",
+                "on": "project custom fields",
+                "field": "Field type",
+                "option": "Text"
+            },
+            {
+                "do": "choose",
+                "on": "project custom fields",
+                "field": "Data type",
+                "option": "String"
+            },
+            {
+                "do": "press",
+                "on": "project custom fields",
+                "button": "Add custom field"
+            },
+            {
+                "do": "read",
+                "on": "project custom fields",
+                "list": "Custom fields"
+            }
+        ]
+    },
+    {
+        "id": "custom-fields/symbols-name",
+        "task": "A name with symbols for a custom field",
+        "role": "project administrator",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project custom fields",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "project custom fields",
+                "field": "Name",
+                "with": "O'Neil & [sons]"
+            },
+            {
+                "do": "choose",
+                "on": "project custom fields",
+                "field": "Field type",
+                "option": "Text"
+            },
+            {
+                "do": "choose",
+                "on": "project custom fields",
+                "field": "Data type",
+                "option": "String"
+            },
+            {
+                "do": "press",
+                "on": "project custom fields",
+                "button": "Add custom field"
+            },
+            {
+                "do": "read",
+                "on": "project custom fields",
+                "list": "Custom fields"
+            }
+        ]
+    },
+    {
+        "id": "custom-fields/long-name",
+        "task": "A name of 100 characters for a custom field",
+        "role": "project administrator",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project custom fields",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "project custom fields",
+                "field": "Name",
+                "with": {
+                    "repeat": "x",
+                    "times": 100
+                }
+            },
+            {
+                "do": "choose",
+                "on": "project custom fields",
+                "field": "Field type",
+                "option": "Text"
+            },
+            {
+                "do": "choose",
+                "on": "project custom fields",
+                "field": "Data type",
+                "option": "String"
+            },
+            {
+                "do": "press",
+                "on": "project custom fields",
+                "button": "Add custom field"
+            },
+            {
+                "do": "read",
+                "on": "project custom fields",
+                "list": "Custom fields"
+            }
+        ]
+    },
+    {
+        "id": "custom-fields/rename",
+        "task": "A project administrator renames a custom field",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project custom fields",
+                "project": "Online Store"
+            },
+            {
+                "do": "press",
+                "on": "project custom fields",
+                "list": "Custom fields",
+                "row": {
+                    "Field": "Order number"
+                },
+                "button": "Edit"
+            },
+            {
+                "do": "fill",
+                "on": "project custom fields",
+                "field": "Edited name",
+                "with": "Order"
+            },
+            {
+                "do": "press",
+                "on": "project custom fields",
+                "list": "Custom fields",
+                "row": {
+                    "Field": "Order number"
+                },
+                "button": "Save row"
+            },
+            {
+                "do": "read",
+                "on": "project custom fields",
+                "list": "Custom fields"
+            },
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Cart total is wrong after a coupon"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "field": "custom: Order"
+            }
+        ]
+    },
+    {
+        "id": "custom-fields/option-add",
+        "task": "A project administrator adds an option",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project custom fields",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "project custom fields",
+                "field": "Option name",
+                "with": "Opera"
+            },
+            {
+                "do": "fill",
+                "on": "project custom fields",
+                "field": "Option value",
+                "with": "Opera"
+            },
+            {
+                "do": "press",
+                "on": "project custom fields",
+                "button": "Add option"
+            },
+            {
+                "do": "read",
+                "on": "project custom fields",
+                "list": "Options"
+            },
+            {
+                "do": "open",
+                "on": "new issue",
+                "project": "Online Store"
+            },
+            {
+                "do": "read options",
+                "on": "new issue",
+                "field": "custom: Browser"
+            }
+        ]
+    },
+    {
+        "id": "custom-fields/option-empty",
+        "task": "An option without a name",
+        "role": "project administrator",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project custom fields",
+                "project": "Online Store"
+            },
+            {
+                "do": "fill",
+                "on": "project custom fields",
+                "field": "Option name",
+                "with": ""
+            },
+            {
+                "do": "fill",
+                "on": "project custom fields",
+                "field": "Option value",
+                "with": ""
+            },
+            {
+                "do": "press",
+                "on": "project custom fields",
+                "button": "Add option"
+            },
+            {
+                "do": "read",
+                "on": "project custom fields",
+                "list": "Options"
+            }
+        ]
+    },
+    {
+        "id": "custom-fields/refused",
+        "task": "A developer opens the custom field page",
+        "role": "developer",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "project custom fields",
+                "project": "Online Store"
+            }
+        ]
+    }
+]

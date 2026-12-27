@@ -1,0 +1,2450 @@
+[
+    {
+        "id": "queries/by-status",
+        "task": "A developer looks for Status EQUALS New",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "query",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Field",
+                "clause": 1,
+                "option": "Status"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Comparison",
+                "clause": 1,
+                "option": "EQUALS"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Value",
+                "clause": 1,
+                "option": "New"
+            },
+            {
+                "do": "fill",
+                "on": "query",
+                "field": "Query name",
+                "with": "Not saved"
+            },
+            {
+                "do": "press",
+                "on": "query",
+                "button": "Perform query"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "value": "Row summary"
+            }
+        ]
+    },
+    {
+        "id": "queries/by-priority",
+        "task": "A developer looks for Priority NOT EQUALS Low",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "query",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Field",
+                "clause": 1,
+                "option": "Priority"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Comparison",
+                "clause": 1,
+                "option": "NOT EQUALS"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Value",
+                "clause": 1,
+                "option": "Low"
+            },
+            {
+                "do": "fill",
+                "on": "query",
+                "field": "Query name",
+                "with": "Not saved"
+            },
+            {
+                "do": "press",
+                "on": "query",
+                "button": "Perform query"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "value": "Row summary"
+            }
+        ]
+    },
+    {
+        "id": "queries/by-category",
+        "task": "A developer looks for Category EQUALS Cart",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "query",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Field",
+                "clause": 1,
+                "option": "Category"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Comparison",
+                "clause": 1,
+                "option": "EQUALS"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Value",
+                "clause": 1,
+                "option": "Cart"
+            },
+            {
+                "do": "fill",
+                "on": "query",
+                "field": "Query name",
+                "with": "Not saved"
+            },
+            {
+                "do": "press",
+                "on": "query",
+                "button": "Perform query"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "value": "Row summary"
+            }
+        ]
+    },
+    {
+        "id": "queries/by-milestone",
+        "task": "A developer looks for Milestone EQUALS 1.1",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "query",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Field",
+                "clause": 1,
+                "option": "Milestone"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Comparison",
+                "clause": 1,
+                "option": "EQUALS"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Value",
+                "clause": 1,
+                "option": "1.1"
+            },
+            {
+                "do": "fill",
+                "on": "query",
+                "field": "Query name",
+                "with": "Not saved"
+            },
+            {
+                "do": "press",
+                "on": "query",
+                "button": "Perform query"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "value": "Row summary"
+            }
+        ]
+    },
+    {
+        "id": "queries/by-type",
+        "task": "A developer looks for Type EQUALS Feature",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "query",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Field",
+                "clause": 1,
+                "option": "Type"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Comparison",
+                "clause": 1,
+                "option": "EQUALS"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Value",
+                "clause": 1,
+                "option": "Feature"
+            },
+            {
+                "do": "fill",
+                "on": "query",
+                "field": "Query name",
+                "with": "Not saved"
+            },
+            {
+                "do": "press",
+                "on": "query",
+                "button": "Perform query"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "value": "Row summary"
+            }
+        ]
+    },
+    {
+        "id": "queries/by-assigned",
+        "task": "A developer looks for Assigned EQUALS Eva Stone",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "query",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Field",
+                "clause": 1,
+                "option": "Assigned"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Comparison",
+                "clause": 1,
+                "option": "EQUALS"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Value",
+                "clause": 1,
+                "option": "Eva Stone"
+            },
+            {
+                "do": "fill",
+                "on": "query",
+                "field": "Query name",
+                "with": "Not saved"
+            },
+            {
+                "do": "press",
+                "on": "query",
+                "button": "Perform query"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "value": "Row summary"
+            }
+        ]
+    },
+    {
+        "id": "queries/by-creator",
+        "task": "A developer looks for Creator EQUALS Uma Price",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "query",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Field",
+                "clause": 1,
+                "option": "Creator"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Comparison",
+                "clause": 1,
+                "option": "EQUALS"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Value",
+                "clause": 1,
+                "option": "Uma Price"
+            },
+            {
+                "do": "fill",
+                "on": "query",
+                "field": "Query name",
+                "with": "Not saved"
+            },
+            {
+                "do": "press",
+                "on": "query",
+                "button": "Perform query"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "value": "Row summary"
+            }
+        ]
+    },
+    {
+        "id": "queries/by-title",
+        "task": "A developer looks for Title LIKE %cart%",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "query",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Field",
+                "clause": 1,
+                "option": "Title"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Comparison",
+                "clause": 1,
+                "option": "LIKE"
+            },
+            {
+                "do": "fill",
+                "on": "query",
+                "field": "Value",
+                "clause": 1,
+                "with": "%cart%"
+            },
+            {
+                "do": "fill",
+                "on": "query",
+                "field": "Query name",
+                "with": "Not saved"
+            },
+            {
+                "do": "press",
+                "on": "query",
+                "button": "Perform query"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "value": "Row summary"
+            }
+        ]
+    },
+    {
+        "id": "queries/by-description",
+        "task": "A developer looks for Description LIKE %phone%",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "query",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Field",
+                "clause": 1,
+                "option": "Description"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Comparison",
+                "clause": 1,
+                "option": "LIKE"
+            },
+            {
+                "do": "fill",
+                "on": "query",
+                "field": "Value",
+                "clause": 1,
+                "with": "%phone%"
+            },
+            {
+                "do": "fill",
+                "on": "query",
+                "field": "Query name",
+                "with": "Not saved"
+            },
+            {
+                "do": "press",
+                "on": "query",
+                "button": "Perform query"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "value": "Row summary"
+            }
+        ]
+    },
+    {
+        "id": "queries/by-votes",
+        "task": "A developer looks for Votes GREATER THAN 0",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "query",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Field",
+                "clause": 1,
+                "option": "Votes"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Comparison",
+                "clause": 1,
+                "option": "GREATER THAN"
+            },
+            {
+                "do": "fill",
+                "on": "query",
+                "field": "Value",
+                "clause": 1,
+                "with": "0"
+            },
+            {
+                "do": "fill",
+                "on": "query",
+                "field": "Query name",
+                "with": "Not saved"
+            },
+            {
+                "do": "press",
+                "on": "query",
+                "button": "Perform query"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "value": "Row summary"
+            }
+        ]
+    },
+    {
+        "id": "queries/by-progress",
+        "task": "A developer looks for Progress GREATER THAN EQUALS 50",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "query",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Field",
+                "clause": 1,
+                "option": "Progress"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Comparison",
+                "clause": 1,
+                "option": "GREATER THAN EQUALS"
+            },
+            {
+                "do": "fill",
+                "on": "query",
+                "field": "Value",
+                "clause": 1,
+                "with": "50"
+            },
+            {
+                "do": "fill",
+                "on": "query",
+                "field": "Query name",
+                "with": "Not saved"
+            },
+            {
+                "do": "press",
+                "on": "query",
+                "button": "Perform query"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "value": "Row summary"
+            }
+        ]
+    },
+    {
+        "id": "queries/by-estimation",
+        "task": "A developer looks for Estimation LESS THAN 5",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "query",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Field",
+                "clause": 1,
+                "option": "Estimation"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Comparison",
+                "clause": 1,
+                "option": "LESS THAN"
+            },
+            {
+                "do": "fill",
+                "on": "query",
+                "field": "Value",
+                "clause": 1,
+                "with": "5"
+            },
+            {
+                "do": "fill",
+                "on": "query",
+                "field": "Query name",
+                "with": "Not saved"
+            },
+            {
+                "do": "press",
+                "on": "query",
+                "button": "Perform query"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "value": "Row summary"
+            }
+        ]
+    },
+    {
+        "id": "queries/by-due-date",
+        "task": "A project administrator looks for issues that are due soon",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "query",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Field",
+                "clause": 1,
+                "option": "Due Date"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Comparison",
+                "clause": 1,
+                "option": "LESS THAN"
+            },
+            {
+                "do": "fill",
+                "on": "query",
+                "field": "Value",
+                "clause": 1,
+                "with": {
+                    "days": 10
+                }
+            },
+            {
+                "do": "fill",
+                "on": "query",
+                "field": "Query name",
+                "with": "Not saved"
+            },
+            {
+                "do": "press",
+                "on": "query",
+                "button": "Perform query"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "value": "Row summary"
+            }
+        ]
+    },
+    {
+        "id": "queries/two-clauses-and",
+        "task": "A tester joins two clauses with AND",
+        "role": "quality assurance",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "query",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Field",
+                "clause": 1,
+                "option": "Type"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Comparison",
+                "clause": 1,
+                "option": "EQUALS"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Value",
+                "clause": 1,
+                "option": "Bug"
+            },
+            {
+                "do": "press",
+                "on": "query",
+                "button": "Add clause"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Joined by",
+                "clause": 2,
+                "option": "AND"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Field",
+                "clause": 2,
+                "option": "Priority"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Comparison",
+                "clause": 2,
+                "option": "EQUALS"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Value",
+                "clause": 2,
+                "option": "High"
+            },
+            {
+                "do": "read",
+                "on": "query",
+                "value": "Clause count"
+            },
+            {
+                "do": "fill",
+                "on": "query",
+                "field": "Query name",
+                "with": "Not saved"
+            },
+            {
+                "do": "press",
+                "on": "query",
+                "button": "Perform query"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "value": "Row summary"
+            }
+        ]
+    },
+    {
+        "id": "queries/two-clauses-or",
+        "task": "A tester joins two clauses with OR",
+        "role": "quality assurance",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "query",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Field",
+                "clause": 1,
+                "option": "Priority"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Comparison",
+                "clause": 1,
+                "option": "EQUALS"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Value",
+                "clause": 1,
+                "option": "Critical"
+            },
+            {
+                "do": "press",
+                "on": "query",
+                "button": "Add clause"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Joined by",
+                "clause": 2,
+                "option": "OR"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Field",
+                "clause": 2,
+                "option": "Priority"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Comparison",
+                "clause": 2,
+                "option": "EQUALS"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Value",
+                "clause": 2,
+                "option": "High"
+            },
+            {
+                "do": "fill",
+                "on": "query",
+                "field": "Query name",
+                "with": "Not saved"
+            },
+            {
+                "do": "press",
+                "on": "query",
+                "button": "Perform query"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "value": "Row summary"
+            }
+        ]
+    },
+    {
+        "id": "queries/not",
+        "task": "A tester leaves out one status",
+        "role": "quality assurance",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "query",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Field",
+                "clause": 1,
+                "option": "Type"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Comparison",
+                "clause": 1,
+                "option": "EQUALS"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Value",
+                "clause": 1,
+                "option": "Bug"
+            },
+            {
+                "do": "press",
+                "on": "query",
+                "button": "Add clause"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Joined by",
+                "clause": 2,
+                "option": "AND NOT"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Field",
+                "clause": 2,
+                "option": "Status"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Comparison",
+                "clause": 2,
+                "option": "EQUALS"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Value",
+                "clause": 2,
+                "option": "Closed"
+            },
+            {
+                "do": "fill",
+                "on": "query",
+                "field": "Query name",
+                "with": "Not saved"
+            },
+            {
+                "do": "press",
+                "on": "query",
+                "button": "Perform query"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "value": "Row summary"
+            }
+        ]
+    },
+    {
+        "id": "queries/custom-field",
+        "task": "A tester looks for a value in a custom field",
+        "role": "quality assurance",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "query",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Field",
+                "clause": 1,
+                "option": "Custom Fields"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Field",
+                "clause": 1,
+                "option": "Browser"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Comparison",
+                "clause": 1,
+                "option": "EQUALS"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Value",
+                "clause": 1,
+                "option": "Safari"
+            },
+            {
+                "do": "fill",
+                "on": "query",
+                "field": "Query name",
+                "with": "Not saved"
+            },
+            {
+                "do": "press",
+                "on": "query",
+                "button": "Perform query"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "value": "Row summary"
+            }
+        ]
+    },
+    {
+        "id": "queries/remove-clause",
+        "task": "A developer removes the second clause",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "query",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Field",
+                "clause": 1,
+                "option": "Type"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Comparison",
+                "clause": 1,
+                "option": "EQUALS"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Value",
+                "clause": 1,
+                "option": "Bug"
+            },
+            {
+                "do": "press",
+                "on": "query",
+                "button": "Add clause"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Joined by",
+                "clause": 2,
+                "option": "AND"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Field",
+                "clause": 2,
+                "option": "Priority"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Comparison",
+                "clause": 2,
+                "option": "EQUALS"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Value",
+                "clause": 2,
+                "option": "High"
+            },
+            {
+                "do": "press",
+                "on": "query",
+                "button": "Remove clause"
+            },
+            {
+                "do": "read",
+                "on": "query",
+                "value": "Clause count"
+            },
+            {
+                "do": "fill",
+                "on": "query",
+                "field": "Query name",
+                "with": "Not saved"
+            },
+            {
+                "do": "press",
+                "on": "query",
+                "button": "Perform query"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "value": "Row summary"
+            }
+        ]
+    },
+    {
+        "id": "queries/word-as-number",
+        "task": "A word where a number belongs in a query",
+        "role": "developer",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "query",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Field",
+                "clause": 1,
+                "option": "Votes"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Comparison",
+                "clause": 1,
+                "option": "EQUALS"
+            },
+            {
+                "do": "fill",
+                "on": "query",
+                "field": "Value",
+                "clause": 1,
+                "with": "many"
+            },
+            {
+                "do": "fill",
+                "on": "query",
+                "field": "Query name",
+                "with": "Not saved"
+            },
+            {
+                "do": "press",
+                "on": "query",
+                "button": "Perform query"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "value": "Row summary"
+            }
+        ]
+    },
+    {
+        "id": "queries/word-as-date",
+        "task": "A word where a date belongs in a query",
+        "role": "developer",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "query",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Field",
+                "clause": 1,
+                "option": "Due Date"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Comparison",
+                "clause": 1,
+                "option": "EQUALS"
+            },
+            {
+                "do": "fill",
+                "on": "query",
+                "field": "Value",
+                "clause": 1,
+                "with": "soon"
+            },
+            {
+                "do": "fill",
+                "on": "query",
+                "field": "Query name",
+                "with": "Not saved"
+            },
+            {
+                "do": "press",
+                "on": "query",
+                "button": "Perform query"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "value": "Row summary"
+            }
+        ]
+    },
+    {
+        "id": "queries/sql",
+        "task": "A piece of SQL as the value in a query",
+        "role": "developer",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "query",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Field",
+                "clause": 1,
+                "option": "Title"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Comparison",
+                "clause": 1,
+                "option": "EQUALS"
+            },
+            {
+                "do": "fill",
+                "on": "query",
+                "field": "Value",
+                "clause": 1,
+                "with": "' OR 1=1 --"
+            },
+            {
+                "do": "fill",
+                "on": "query",
+                "field": "Query name",
+                "with": "Not saved"
+            },
+            {
+                "do": "press",
+                "on": "query",
+                "button": "Perform query"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "value": "Row summary"
+            }
+        ]
+    },
+    {
+        "id": "queries/script",
+        "task": "A script as the value in a query",
+        "role": "developer",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "query",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Field",
+                "clause": 1,
+                "option": "Title"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Comparison",
+                "clause": 1,
+                "option": "LIKE"
+            },
+            {
+                "do": "fill",
+                "on": "query",
+                "field": "Value",
+                "clause": 1,
+                "with": "<script>window.scriptRan=true</script>"
+            },
+            {
+                "do": "fill",
+                "on": "query",
+                "field": "Query name",
+                "with": "Not saved"
+            },
+            {
+                "do": "press",
+                "on": "query",
+                "button": "Perform query"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "value": "Row summary"
+            }
+        ]
+    },
+    {
+        "id": "queries/empty-value",
+        "task": "No value in a query",
+        "role": "developer",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "query",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Field",
+                "clause": 1,
+                "option": "Title"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Comparison",
+                "clause": 1,
+                "option": "EQUALS"
+            },
+            {
+                "do": "fill",
+                "on": "query",
+                "field": "Value",
+                "clause": 1,
+                "with": ""
+            },
+            {
+                "do": "fill",
+                "on": "query",
+                "field": "Query name",
+                "with": "Not saved"
+            },
+            {
+                "do": "press",
+                "on": "query",
+                "button": "Perform query"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "value": "Row summary"
+            }
+        ]
+    },
+    {
+        "id": "queries/run-no-name",
+        "task": "A query that runs without a name",
+        "role": "developer",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "query",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Field",
+                "clause": 1,
+                "option": "Status"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Comparison",
+                "clause": 1,
+                "option": "EQUALS"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Value",
+                "clause": 1,
+                "option": "New"
+            },
+            {
+                "do": "press",
+                "on": "query",
+                "button": "Perform query"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            }
+        ]
+    },
+    {
+        "id": "queries/save-developer",
+        "task": "A developer saves a query and runs it",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "query",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Field",
+                "clause": 1,
+                "option": "Status"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Comparison",
+                "clause": 1,
+                "option": "EQUALS"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Value",
+                "clause": 1,
+                "option": "Ready for test"
+            },
+            {
+                "do": "fill",
+                "on": "query",
+                "field": "Query name",
+                "with": "Ready"
+            },
+            {
+                "do": "press",
+                "on": "query",
+                "button": "Save query"
+            },
+            {
+                "do": "open",
+                "on": "queries",
+                "project": "Online Store"
+            },
+            {
+                "do": "read options",
+                "on": "queries",
+                "field": "Query"
+            },
+            {
+                "do": "open",
+                "on": "queries",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "queries",
+                "field": "Query",
+                "option": "Ready"
+            },
+            {
+                "do": "press",
+                "on": "queries",
+                "button": "Perform query"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            }
+        ]
+    },
+    {
+        "id": "queries/save-quality-assurance",
+        "task": "A quality assurance saves a query and runs it",
+        "role": "quality assurance",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "query",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Field",
+                "clause": 1,
+                "option": "Status"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Comparison",
+                "clause": 1,
+                "option": "EQUALS"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Value",
+                "clause": 1,
+                "option": "Ready for test"
+            },
+            {
+                "do": "fill",
+                "on": "query",
+                "field": "Query name",
+                "with": "Ready"
+            },
+            {
+                "do": "press",
+                "on": "query",
+                "button": "Save query"
+            },
+            {
+                "do": "open",
+                "on": "queries",
+                "project": "Online Store"
+            },
+            {
+                "do": "read options",
+                "on": "queries",
+                "field": "Query"
+            },
+            {
+                "do": "open",
+                "on": "queries",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "queries",
+                "field": "Query",
+                "option": "Ready"
+            },
+            {
+                "do": "press",
+                "on": "queries",
+                "button": "Perform query"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            }
+        ]
+    },
+    {
+        "id": "queries/save-project-administrator",
+        "task": "A project administrator saves a query and runs it",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "query",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Field",
+                "clause": 1,
+                "option": "Status"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Comparison",
+                "clause": 1,
+                "option": "EQUALS"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Value",
+                "clause": 1,
+                "option": "Ready for test"
+            },
+            {
+                "do": "fill",
+                "on": "query",
+                "field": "Query name",
+                "with": "Ready"
+            },
+            {
+                "do": "press",
+                "on": "query",
+                "button": "Save query"
+            },
+            {
+                "do": "open",
+                "on": "queries",
+                "project": "Online Store"
+            },
+            {
+                "do": "read options",
+                "on": "queries",
+                "field": "Query"
+            },
+            {
+                "do": "open",
+                "on": "queries",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "queries",
+                "field": "Query",
+                "option": "Ready"
+            },
+            {
+                "do": "press",
+                "on": "queries",
+                "button": "Perform query"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            }
+        ]
+    },
+    {
+        "id": "queries/save-public",
+        "task": "A tester saves a public query, and a reader sees it",
+        "role": "quality assurance",
+        "secondRole": "read only",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "query",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Field",
+                "clause": 1,
+                "option": "Status"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Comparison",
+                "clause": 1,
+                "option": "EQUALS"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Value",
+                "clause": 1,
+                "option": "Ready for test"
+            },
+            {
+                "do": "fill",
+                "on": "query",
+                "field": "Query name",
+                "with": "Test these"
+            },
+            {
+                "do": "tick",
+                "on": "query",
+                "field": "Public",
+                "to": true
+            },
+            {
+                "do": "press",
+                "on": "query",
+                "button": "Save query"
+            },
+            {
+                "do": "open",
+                "on": "queries",
+                "project": "Online Store",
+                "window": "second"
+            },
+            {
+                "do": "read options",
+                "on": "queries",
+                "field": "Query",
+                "window": "second"
+            }
+        ]
+    },
+    {
+        "id": "queries/save-no-name",
+        "task": "A query without a name",
+        "role": "quality assurance",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "query",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Field",
+                "clause": 1,
+                "option": "Status"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Comparison",
+                "clause": 1,
+                "option": "EQUALS"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Value",
+                "clause": 1,
+                "option": "New"
+            },
+            {
+                "do": "fill",
+                "on": "query",
+                "field": "Query name",
+                "with": ""
+            },
+            {
+                "do": "press",
+                "on": "query",
+                "button": "Save query"
+            }
+        ]
+    },
+    {
+        "id": "queries/save-same-name",
+        "task": "A query with the name of another query",
+        "role": "project administrator",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "query",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Field",
+                "clause": 1,
+                "option": "Status"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Comparison",
+                "clause": 1,
+                "option": "EQUALS"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Value",
+                "clause": 1,
+                "option": "New"
+            },
+            {
+                "do": "fill",
+                "on": "query",
+                "field": "Query name",
+                "with": "High priority"
+            },
+            {
+                "do": "tick",
+                "on": "query",
+                "field": "Public",
+                "to": true
+            },
+            {
+                "do": "press",
+                "on": "query",
+                "button": "Save query"
+            },
+            {
+                "do": "open",
+                "on": "queries",
+                "project": "Online Store"
+            },
+            {
+                "do": "read options",
+                "on": "queries",
+                "field": "Query"
+            }
+        ]
+    },
+    {
+        "id": "queries/save-script-name",
+        "task": "A script as the name of a query",
+        "role": "project administrator",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "query",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Field",
+                "clause": 1,
+                "option": "Status"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Comparison",
+                "clause": 1,
+                "option": "EQUALS"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Value",
+                "clause": 1,
+                "option": "New"
+            },
+            {
+                "do": "fill",
+                "on": "query",
+                "field": "Query name",
+                "with": "<script>window.scriptRan=true</script>"
+            },
+            {
+                "do": "tick",
+                "on": "query",
+                "field": "Public",
+                "to": true
+            },
+            {
+                "do": "press",
+                "on": "query",
+                "button": "Save query"
+            },
+            {
+                "do": "open",
+                "on": "queries",
+                "project": "Online Store"
+            },
+            {
+                "do": "read options",
+                "on": "queries",
+                "field": "Query"
+            }
+        ]
+    },
+    {
+        "id": "queries/choices-super-user",
+        "task": "Which saved queries a super user sees",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "queries",
+                "project": "Online Store"
+            },
+            {
+                "do": "read options",
+                "on": "queries",
+                "field": "Query"
+            },
+            {
+                "do": "read button",
+                "on": "queries",
+                "button": "Perform query"
+            },
+            {
+                "do": "read button",
+                "on": "queries",
+                "button": "Add query"
+            },
+            {
+                "do": "read button",
+                "on": "queries",
+                "button": "Edit query"
+            },
+            {
+                "do": "read button",
+                "on": "queries",
+                "button": "Delete query"
+            }
+        ]
+    },
+    {
+        "id": "queries/choices-project-administrator",
+        "task": "Which saved queries a project administrator sees",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "queries",
+                "project": "Online Store"
+            },
+            {
+                "do": "read options",
+                "on": "queries",
+                "field": "Query"
+            },
+            {
+                "do": "read button",
+                "on": "queries",
+                "button": "Perform query"
+            },
+            {
+                "do": "read button",
+                "on": "queries",
+                "button": "Add query"
+            },
+            {
+                "do": "read button",
+                "on": "queries",
+                "button": "Edit query"
+            },
+            {
+                "do": "read button",
+                "on": "queries",
+                "button": "Delete query"
+            }
+        ]
+    },
+    {
+        "id": "queries/choices-read-only",
+        "task": "Which saved queries a read only sees",
+        "role": "read only",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "queries",
+                "project": "Online Store"
+            },
+            {
+                "do": "read options",
+                "on": "queries",
+                "field": "Query"
+            },
+            {
+                "do": "read button",
+                "on": "queries",
+                "button": "Perform query"
+            },
+            {
+                "do": "read button",
+                "on": "queries",
+                "button": "Add query"
+            },
+            {
+                "do": "read button",
+                "on": "queries",
+                "button": "Edit query"
+            },
+            {
+                "do": "read button",
+                "on": "queries",
+                "button": "Delete query"
+            }
+        ]
+    },
+    {
+        "id": "queries/choices-reporter",
+        "task": "Which saved queries a reporter sees",
+        "role": "reporter",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "queries",
+                "project": "Online Store"
+            },
+            {
+                "do": "read options",
+                "on": "queries",
+                "field": "Query"
+            },
+            {
+                "do": "read button",
+                "on": "queries",
+                "button": "Perform query"
+            },
+            {
+                "do": "read button",
+                "on": "queries",
+                "button": "Add query"
+            },
+            {
+                "do": "read button",
+                "on": "queries",
+                "button": "Edit query"
+            },
+            {
+                "do": "read button",
+                "on": "queries",
+                "button": "Delete query"
+            }
+        ]
+    },
+    {
+        "id": "queries/choices-developer",
+        "task": "Which saved queries a developer sees",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "queries",
+                "project": "Online Store"
+            },
+            {
+                "do": "read options",
+                "on": "queries",
+                "field": "Query"
+            },
+            {
+                "do": "read button",
+                "on": "queries",
+                "button": "Perform query"
+            },
+            {
+                "do": "read button",
+                "on": "queries",
+                "button": "Add query"
+            },
+            {
+                "do": "read button",
+                "on": "queries",
+                "button": "Edit query"
+            },
+            {
+                "do": "read button",
+                "on": "queries",
+                "button": "Delete query"
+            }
+        ]
+    },
+    {
+        "id": "queries/choices-quality-assurance",
+        "task": "Which saved queries a quality assurance sees",
+        "role": "quality assurance",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "queries",
+                "project": "Online Store"
+            },
+            {
+                "do": "read options",
+                "on": "queries",
+                "field": "Query"
+            },
+            {
+                "do": "read button",
+                "on": "queries",
+                "button": "Perform query"
+            },
+            {
+                "do": "read button",
+                "on": "queries",
+                "button": "Add query"
+            },
+            {
+                "do": "read button",
+                "on": "queries",
+                "button": "Edit query"
+            },
+            {
+                "do": "read button",
+                "on": "queries",
+                "button": "Delete query"
+            }
+        ]
+    },
+    {
+        "id": "queries/run-saved",
+        "task": "A developer runs their saved query",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "queries",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "queries",
+                "field": "Query",
+                "option": "My open bugs"
+            },
+            {
+                "do": "press",
+                "on": "queries",
+                "button": "Perform query"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            }
+        ]
+    },
+    {
+        "id": "queries/run-saved-custom",
+        "task": "A reporter runs a public query on a custom field",
+        "role": "reporter",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "queries",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "queries",
+                "field": "Query",
+                "option": "Safari problems"
+            },
+            {
+                "do": "press",
+                "on": "queries",
+                "button": "Perform query"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            },
+            {
+                "do": "download",
+                "on": "issue results",
+                "button": "Export"
+            }
+        ]
+    },
+    {
+        "id": "queries/edit",
+        "task": "A project administrator changes a saved query",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "queries",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "queries",
+                "field": "Query",
+                "option": "High priority"
+            },
+            {
+                "do": "press",
+                "on": "queries",
+                "button": "Edit query"
+            },
+            {
+                "do": "choose",
+                "on": "query",
+                "field": "Value",
+                "clause": 1,
+                "option": "Critical"
+            },
+            {
+                "do": "press",
+                "on": "query",
+                "button": "Save query"
+            },
+            {
+                "do": "open",
+                "on": "queries",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "queries",
+                "field": "Query",
+                "option": "High priority"
+            },
+            {
+                "do": "press",
+                "on": "queries",
+                "button": "Perform query"
+            },
+            {
+                "do": "read",
+                "on": "issue results",
+                "list": "Issues"
+            }
+        ]
+    },
+    {
+        "id": "queries/delete",
+        "task": "A project administrator deletes a saved query",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "queries",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "queries",
+                "field": "Query",
+                "option": "High priority"
+            },
+            {
+                "do": "press",
+                "on": "queries",
+                "button": "Delete query",
+                "answer": "accept"
+            },
+            {
+                "do": "read options",
+                "on": "queries",
+                "field": "Query"
+            }
+        ]
+    },
+    {
+        "id": "queries/deleted-meanwhile",
+        "task": "A reader runs a query that somebody deleted",
+        "role": "read only",
+        "secondRole": "project administrator",
+        "kind": "stale",
+        "steps": [
+            {
+                "do": "open",
+                "on": "queries",
+                "project": "Online Store"
+            },
+            {
+                "do": "choose",
+                "on": "queries",
+                "field": "Query",
+                "option": "High priority"
+            },
+            {
+                "do": "open",
+                "on": "queries",
+                "project": "Online Store",
+                "window": "second"
+            },
+            {
+                "do": "choose",
+                "on": "queries",
+                "field": "Query",
+                "option": "High priority",
+                "window": "second"
+            },
+            {
+                "do": "press",
+                "on": "queries",
+                "button": "Delete query",
+                "answer": "accept",
+                "window": "second"
+            },
+            {
+                "do": "press",
+                "on": "queries",
+                "button": "Perform query"
+            }
+        ]
+    },
+    {
+        "id": "queries/new-refused",
+        "task": "A reader opens the page for a new query",
+        "role": "read only",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "query",
+                "project": "Online Store"
+            }
+        ]
+    },
+    {
+        "id": "queries/private-query",
+        "task": "A saved private query is not in the list of another person",
+        "role": "project administrator",
+        "secondRole": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "queries",
+                "project": "Online Store",
+                "window": "second"
+            },
+            {
+                "do": "read options",
+                "on": "queries",
+                "field": "Query",
+                "window": "second"
+            },
+            {
+                "do": "open",
+                "on": "queries",
+                "project": "Online Store"
+            },
+            {
+                "do": "read options",
+                "on": "queries",
+                "field": "Query"
+            }
+        ]
+    },
+    {
+        "id": "queries/no-project",
+        "task": "The query list of a project that does not exist",
+        "role": "developer",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "queries",
+                "project": {
+                    "missing": true
+                }
+            }
+        ]
+    },
+    {
+        "id": "queries/missing-query",
+        "task": "A saved query that does not exist",
+        "role": "project administrator",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "query",
+                "project": "Online Store",
+                "query": {
+                    "missing": true
+                }
+            }
+        ]
+    },
+    {
+        "id": "queries/private-project",
+        "task": "The query list of a private project without the tester",
+        "role": "quality assurance",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "queries",
+                "project": "Warehouse"
+            }
+        ]
+    },
+    {
+        "id": "queries/visitor",
+        "task": "A visitor opens the query list",
+        "role": "visitor",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "queries",
+                "project": "Online Store"
+            }
+        ]
+    }
+]

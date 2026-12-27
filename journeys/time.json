@@ -1,0 +1,366 @@
+[
+    {
+        "id": "time/add-super-user",
+        "task": "A super user logs time with a comment",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue time",
+                "issue": "Product photos load slowly"
+            },
+            {
+                "do": "fill",
+                "on": "issue time",
+                "field": "Date",
+                "with": {
+                    "days": -1
+                }
+            },
+            {
+                "do": "fill",
+                "on": "issue time",
+                "field": "Duration",
+                "with": "1.5"
+            },
+            {
+                "do": "fill",
+                "on": "issue time",
+                "field": "Comment",
+                "with": "Smaller photos."
+            },
+            {
+                "do": "press",
+                "on": "issue time",
+                "button": "Add time entry"
+            },
+            {
+                "do": "read",
+                "on": "issue time",
+                "list": "Time entries"
+            },
+            {
+                "do": "read",
+                "on": "issue time",
+                "value": "Total hours"
+            },
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Product photos load slowly"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "value": "Time logged"
+            }
+        ]
+    },
+    {
+        "id": "time/add-project-administrator",
+        "task": "A project administrator logs time with a comment",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue time",
+                "issue": "Product photos load slowly"
+            },
+            {
+                "do": "fill",
+                "on": "issue time",
+                "field": "Date",
+                "with": {
+                    "days": -1
+                }
+            },
+            {
+                "do": "fill",
+                "on": "issue time",
+                "field": "Duration",
+                "with": "1.5"
+            },
+            {
+                "do": "fill",
+                "on": "issue time",
+                "field": "Comment",
+                "with": "Smaller photos."
+            },
+            {
+                "do": "press",
+                "on": "issue time",
+                "button": "Add time entry"
+            },
+            {
+                "do": "read",
+                "on": "issue time",
+                "list": "Time entries"
+            },
+            {
+                "do": "read",
+                "on": "issue time",
+                "value": "Total hours"
+            },
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Product photos load slowly"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "value": "Time logged"
+            }
+        ]
+    },
+    {
+        "id": "time/add-developer",
+        "task": "A developer logs time with a comment",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue time",
+                "issue": "Product photos load slowly"
+            },
+            {
+                "do": "fill",
+                "on": "issue time",
+                "field": "Date",
+                "with": {
+                    "days": -1
+                }
+            },
+            {
+                "do": "fill",
+                "on": "issue time",
+                "field": "Duration",
+                "with": "1.5"
+            },
+            {
+                "do": "fill",
+                "on": "issue time",
+                "field": "Comment",
+                "with": "Smaller photos."
+            },
+            {
+                "do": "press",
+                "on": "issue time",
+                "button": "Add time entry"
+            },
+            {
+                "do": "read",
+                "on": "issue time",
+                "list": "Time entries"
+            },
+            {
+                "do": "read",
+                "on": "issue time",
+                "value": "Total hours"
+            },
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Product photos load slowly"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "value": "Time logged"
+            }
+        ]
+    },
+    {
+        "id": "time/add-quality-assurance",
+        "task": "A quality assurance logs time with a comment",
+        "role": "quality assurance",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue time",
+                "issue": "Product photos load slowly"
+            },
+            {
+                "do": "fill",
+                "on": "issue time",
+                "field": "Date",
+                "with": {
+                    "days": -1
+                }
+            },
+            {
+                "do": "fill",
+                "on": "issue time",
+                "field": "Duration",
+                "with": "1.5"
+            },
+            {
+                "do": "fill",
+                "on": "issue time",
+                "field": "Comment",
+                "with": "Smaller photos."
+            },
+            {
+                "do": "press",
+                "on": "issue time",
+                "button": "Add time entry"
+            },
+            {
+                "do": "read",
+                "on": "issue time",
+                "list": "Time entries"
+            },
+            {
+                "do": "read",
+                "on": "issue time",
+                "value": "Total hours"
+            },
+            {
+                "do": "open",
+                "on": "issue",
+                "issue": "Product photos load slowly"
+            },
+            {
+                "do": "read",
+                "on": "issue",
+                "value": "Time logged"
+            }
+        ]
+    },
+    {
+        "id": "time/no-comment",
+        "task": "A developer logs time without a comment",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue time",
+                "issue": "Product photos load slowly"
+            },
+            {
+                "do": "fill",
+                "on": "issue time",
+                "field": "Date",
+                "with": {
+                    "days": 0
+                }
+            },
+            {
+                "do": "fill",
+                "on": "issue time",
+                "field": "Duration",
+                "with": "2"
+            },
+            {
+                "do": "fill",
+                "on": "issue time",
+                "field": "Comment",
+                "with": ""
+            },
+            {
+                "do": "press",
+                "on": "issue time",
+                "button": "Add time entry"
+            },
+            {
+                "do": "read",
+                "on": "issue time",
+                "list": "Time entries"
+            }
+        ]
+    },
+    {
+        "id": "time/refused-read-only",
+        "task": "A read only reads the time log and cannot add to it",
+        "role": "read only",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue time",
+                "issue": "Cart total is wrong after a coupon"
+            },
+            {
+                "do": "read",
+                "on": "issue time",
+                "list": "Time entries"
+            },
+            {
+                "do": "read",
+                "on": "issue time",
+                "value": "Total hours"
+            },
+            {
+                "do": "read button",
+                "on": "issue time",
+                "button": "Add time entry"
+            }
+        ]
+    },
+    {
+        "id": "time/refused-reporter",
+        "task": "A reporter reads the time log and cannot add to it",
+        "role": "reporter",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue time",
+                "issue": "Cart total is wrong after a coupon"
+            },
+            {
+                "do": "read",
+                "on": "issue time",
+                "list": "Time entries"
+            },
+            {
+                "do": "read",
+                "on": "issue time",
+                "value": "Total hours"
+            },
+            {
+                "do": "read button",
+                "on": "issue time",
+                "button": "Add time entry"
+            }
+        ]
+    },
+    {
+        "id": "time/remove",
+        "task": "A project administrator removes a time entry",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue time",
+                "issue": "Cart total is wrong after a coupon"
+            },
+            {
+                "do": "press",
+                "on": "issue time",
+                "list": "Time entries",
+                "row": {
+                    "Hours": "1.25"
+                },
+                "button": "Remove",
+                "answer": "accept"
+            },
+            {
+                "do": "read",
+                "on": "issue time",
+                "list": "Time entries"
+            },
+            {
+                "do": "read",
+                "on": "issue time",
+                "value": "Total hours"
+            }
+        ]
+    }
+]

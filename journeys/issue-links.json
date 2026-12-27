@@ -1,0 +1,306 @@
+[
+    {
+        "id": "issue-links/related-reader",
+        "task": "A reader cannot link a related issue",
+        "role": "read only",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue related issues",
+                "issue": "Product photos load slowly"
+            },
+            {
+                "do": "read button",
+                "on": "issue related issues",
+                "button": "Add related issue"
+            },
+            {
+                "do": "read",
+                "on": "issue related issues",
+                "value": "Empty text"
+            }
+        ]
+    },
+    {
+        "id": "issue-links/parent-reader",
+        "task": "A reader cannot link a parent issue",
+        "role": "read only",
+        "kind": "refused",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue parent issues",
+                "issue": "Product photos load slowly"
+            },
+            {
+                "do": "read button",
+                "on": "issue parent issues",
+                "button": "Add parent issue"
+            },
+            {
+                "do": "read",
+                "on": "issue parent issues",
+                "value": "Empty text"
+            }
+        ]
+    },
+    {
+        "id": "issue-links/sub-add-reporter",
+        "task": "A reporter links a sub issue",
+        "role": "reporter",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue sub issues",
+                "issue": "Product photos load slowly"
+            },
+            {
+                "do": "fill",
+                "on": "issue sub issues",
+                "field": "Issue id",
+                "with": {
+                    "issueId": "Search box is too small on a phone"
+                }
+            },
+            {
+                "do": "press",
+                "on": "issue sub issues",
+                "button": "Add sub issue"
+            },
+            {
+                "do": "read",
+                "on": "issue sub issues",
+                "list": "Sub issues"
+            },
+            {
+                "do": "read",
+                "on": "issue history",
+                "list": "Changes"
+            }
+        ]
+    },
+    {
+        "id": "issue-links/sub-add-project-administrator",
+        "task": "A project administrator links a sub issue",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue sub issues",
+                "issue": "Product photos load slowly"
+            },
+            {
+                "do": "fill",
+                "on": "issue sub issues",
+                "field": "Issue id",
+                "with": {
+                    "issueId": "Search box is too small on a phone"
+                }
+            },
+            {
+                "do": "press",
+                "on": "issue sub issues",
+                "button": "Add sub issue"
+            },
+            {
+                "do": "read",
+                "on": "issue sub issues",
+                "list": "Sub issues"
+            },
+            {
+                "do": "read",
+                "on": "issue history",
+                "list": "Changes"
+            }
+        ]
+    },
+    {
+        "id": "issue-links/sub-itself",
+        "task": "An issue is linked to itself as sub issue",
+        "role": "developer",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue sub issues",
+                "issue": "Product photos load slowly"
+            },
+            {
+                "do": "fill",
+                "on": "issue sub issues",
+                "field": "Issue id",
+                "with": {
+                    "issueId": "Product photos load slowly"
+                }
+            },
+            {
+                "do": "press",
+                "on": "issue sub issues",
+                "button": "Add sub issue"
+            },
+            {
+                "do": "read",
+                "on": "issue sub issues",
+                "list": "Sub issues"
+            }
+        ]
+    },
+    {
+        "id": "issue-links/sub-missing",
+        "task": "A number that does not exist as sub issue",
+        "role": "developer",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue sub issues",
+                "issue": "Product photos load slowly"
+            },
+            {
+                "do": "fill",
+                "on": "issue sub issues",
+                "field": "Issue id",
+                "with": "999999"
+            },
+            {
+                "do": "press",
+                "on": "issue sub issues",
+                "button": "Add sub issue"
+            },
+            {
+                "do": "read",
+                "on": "issue sub issues",
+                "list": "Sub issues"
+            }
+        ]
+    },
+    {
+        "id": "issue-links/sub-word",
+        "task": "A word as sub issue",
+        "role": "developer",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue sub issues",
+                "issue": "Product photos load slowly"
+            },
+            {
+                "do": "fill",
+                "on": "issue sub issues",
+                "field": "Issue id",
+                "with": "abc"
+            },
+            {
+                "do": "press",
+                "on": "issue sub issues",
+                "button": "Add sub issue"
+            },
+            {
+                "do": "read",
+                "on": "issue sub issues",
+                "list": "Sub issues"
+            }
+        ]
+    },
+    {
+        "id": "issue-links/related-remove",
+        "task": "A project administrator removes a related issue",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue related issues",
+                "issue": "Cart total is wrong after a coupon"
+            },
+            {
+                "do": "read",
+                "on": "issue related issues",
+                "list": "Related issues"
+            },
+            {
+                "do": "press",
+                "on": "issue related issues",
+                "list": "Related issues",
+                "row": {
+                    "Title": "Coupon field accepts spaces"
+                },
+                "button": "Remove",
+                "answer": "accept"
+            },
+            {
+                "do": "open",
+                "on": "issue related issues",
+                "issue": "Cart total is wrong after a coupon"
+            },
+            {
+                "do": "read",
+                "on": "issue related issues",
+                "value": "Empty text"
+            }
+        ]
+    },
+    {
+        "id": "issue-links/related-both-sides",
+        "task": "A related issue shows on both issues",
+        "role": "read only",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue related issues",
+                "issue": "Cart total is wrong after a coupon"
+            },
+            {
+                "do": "read",
+                "on": "issue related issues",
+                "list": "Related issues"
+            },
+            {
+                "do": "open",
+                "on": "issue related issues",
+                "issue": "Coupon field accepts spaces"
+            },
+            {
+                "do": "read",
+                "on": "issue related issues",
+                "list": "Related issues"
+            }
+        ]
+    },
+    {
+        "id": "issue-links/sub-circle",
+        "task": "A parent becomes the sub issue of its own sub issue",
+        "role": "developer",
+        "kind": "bad input",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue sub issues",
+                "issue": "Add a save button to the cart page"
+            },
+            {
+                "do": "fill",
+                "on": "issue sub issues",
+                "field": "Issue id",
+                "with": {
+                    "issueId": "Let customers save a cart"
+                }
+            },
+            {
+                "do": "press",
+                "on": "issue sub issues",
+                "button": "Add sub issue"
+            },
+            {
+                "do": "read",
+                "on": "issue sub issues",
+                "list": "Sub issues"
+            }
+        ]
+    }
+]

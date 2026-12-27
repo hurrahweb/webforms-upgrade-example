@@ -1,0 +1,166 @@
+[
+    {
+        "id": "watching/start-read-only",
+        "task": "A read only asks for email about an issue",
+        "role": "read only",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue notifications",
+                "issue": "Product photos load slowly"
+            },
+            {
+                "do": "press",
+                "on": "issue notifications",
+                "button": "Receive notifications"
+            },
+            {
+                "do": "read",
+                "on": "issue notifications",
+                "list": "People notified"
+            }
+        ]
+    },
+    {
+        "id": "watching/start-reporter",
+        "task": "A reporter asks for email about an issue",
+        "role": "reporter",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue notifications",
+                "issue": "Product photos load slowly"
+            },
+            {
+                "do": "press",
+                "on": "issue notifications",
+                "button": "Receive notifications"
+            },
+            {
+                "do": "read",
+                "on": "issue notifications",
+                "list": "People notified"
+            }
+        ]
+    },
+    {
+        "id": "watching/start-quality-assurance",
+        "task": "A quality assurance asks for email about an issue",
+        "role": "quality assurance",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue notifications",
+                "issue": "Product photos load slowly"
+            },
+            {
+                "do": "press",
+                "on": "issue notifications",
+                "button": "Receive notifications"
+            },
+            {
+                "do": "read",
+                "on": "issue notifications",
+                "list": "People notified"
+            }
+        ]
+    },
+    {
+        "id": "watching/add-other",
+        "task": "A project administrator adds another person",
+        "role": "project administrator",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue notifications",
+                "issue": "Product photos load slowly"
+            },
+            {
+                "do": "read options",
+                "on": "issue notifications",
+                "field": "Project users"
+            },
+            {
+                "do": "choose",
+                "on": "issue notifications",
+                "field": "Project users",
+                "option": "Eva Stone"
+            },
+            {
+                "do": "press",
+                "on": "issue notifications",
+                "button": "Add user"
+            },
+            {
+                "do": "read options",
+                "on": "issue notifications",
+                "field": "Notified users"
+            }
+        ]
+    },
+    {
+        "id": "watching/remove-other",
+        "task": "A super user removes another person",
+        "role": "super user",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue notifications",
+                "issue": "Cart total is wrong after a coupon"
+            },
+            {
+                "do": "choose",
+                "on": "issue notifications",
+                "field": "Notified users",
+                "option": "Tom Reed"
+            },
+            {
+                "do": "press",
+                "on": "issue notifications",
+                "button": "Remove user"
+            },
+            {
+                "do": "read options",
+                "on": "issue notifications",
+                "field": "Notified users"
+            }
+        ]
+    },
+    {
+        "id": "watching/no-email-by-choice",
+        "task": "A watcher who turned email off gets none",
+        "role": "developer",
+        "kind": "normal",
+        "steps": [
+            {
+                "do": "open",
+                "on": "issue comments",
+                "issue": "Payment page times out"
+            },
+            {
+                "do": "fill",
+                "on": "issue comments",
+                "field": "New comment",
+                "with": "Is this fixed?"
+            },
+            {
+                "do": "press",
+                "on": "issue comments",
+                "button": "Add comment"
+            },
+            {
+                "do": "read mail",
+                "to": "uma.price"
+            },
+            {
+                "do": "read mail",
+                "to": "peter.lane"
+            }
+        ]
+    }
+]
