@@ -8,5 +8,5 @@
     "erasableSyntaxOnly": true,
     "types": ["node"]
   },
-  "include": ["vocabulary", "seed", "recorder", "split", "tests"]
+  "include": ["vocabulary", "seed", "recorder", "split", "tests", "smoke"]
 }

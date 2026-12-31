@@ -1,0 +1,54 @@
+name: app
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
+        with:
+          dotnet-version: '11.0.x'
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+
+      - name: Start SQL Server
+        run: |
+          password="Aa1$(openssl rand -hex 16)"
+          echo "::add-mask::$password"
+          docker run -d --name sql -e ACCEPT_EULA=Y -e "MSSQL_SA_PASSWORD=$password" \
+            -p 127.0.0.1:1433:1433 mcr.microsoft.com/mssql/server:2025-latest
+          echo "ConnectionStrings__Default=Server=127.0.0.1,1433;Database=RunnerTest;User Id=sa;Password=$password;Encrypt=True;TrustServerCertificate=True" >> "$GITHUB_ENV"
+
+      - run: npm ci
+      - run: npm run check
+      - name: Build
+        run: dotnet build app -c Release
+
+      - name: Create the database
+        run: |
+          for i in $(seq 1 30); do
+            if docker exec sql sh -c '/opt/mssql-tools18/bin/sqlcmd -S localhost -U sa -P "$MSSQL_SA_PASSWORD" -C -b -Q "CREATE DATABASE RunnerTest"'; then exit 0; fi
+            sleep 2
+          done
+          docker logs sql | tail -50
+          exit 1
+
+      - name: Run the app and check it in Chrome
+        env:
+          ASPNETCORE_URLS: http://127.0.0.1:5000
+        run: |
+          dotnet run --project app -c Release --no-build > app.log 2>&1 &
+          curl -sS --fail --retry 30 --retry-delay 1 --retry-all-errors -o /dev/null http://127.0.0.1:5000 || { cat app.log; exit 1; }
+          node smoke/runner.ts || { cat app.log; exit 1; }
