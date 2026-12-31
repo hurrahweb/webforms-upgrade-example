@@ -10,7 +10,7 @@
 <p id="runtime">@RuntimeInformation.FrameworkDescription</p>
 <p id="count">@_count</p>
 <p id="last">@_last</p>
-<button id="add" disabled="@(!RendererInfo.IsInteractive)" @onclick="AddAsync">Add</button>
+<button id="add" disabled="@(!RendererInfo.IsInteractive || _count is null)" @onclick="AddAsync">Add</button>
 
 @code {
     private const string CreateSql = """
@@ -18,7 +18,8 @@
             CREATE TABLE dbo.RunnerTest (Id int IDENTITY PRIMARY KEY, Name nvarchar(50) NOT NULL, Due date NOT NULL)
         """;
 
-    private int _count;
+    // null until the database answers, so the page never shows a count it does not have
+    private int? _count;
     private string _last = "";
 
     protected override async Task OnInitializedAsync()

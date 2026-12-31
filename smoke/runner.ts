@@ -15,8 +15,9 @@ try {
   const patch = /^\.NET 11\.0\.(\d+)$/.exec(runtime);
   assert.ok(patch && Number(patch[1]) >= 1, `runtime is "${runtime}", expected .NET 11.0.1 or later`);
 
+  // the button is enabled when the page is interactive and its count is loaded
+  await page.waitForSelector("#add:enabled");
   const before = Number(await page.textContent("#count"));
-  // the button stays disabled until the page is interactive, and click() waits for that
   await page.click("#add");
   await page.waitForSelector("#last:not(:empty)", { timeout: 15_000 });
   assert.equal(await page.textContent("#last"), "café 2027-01-04");
@@ -24,6 +25,7 @@ try {
   assert.equal(after, before + 1);
 
   await page.reload();
+  await page.waitForSelector("#add:enabled");
   assert.equal(Number(await page.textContent("#count")), after, "the row is not there after a reload");
   assert.deepEqual(errors, []);
   console.log(`passed: ${runtime}, rows ${before} -> ${after}`);
