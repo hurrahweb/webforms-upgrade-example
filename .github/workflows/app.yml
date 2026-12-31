@@ -10,12 +10,7 @@ permissions:
 
 jobs:
   build-and-smoke:
-    strategy:
-      fail-fast: false
-      matrix:
-        os: [ubuntu-24.04, ubuntu-26.04]
-        try: [1, 2, 3, 4]
-    runs-on: ${{ matrix.os }}
+    runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -32,6 +27,7 @@ jobs:
         run: |
           password="Aa1$(openssl rand -hex 16)"
           echo "::add-mask::$password"
+          # SQL Server 2025 sometimes crashes in its first seconds, so Docker starts it again
           docker run -d --name sql --restart on-failure:5 -e ACCEPT_EULA=Y -e "MSSQL_SA_PASSWORD=$password" \
             -p 127.0.0.1:1433:1433 mcr.microsoft.com/mssql/server:2025-latest
           echo "ConnectionStrings__Default=Server=127.0.0.1,1433;Database=RunnerTest;User Id=sa;Password=$password;Encrypt=True;TrustServerCertificate=True" >> "$GITHUB_ENV"
