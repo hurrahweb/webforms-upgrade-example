@@ -16,14 +16,12 @@ try {
   assert.ok(patch && Number(patch[1]) >= 1, `runtime is "${runtime}", expected .NET 11.0.1 or later`);
 
   const before = Number(await page.textContent("#count"));
-  // the first clicks can land before the page is interactive
-  for (let i = 0; i < 20 && (await page.textContent("#last")) === ""; i++) {
-    await page.click("#add");
-    await page.waitForTimeout(500);
-  }
+  // the button stays disabled until the page is interactive, and click() waits for that
+  await page.click("#add");
+  await page.waitForSelector("#last:not(:empty)", { timeout: 15_000 });
   assert.equal(await page.textContent("#last"), "café 2027-01-04");
   const after = Number(await page.textContent("#count"));
-  assert.ok(after > before, `count went from ${before} to ${after}`);
+  assert.equal(after, before + 1);
 
   await page.reload();
   assert.equal(Number(await page.textContent("#count")), after, "the row is not there after a reload");

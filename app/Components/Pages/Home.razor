@@ -10,7 +10,7 @@
 <p id="runtime">@RuntimeInformation.FrameworkDescription</p>
 <p id="count">@_count</p>
 <p id="last">@_last</p>
-<button id="add" @onclick="AddAsync">Add</button>
+<button id="add" disabled="@(!RendererInfo.IsInteractive)" @onclick="AddAsync">Add</button>
 
 @code {
     private const string CreateSql = """
