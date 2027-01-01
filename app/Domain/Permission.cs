@@ -1,0 +1,37 @@
+namespace WebFormsUpgrade.Domain;
+
+// the numbers are stored, and they are the same as in the old app
+public enum Permission
+{
+    CloseIssue = 1,
+    AddIssue = 2,
+    AssignIssue = 3,
+    EditIssue = 4,
+    SubscribeIssue = 5,
+    DeleteIssue = 6,
+    AddComment = 7,
+    EditComment = 8,
+    DeleteComment = 9,
+    AddAttachment = 10,
+    DeleteAttachment = 11,
+    AddRelatedIssue = 12,
+    DeleteRelatedIssue = 13,
+    ReopenIssue = 14,
+    EditOwnComment = 15,
+    EditIssueDescription = 16,
+    EditIssueTitle = 17,
+    EditProject = 18,
+    AddTimeEntry = 19,
+    DeleteTimeEntry = 20,
+    CreateProject = 21,
+    AddQuery = 22,
+    DeleteQuery = 23,
+    CloneProject = 24,
+    AddSubIssue = 25,
+    DeleteSubIssue = 26,
+    AddParentIssue = 27,
+    DeleteParentIssue = 28,
+    DeleteProject = 29,
+    ChangeIssueStatus = 31,
+    EditQuery = 32,
+}

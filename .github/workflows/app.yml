@@ -30,17 +30,28 @@ jobs:
           # SQL Server 2025 sometimes crashes in its first seconds, so Docker starts it again
           docker run -d --name sql --restart on-failure:5 -e ACCEPT_EULA=Y -e "MSSQL_SA_PASSWORD=$password" \
             -p 127.0.0.1:1433:1433 mcr.microsoft.com/mssql/server:2025-latest
-          echo "ConnectionStrings__Default=Server=127.0.0.1,1433;Database=RunnerTest;User Id=sa;Password=$password;Encrypt=True;TrustServerCertificate=True" >> "$GITHUB_ENV"
+          {
+            echo "SQL_CONTAINER=sql"
+            echo "SQL_LOGIN=sa"
+            echo "SQL_PASSWORD=$password"
+            server="Server=127.0.0.1,1433;User Id=sa;Password=$password;Encrypt=True;TrustServerCertificate=True"
+            echo "TEST_SQL=$server"
+            echo "OLD_DATABASE=$server;Database=OldTest"
+            echo "NEW_DATABASE=$server;Database=NewTest"
+            echo "ConnectionStrings__Default=$server;Database=NewTest"
+          } >> "$GITHUB_ENV"
 
       - run: npm ci
       - run: npm run check
       - name: Build
-        run: dotnet publish app -c Release -o out
+        run: |
+          dotnet publish app -c Release -o out
+          dotnet build migration-tests -c Release
 
-      - name: Create the database
+      - name: Wait for SQL Server
         run: |
           for i in $(seq 1 30); do
-            if docker exec sql sh -c '/opt/mssql-tools18/bin/sqlcmd -S localhost -U sa -P "$MSSQL_SA_PASSWORD" -C -b -Q "CREATE DATABASE RunnerTest"'; then
+            if docker exec sql sh -c '/opt/mssql-tools18/bin/sqlcmd -S localhost -U sa -P "$MSSQL_SA_PASSWORD" -C -b -Q "SELECT 1"' > /dev/null; then
               echo "SQL Server restarts: $(docker inspect -f '{{.RestartCount}}' sql)"; exit 0
             fi
             sleep 2
@@ -48,10 +59,22 @@ jobs:
           docker logs sql | tail -50
           exit 1
 
+      - name: Test the migration
+        run: dotnet run --project migration-tests -c Release --no-build
+
+      - name: Migrate the test data
+        run: |
+          smoke/databases.sh
+          dotnet run --project migration -c Release --no-build -- migrate --time-zone Etc/UTC --keys "$RUNNER_TEMP/keys" --report "$RUNNER_TEMP/report.md" \
+            || { cat "$RUNNER_TEMP/report.md"; exit 1; }
+          cat "$RUNNER_TEMP/report.md" >> "$GITHUB_STEP_SUMMARY"
+
       - name: Run the app and check it in Chrome
         env:
           ASPNETCORE_URLS: http://127.0.0.1:5000
         run: |
           (cd out && exec dotnet WebFormsUpgrade.dll) > app.log 2>&1 &
           curl -sS --fail --retry 30 --retry-delay 1 --retry-all-errors -o /dev/null http://127.0.0.1:5000 || { cat app.log; exit 1; }
-          node smoke/runner.ts || { cat app.log; exit 1; }
+          node smoke/app.ts || { cat app.log; exit 1; }
+          # SqlClient and .NET need the patch that closes CVE-2026-128145
+          grep -E 'Started on .NET 11\.0\.([1-9]|[1-9][0-9]+)"' app.log || { cat app.log; exit 1; }

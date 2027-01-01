@@ -1,57 +1,39 @@
 @page "/"
-@using System.Runtime.InteropServices
-@using Dapper
-@using Microsoft.Data.SqlClient
-@inject IConfiguration Config
+@using WebFormsUpgrade.Database
+@using WebFormsUpgrade.Domain
+@inject Db Db
 
-@* temporary: proves .NET 11, SQL Server and an interactive page work together *@
-<PageTitle>Runner test</PageTitle>
-<h1>Runner test</h1>
-<p id="runtime">@RuntimeInformation.FrameworkDescription</p>
-<p id="count">@_count</p>
-<p id="last">@_last</p>
-<button id="add" disabled="@(!RendererInfo.IsInteractive || _count is null)" @onclick="AddAsync">Add</button>
+<PageTitle>@_title</PageTitle>
+
+@if (_projects is null)
+{
+    <p>Loading</p>
+}
+else
+{
+    <h1>@_title</h1>
+    <h2>Public projects</h2>
+    @if (_projects.Count == 0)
+    {
+        <p>There are no public projects.</p>
+    }
+    <ul id="projects" data-interactive="@RendererInfo.IsInteractive">
+        @foreach (string name in _projects)
+        {
+            <li>@name</li>
+        }
+    </ul>
+}
 
 @code {
-    private const string CreateSql = """
-        IF OBJECT_ID('dbo.RunnerTest') IS NULL
-            CREATE TABLE dbo.RunnerTest (Id int IDENTITY PRIMARY KEY, Name nvarchar(50) NOT NULL, Due date NOT NULL)
-        """;
-
-    // null until the database answers, so the page never shows a count it does not have
-    private int? _count;
-    private string _last = "";
+    private string _title = "";
+    private IReadOnlyList<string>? _projects;
 
     protected override async Task OnInitializedAsync()
     {
-        await using SqlConnection db = Open();
-        await db.ExecuteAsync(CreateSql);
-        _count = await CountAsync(db);
-    }
-
-    private async Task AddAsync()
-    {
-        await using SqlConnection db = Open();
-        await db.OpenAsync();
-        await using (var transaction = await db.BeginTransactionAsync())
-        {
-            await db.ExecuteAsync("INSERT dbo.RunnerTest (Name, Due) VALUES (@Name, @Due)",
-                new { Name = "café", Due = new DateOnly(2027, 1, 4) }, transaction);
-            await transaction.CommitAsync();
-        }
-
-        Row row = await db.QueryFirstAsync<Row>("SELECT TOP 1 Name, Due FROM dbo.RunnerTest ORDER BY Id DESC");
-        _last = $"{row.Name} {row.Due:yyyy-MM-dd}";
-        _count = await CountAsync(db);
-    }
-
-    private SqlConnection Open() => new(Config.GetConnectionString("Default"));
-
-    private static Task<int> CountAsync(SqlConnection db) => db.ExecuteScalarAsync<int>("SELECT COUNT(*) FROM dbo.RunnerTest");
-
-    private class Row
-    {
-        public string Name { get; set; } = "";
-        public DateOnly Due { get; set; }
+        _title = await Db.ValueAsync<string>("SELECT Value FROM dbo.Settings WHERE Name = 'ApplicationTitle'")
+            ?? SettingDefaults.Values["ApplicationTitle"];
+        _projects = await Db.QueryAsync<string>("SELECT Name FROM dbo.Projects WHERE AccessType = @Public AND IsDisabled = 0 ORDER BY Name",
+            new { ProjectAccess.Public });
     }
 }
