@@ -1,0 +1,12 @@
+@inject NavigationManager Navigation
+
+@code {
+    [Parameter, EditorRequired]
+    public bool IsLoggedIn { get; set; }
+
+    protected override void OnInitialized()
+    {
+        string returnUrl = $"/{Navigation.ToBaseRelativePath(Navigation.Uri)}";
+        Navigation.NavigateTo(IsLoggedIn ? "access-denied" : $"account/log-in?returnUrl={Uri.EscapeDataString(returnUrl)}", forceLoad: true);
+    }
+}

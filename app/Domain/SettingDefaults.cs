@@ -7,6 +7,8 @@ public static class SettingDefaults
     {
         ["ApplicationTitle"] = "Issue Tracker",
         ["MinimumPasswordLength"] = "12",
+        ["SecurityLogDays"] = "180",
+        ["SMTPPort"] = "25",
         ["AllowedFileExtensions"] = "*.txt;*.log;*.csv;*.pdf;*.png;*.jpg;*.jpeg;*.gif;*.docx;*.xlsx;*.pptx;*.zip",
         ["EnableGravatar"] = "False",
     };

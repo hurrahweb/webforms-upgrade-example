@@ -1,0 +1,62 @@
+@page "/account/manage"
+@attribute [Authorize]
+@inject Accounts Accounts
+
+<PageTitle>Manage account</PageTitle>
+<h1>Manage account</h1>
+<h2>Change password</h2>
+
+@if (_changed)
+{
+    <p class="message" role="status">Your password has been changed.</p>
+}
+@if (_error is not null)
+{
+    <p class="message error" role="alert">@_error</p>
+}
+<EditForm Model="Form" FormName="change-password" OnValidSubmit="ChangeAsync">
+    <DataAnnotationsValidator />
+    <label>Current password <PasswordInput type="password" @bind-Value="Form!.CurrentPassword" autocomplete="current-password" /></label>
+    <ValidationMessage For="() => Form!.CurrentPassword" />
+    <label>New password <PasswordInput type="password" @bind-Value="Form!.NewPassword" autocomplete="new-password" /></label>
+    <ValidationMessage For="() => Form!.NewPassword" />
+    <label>Confirm new password <PasswordInput type="password" @bind-Value="Form!.ConfirmPassword" autocomplete="new-password" /></label>
+    <ValidationMessage For="() => Form!.ConfirmPassword" />
+    <button>Change password</button>
+</EditForm>
+
+@code {
+    private sealed class ChangeForm
+    {
+        [Required(ErrorMessage = "The current password field is required.")]
+        public string CurrentPassword { get; set; } = "";
+
+        [Required(ErrorMessage = "The new password is required.")]
+        [StringLength(AccountText.PasswordLength, ErrorMessage = "A password can have 200 characters at most.")]
+        public string NewPassword { get; set; } = "";
+
+        [Required(ErrorMessage = "Confirm new password is required.")]
+        [Compare(nameof(NewPassword), ErrorMessage = "The new password and confirmation password do not match.")]
+        public string ConfirmPassword { get; set; } = "";
+    }
+
+    [CascadingParameter]
+    private HttpContext Context { get; set; } = default!;
+
+    [SupplyParameterFromForm]
+    private ChangeForm? Form { get; set; }
+
+    private string? _error;
+    private bool _changed;
+
+    protected override void OnInitialized() => Form ??= new();
+
+    private async Task ChangeAsync()
+    {
+        AccountResult result = await Accounts.ChangePasswordAsync(Context.User.UserId(), Form!.CurrentPassword, Form.NewPassword, Context.ClientAddress());
+        _error = result.Error;
+        if (result.User is null) return;
+        await Sessions.RenewAsync(Context, result.User);
+        _changed = true;
+    }
+}

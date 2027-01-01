@@ -1,0 +1,58 @@
+@page "/account/verify"
+@inject Accounts Accounts
+@inject NavigationManager Navigation
+
+<PageTitle>Verify your account</PageTitle>
+<h1>Verify your account</h1>
+
+@if (_sent)
+{
+    <p class="message" role="status">If this account waits for confirmation, a new email is on its way to you.</p>
+}
+else
+{
+    <p id="result">This link was used before, or its time is over. If you can log in, your account is ready.</p>
+    <p>If you cannot log in, enter your username to get a new link.</p>
+    @if (_error is not null)
+    {
+        <p class="message error" role="alert">@_error</p>
+    }
+    <EditForm Model="Form" FormName="verify" OnValidSubmit="SendAsync">
+        <DataAnnotationsValidator />
+        <label>Username <InputText @bind-Value="Form!.UserName" autocomplete="username" /></label>
+        <ValidationMessage For="() => Form!.UserName" />
+        <button>Send a new link</button>
+    </EditForm>
+}
+
+@code {
+    private sealed class VerifyForm
+    {
+        [Required(ErrorMessage = "Username is required.")]
+        public string UserName { get; set; } = "";
+    }
+
+    [CascadingParameter]
+    private HttpContext Context { get; set; } = default!;
+
+    [SupplyParameterFromForm]
+    private VerifyForm? Form { get; set; }
+
+    [SupplyParameterFromQuery]
+    private string? Code { get; set; }
+
+    private string? _error;
+    private bool _sent;
+
+    protected override async Task OnInitializedAsync()
+    {
+        Form ??= new();
+        if (HttpMethods.IsGet(Context.Request.Method) && Code is not null && await Accounts.ConfirmEmailAsync(Code, Context.ClientAddress())) Navigation.NavigateTo("");
+    }
+
+    private async Task SendAsync()
+    {
+        _error = await Accounts.SendNewConfirmationAsync(Form!.UserName.Trim(), Context.ClientAddress());
+        _sent = _error is null;
+    }
+}

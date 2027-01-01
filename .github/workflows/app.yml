@@ -47,6 +47,7 @@ jobs:
         run: |
           dotnet publish app -c Release -o out
           dotnet build migration-tests -c Release
+          dotnet build app-tests -c Release
 
       - name: Wait for SQL Server
         run: |
@@ -62,17 +63,22 @@ jobs:
       - name: Test the migration
         run: dotnet run --project migration-tests -c Release --no-build
 
+      - name: Test the app
+        run: dotnet run --project app-tests -c Release --no-build
+
       - name: Migrate the test data
         run: |
           smoke/databases.sh
           dotnet run --project migration -c Release --no-build -- migrate --time-zone Etc/UTC --keys "$RUNNER_TEMP/keys" --report "$RUNNER_TEMP/report.md" \
             || { cat "$RUNNER_TEMP/report.md"; exit 1; }
           cat "$RUNNER_TEMP/report.md" >> "$GITHUB_STEP_SUMMARY"
+          smoke/settings.sh
 
       - name: Run the app and check it in Chrome
         env:
           ASPNETCORE_URLS: http://127.0.0.1:5000
         run: |
+          export KeyFolder="$RUNNER_TEMP/keys"
           (cd out && exec dotnet WebFormsUpgrade.dll) > app.log 2>&1 &
           curl -sS --fail --retry 30 --retry-delay 1 --retry-all-errors -o /dev/null http://127.0.0.1:5000 || { cat app.log; exit 1; }
           node smoke/app.ts || { cat app.log; exit 1; }
