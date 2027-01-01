@@ -2,7 +2,7 @@
 
 One old ASP.NET WebForms app, moved to modern .NET, with recorded evidence of what stays the same.
 
-**Status:** the test is published. The new app is not built yet.
+**Status:** the test is published. The new app is being built. It has its tables, and a migration that moves an old database into them.
 
 ## How the test works
 
@@ -26,8 +26,12 @@ A journey is one role, one task and one set of inputs. Together they cover seven
 | `vocabulary/` | The fixed words that every journey uses |
 | `seed/` | The starting data: 12 users, 3 projects and 31 issues, all invented |
 | `recorder/` | The programs that run a journey, record it and compare two recordings |
+| `app/` | The new app: Blazor on .NET 11, with SQL in `app/Database/Scripts/` for its tables |
+| `migration/` | Copies an old BugNET database into the new tables and proves that nothing is lost. See [its guide](migration/README.md) |
+| `migration-tests/`, `smoke/` | The tests of the migration, and a check of the running app in Chrome |
 
-`npm install`, then `npm run check` tests all of it. It needs Node.js 24 or later.
+`npm install`, then `npm run check` tests everything except the new app and the migration. It needs Node.js 24 or later. The workflow in
+`.github/workflows/app.yml` shows how to build and test the rest, with the .NET 11 SDK and SQL Server.
 
 ## How to check that the hidden set did not change
 
