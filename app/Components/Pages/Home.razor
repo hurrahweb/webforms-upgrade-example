@@ -1,7 +1,6 @@
 @page "/"
-@using WebFormsUpgrade.Database
-@using WebFormsUpgrade.Domain
 @inject Db Db
+@inject Settings Settings
 
 <PageTitle>@_title</PageTitle>
 
@@ -11,29 +10,46 @@
 }
 else
 {
-    <h1>@_title</h1>
-    <h2>Public projects</h2>
-    @if (_projects.Count == 0)
-    {
-        <p>There are no public projects.</p>
-    }
-    <ul id="projects" data-interactive="@RendererInfo.IsInteractive">
-        @foreach (string name in _projects)
+    <div id="home" data-interactive="@RendererInfo.IsInteractive">
+        <h1>@_title</h1>
+        @if (!_canSeeProjects)
         {
-            <li>@name</li>
+            <p class="message" role="status">You must login to view projects on this site.</p>
         }
-    </ul>
+        else
+        {
+            <h2>Public projects</h2>
+            @if (_projects.Count == 0)
+            {
+                <p>There are no public projects.</p>
+            }
+            else
+            {
+                <ul id="projects">
+                    @foreach (string name in _projects)
+                    {
+                        <li>@name</li>
+                    }
+                </ul>
+            }
+        }
+    </div>
 }
 
 @code {
+    [CascadingParameter]
+    private Task<AuthenticationState> SignedIn { get; set; } = default!;
+
     private string _title = "";
+    private bool _canSeeProjects;
     private IReadOnlyList<string>? _projects;
 
     protected override async Task OnInitializedAsync()
     {
-        _title = await Db.ValueAsync<string>("SELECT Value FROM dbo.Settings WHERE Name = 'ApplicationTitle'")
-            ?? SettingDefaults.Values["ApplicationTitle"];
-        _projects = await Db.QueryAsync<string>("SELECT Name FROM dbo.Projects WHERE AccessType = @Public AND IsDisabled = 0 ORDER BY Name",
-            new { ProjectAccess.Public });
+        _title = await Settings.TextAsync("ApplicationTitle");
+        _canSeeProjects = (await SignedIn).User.Identity?.IsAuthenticated == true || await Settings.IsOnAsync("AnonymousAccess");
+        _projects = _canSeeProjects
+            ? await Db.QueryAsync<string>("SELECT Name FROM dbo.Projects WHERE AccessType = @Public AND IsDisabled = 0 ORDER BY Name", new { ProjectAccess.Public })
+            : [];
     }
 }

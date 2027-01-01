@@ -2,7 +2,7 @@
 
 One old ASP.NET WebForms app, moved to modern .NET, with recorded evidence of what stays the same.
 
-**Status:** the test is published. The new app is being built. It has its tables, and a migration that moves an old database into them.
+**Status:** the test is published. The new app is being built. It has its tables, a migration that moves an old database into them, and its account pages.
 
 ## How the test works
 
@@ -13,7 +13,7 @@ One old ASP.NET WebForms app, moved to modern .NET, with recorded evidence of wh
 3. When the new app is ready, the hidden journeys are opened and run on it once. That first result is published as it is.
 
 A journey is one role, one task and one set of inputs. Together they cover seven kinds of user, refused access and bad input.
-[MATCH.md](MATCH.md) says exactly what counts as a match.
+[MATCH.md](MATCH.md) says exactly what counts as a match, and [DIFFERENCES.md](DIFFERENCES.md) lists what differs on purpose.
 
 ## What is here
 
@@ -28,10 +28,23 @@ A journey is one role, one task and one set of inputs. Together they cover seven
 | `recorder/` | The programs that run a journey, record it and compare two recordings |
 | `app/` | The new app: Blazor on .NET 11, with SQL in `app/Database/Scripts/` for its tables |
 | `migration/` | Copies an old BugNET database into the new tables and proves that nothing is lost. See [its guide](migration/README.md) |
-| `migration-tests/`, `smoke/` | The tests of the migration, and a check of the running app in Chrome |
+| `app-tests/`, `migration-tests/`, `smoke/` | The tests of the app and of the migration, and a check of the running app in Chrome |
 
 `npm install`, then `npm run check` tests everything except the new app and the migration. It needs Node.js 24 or later. The workflow in
 `.github/workflows/app.yml` shows how to build and test the rest, with the .NET 11 SDK and SQL Server.
+
+## How to run the app
+
+It needs an empty SQL Server database, or one that the [migration](migration/README.md) filled.
+
+1. Set `ConnectionStrings__Default` to the database, and `KeyFolder` to a private folder outside the app. The app keeps its
+   encryption keys there. After a migration, use the folder that you gave to `--keys`.
+2. In the folder of the published app, run `dotnet WebFormsUpgrade.dll update-database`.
+3. On a new site, run `dotnet WebFormsUpgrade.dll set-up`. It asks for the address of the site and makes the first super user.
+4. Run `dotnet WebFormsUpgrade.dll`.
+
+The site needs HTTPS, because the login cookie works only over HTTPS. If a proxy in front of the app handles HTTPS, set
+`ASPNETCORE_FORWARDEDHEADERS_ENABLED=true`. Without it, all visitors seem to have the same address and share one limit on failed logins.
 
 ## How to check that the hidden set did not change
 

@@ -1,0 +1,35 @@
+:root { color-scheme: light; --ink: #1c2530; --quiet: #55616e; --line: #cfd6dd; --link: #0b5cad; --error: #a61b1b; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 1rem/1.5 system-ui, sans-serif; color: var(--ink); background: #fff; }
+a, button.link { color: var(--link); }
+h1:focus { outline: none; }
+:focus-visible { outline: 3px solid var(--link); outline-offset: 2px; }
+
+header { border-bottom: 1px solid var(--line); background: #f4f6f8; }
+nav { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.25rem; max-width: 70rem; margin: auto; padding: .75rem 1rem; }
+nav .site { font-weight: 600; color: var(--ink); text-decoration: none; }
+#signed-in-name, nav .first { margin-left: auto; }
+#signed-in-name { color: var(--quiet); overflow-wrap: anywhere; }
+main { max-width: 70rem; margin: auto; padding: 1rem; }
+
+form { max-width: 26rem; }
+nav form { max-width: none; }
+label { display: block; margin-top: 1rem; }
+label.tick { display: flex; align-items: center; gap: .5rem; }
+input:not([type=checkbox]), select { display: block; width: 100%; padding: .5rem; font: inherit; color: inherit; border: 1px solid #76828e; border-radius: 4px; background: #fff; }
+input[readonly] { background: #f4f6f8; }
+input.invalid { border-color: var(--error); }
+button { margin-top: 1rem; padding: .5rem 1rem; font: inherit; color: #fff; background: var(--link); border: 0; border-radius: 4px; cursor: pointer; }
+button.link { margin: 0; padding: 0; background: none; text-decoration: underline; }
+
+section { margin-top: 2rem; border-top: 1px solid var(--line); }
+.pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(16rem, 100%), 1fr)); gap: 1rem; }
+.message { max-width: 40rem; padding: .75rem 1rem; border-left: 4px solid var(--link); background: #eef4fa; }
+.message.error { border-color: var(--error); background: #fbeeee; }
+/* the line for a message is always there, because a button that moves during a click misses the click */
+.validation-message { margin-top: .25rem; min-height: 1.25rem; font-size: .875rem; line-height: 1.25rem; color: var(--error); }
+.validation-message[hidden] { display: block; visibility: hidden; }
+.validation-message + label, .validation-message + button { margin-top: .25rem; }
+@media (max-width: 30rem) {
+    .validation-message:has(+ button) { min-height: 2.5rem; }
+}

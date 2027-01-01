@@ -6,8 +6,7 @@ cd "$(dirname "$0")/.."
 
 run() { # database, then SQL on standard input
   docker exec -i -e SQLCMDPASSWORD="$SQL_PASSWORD" "$SQL_CONTAINER" \
-    sh -c 'f=$(mktemp) && cat > "$f" && /opt/mssql-tools18/bin/sqlcmd -S localhost -U "$1" -C -b -I -f 65001 -d "$2" -i "$f" > "$f.out" || { cat "$f.out"; exit 1; }; rm -f "$f" "$f.out"' \
-    sh "$SQL_LOGIN" "$1"
+    /opt/mssql-tools18/bin/sqlcmd -S localhost -U "$SQL_LOGIN" -C -b -I -f 65001 -d "$1" -i /dev/stdin > "$folder/sql.log" || { cat "$folder/sql.log"; exit 1; }
 }
 
 folder=$(mktemp -d)

@@ -1,0 +1,37 @@
+@inherits LayoutComponentBase
+@inject Settings Settings
+
+<header>
+    <nav aria-label="Main">
+        <a class="site" href="">@_title</a>
+        <AuthorizeView>
+            <Authorized>
+                <span id="signed-in-name">@context.User.Identity?.Name</span>
+                <a href="account/profile">View profile</a>
+                <a href="account/manage">Manage account</a>
+                <form method="post" action="account/log-out"><button class="link">Log out</button></form>
+            </Authorized>
+            <NotAuthorized>
+                @if (_canRegister)
+                {
+                    <a class="first" href="account/register">Register</a>
+                }
+                <a class="@(_canRegister ? null : "first")" href="account/log-in">Log in</a>
+            </NotAuthorized>
+        </AuthorizeView>
+    </nav>
+</header>
+<main>
+    @Body
+</main>
+
+@code {
+    private string _title = "";
+    private bool _canRegister;
+
+    protected override async Task OnInitializedAsync()
+    {
+        _title = await Settings.TextAsync("ApplicationTitle");
+        _canRegister = await Settings.RegistrationAsync() != Registration.Off;
+    }
+}

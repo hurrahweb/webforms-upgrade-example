@@ -1,0 +1,13 @@
+@page "/access-denied"
+@attribute [ExcludeFromInteractiveRouting]
+
+<PageTitle>Access denied</PageTitle>
+<h1>Access denied</h1>
+<p>Your account does not have access to this page.</p>
+
+@code {
+    [CascadingParameter]
+    private HttpContext Context { get; set; } = default!;
+
+    protected override void OnInitialized() => Context.Response.StatusCode = StatusCodes.Status403Forbidden;
+}

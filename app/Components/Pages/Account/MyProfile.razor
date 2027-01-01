@@ -1,0 +1,181 @@
+@page "/account/profile"
+@attribute [Authorize]
+@inject Profiles Profiles
+
+<PageTitle>User profile</PageTitle>
+<h1>User profile</h1>
+
+@if (_message is not null)
+{
+    <p class="message" role="status">@_message</p>
+}
+@if (_profile is not null)
+{
+    <section>
+        <h2>User details</h2>
+        <EditForm Model="Details" FormName="details" OnValidSubmit="SaveDetailsAsync">
+            <DataAnnotationsValidator />
+            <label>Username <input value="@_profile.UserName" readonly autocomplete="username" /></label>
+            <label>First name <InputText @bind-Value="Details!.FirstName" autocomplete="given-name" /></label>
+            <ValidationMessage For="() => Details!.FirstName" />
+            <label>Last name <InputText @bind-Value="Details!.LastName" autocomplete="family-name" /></label>
+            <ValidationMessage For="() => Details!.LastName" />
+            <label>Display name <InputText @bind-Value="Details!.DisplayName" autocomplete="name" /></label>
+            <ValidationMessage For="() => Details!.DisplayName" />
+            <label>Email <InputText @bind-Value="Details!.Email" autocomplete="email" inputmode="email" /></label>
+            <ValidationMessage For="() => Details!.Email" />
+            <button>Save details</button>
+        </EditForm>
+    </section>
+
+    <section>
+        <h2>Preferences</h2>
+        <form method="post" @formname="preferences" @onsubmit="SavePreferencesAsync">
+            <label>
+                Issue page size
+                <select name="PageSize">
+                    @foreach (int size in Profiles.PageSizes)
+                    {
+                        <option value="@size" selected="@(size == _profile.IssuePageSize)">@size</option>
+                    }
+                </select>
+            </label>
+            <button>Save preferences</button>
+        </form>
+    </section>
+
+    <section>
+        <h2>Notifications</h2>
+        <form method="post" @formname="notifications" @onsubmit="SaveNotificationsAsync">
+            <label class="tick"><input type="checkbox" name="WantsEmail" value="true" checked="@_profile.WantsEmail" /> Receive email notifications</label>
+            <button>Save notifications</button>
+        </form>
+        <h3>Receive notifications for projects</h3>
+        <div class="pair">
+            <form method="post" @formname="add" @onsubmit="AddAsync">
+                <label>All projects
+                    <select name="ToAdd" multiple>
+                        @foreach (ProjectChoice project in _projects.Where(project => !project.IsNotified))
+                        {
+                            <option value="@project.Id">@project.Name</option>
+                        }
+                    </select>
+                </label>
+                <button>Add project</button>
+            </form>
+            <form method="post" @formname="remove" @onsubmit="RemoveAsync">
+                <label>Notified projects
+                    <select name="ToRemove" multiple>
+                        @foreach (ProjectChoice project in _projects.Where(project => project.IsNotified))
+                        {
+                            <option value="@project.Id">@project.Name</option>
+                        }
+                    </select>
+                </label>
+                <button>Remove project</button>
+            </form>
+        </div>
+    </section>
+}
+<p><a href="@Context.LocalUrlOrHome(ReturnUrl)">Return</a></p>
+
+@code {
+    private sealed class DetailsForm
+    {
+        [Required(ErrorMessage = "Required")]
+        [StringLength(AccountText.NameLength, ErrorMessage = "A name can have 100 characters at most.")]
+        [RegularExpression(AccountText.NamePattern, ErrorMessage = AccountText.BadName)]
+        public string FirstName { get; set; } = "";
+
+        [Required(ErrorMessage = "Required")]
+        [StringLength(AccountText.NameLength, ErrorMessage = "A name can have 100 characters at most.")]
+        [RegularExpression(AccountText.NamePattern, ErrorMessage = AccountText.BadName)]
+        public string LastName { get; set; } = "";
+
+        [Required(ErrorMessage = "Required")]
+        [StringLength(AccountText.NameLength, ErrorMessage = "A name can have 100 characters at most.")]
+        [RegularExpression(AccountText.NamePattern, ErrorMessage = AccountText.BadName)]
+        public string DisplayName { get; set; } = "";
+
+        [Required(ErrorMessage = "Required")]
+        [StringLength(AccountText.EmailLength, ErrorMessage = "Invalid Email Format")]
+        [RegularExpression(AccountText.EmailPattern, ErrorMessage = "Invalid Email Format")]
+        public string Email { get; set; } = "";
+    }
+
+    [CascadingParameter]
+    private HttpContext Context { get; set; } = default!;
+
+    [SupplyParameterFromForm(FormName = "details")]
+    private DetailsForm? Details { get; set; }
+
+    [SupplyParameterFromForm(FormName = "preferences")]
+    private int PageSize { get; set; }
+
+    [SupplyParameterFromForm(FormName = "notifications")]
+    private bool WantsEmail { get; set; }
+
+    [SupplyParameterFromForm(FormName = "add")]
+    private int[]? ToAdd { get; set; }
+
+    [SupplyParameterFromForm(FormName = "remove")]
+    private int[]? ToRemove { get; set; }
+
+    [SupplyParameterFromQuery]
+    private string? ReturnUrl { get; set; }
+
+    private Profile? _profile;
+    private IReadOnlyList<ProjectChoice> _projects = [];
+    private string? _message;
+
+    private Guid UserId => Context.User.UserId();
+
+    protected override async Task OnInitializedAsync()
+    {
+        await LoadAsync();
+        Details ??= new() { FirstName = _profile!.FirstName ?? "", LastName = _profile.LastName ?? "", DisplayName = _profile.DisplayName, Email = _profile.Email ?? "" };
+    }
+
+    private async Task LoadAsync()
+    {
+        _projects = await Profiles.ProjectsAsync(UserId);
+        _profile = await Profiles.GetAsync(UserId);
+    }
+
+    private async Task SaveDetailsAsync()
+    {
+        await Profiles.SaveDetailsAsync(UserId, Details!.FirstName, Details.LastName, Details.DisplayName, Details.Email, Context.ClientAddress());
+        _message = "Your profile was updated successfully";
+    }
+
+    private async Task SavePreferencesAsync()
+    {
+        if (!Profiles.PageSizes.Contains(PageSize)) return;
+        await Profiles.SavePageSizeAsync(UserId, PageSize);
+        await LoadAsync();
+        _message = "Your custom settings have been updated successfully.";
+    }
+
+    private async Task SaveNotificationsAsync()
+    {
+        await Profiles.SaveWantsEmailAsync(UserId, WantsEmail);
+        await LoadAsync();
+        _message = "Your custom settings have been updated successfully.";
+    }
+
+    private async Task AddAsync()
+    {
+        if (ToAdd is not { Length: > 0 }) return;
+        await Profiles.AddProjectsAsync(UserId, ToAdd);
+        await LoadAsync();
+        _message = "Your project notifications were updated.";
+    }
+
+    private async Task RemoveAsync()
+    {
+        if (ToRemove is not { Length: > 0 }) return;
+        await Profiles.RemoveProjectsAsync(UserId, ToRemove);
+        await LoadAsync();
+        _message = "Your project notifications were updated.";
+    }
+}

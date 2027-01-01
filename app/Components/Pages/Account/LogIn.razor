@@ -1,0 +1,56 @@
+@page "/account/log-in"
+@inject Accounts Accounts
+@inject NavigationManager Navigation
+
+<PageTitle>Log in</PageTitle>
+<h1>Log in</h1>
+
+@if (_error is not null)
+{
+    <p class="message error" role="alert">@_error</p>
+}
+<EditForm Model="Form" FormName="log-in" OnValidSubmit="LogInAsync">
+    <DataAnnotationsValidator />
+    <label>Username <InputText @bind-Value="Form!.UserName" autocomplete="username" /></label>
+    <ValidationMessage For="() => Form!.UserName" />
+    <label>Password <PasswordInput type="password" @bind-Value="Form!.Password" autocomplete="current-password" /></label>
+    <ValidationMessage For="() => Form!.Password" />
+    <label class="tick"><InputCheckbox @bind-Value="Form!.Remember" /> Remember me next time</label>
+    <button>Log in</button>
+</EditForm>
+<p><a href="account/forgot-password">Forgot your password?</a></p>
+
+@code {
+    private sealed class LogInForm
+    {
+        [Required(ErrorMessage = "Username is required")]
+        public string UserName { get; set; } = "";
+
+        [Required(ErrorMessage = "Password is required.")]
+        public string Password { get; set; } = "";
+
+        public bool Remember { get; set; }
+    }
+
+    [CascadingParameter]
+    private HttpContext Context { get; set; } = default!;
+
+    [SupplyParameterFromForm]
+    private LogInForm? Form { get; set; }
+
+    [SupplyParameterFromQuery]
+    private string? ReturnUrl { get; set; }
+
+    private string? _error;
+
+    protected override void OnInitialized() => Form ??= new();
+
+    private async Task LogInAsync()
+    {
+        AccountResult result = await Accounts.SignInAsync(Form!.UserName.Trim(), Form.Password, Context.ClientAddress());
+        _error = result.Error;
+        if (result.User is null) return;
+        await Sessions.StartAsync(Context, result.User, Form.Remember);
+        Navigation.NavigateTo(Context.LocalUrlOrHome(ReturnUrl));
+    }
+}
